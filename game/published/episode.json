@@ -1,576 +1,616 @@
 {
-  "id": "d6c0e59f0f3ce4c6",
-  "air_date": "1987-12-08",
+  "id": "cdbeff17830534d2",
+  "air_date": "2019-04-24",
   "questions": [
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "1",
-      "category": "FACTS & FIGURES",
-      "point_value": 100,
-      "question": "Europeans ranked Italian men as the best seducers & this neighboring country's women as the most seductive",
-      "answer": "France",
-      "is_daily_double": false,
-      "id": "33524"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "FACTS & FIGURES",
+      "category": "CAR TALK",
       "point_value": 200,
-      "question": "Almost 80 million people in this country are named Li, making it their most common surname",
-      "answer": "China",
+      "question": "Ferdinand Porsche & his son designed the first model of this \"people's car\"",
+      "answer": "the Volkswagen",
       "is_daily_double": false,
-      "id": "33525"
+      "id": "446663"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "1",
-      "category": "FACTS & FIGURES",
-      "point_value": 300,
-      "question": "Ending a 4-year journey in 1987, Steve Newman became the 1st person to go around the world this way",
-      "answer": "walking",
-      "is_daily_double": false,
-      "id": "33526"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "FACTS & FIGURES",
+      "category": "CAR TALK",
       "point_value": 400,
-      "question": "This didn't occur on the 1987 Oscar telecast until 35 minutes after the show began",
-      "answer": "the presentation of the first Oscar",
+      "question": "The song \"Baby Got Back\" mentions a Benz & a turbo Vette & rhymes this car make with \"anaconda\"",
+      "answer": "Honda",
       "is_daily_double": false,
-      "id": "33527"
+      "id": "446664"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "1",
-      "category": "FACTS & FIGURES",
-      "point_value": 500,
-      "question": "This European airline is the foreign airline which flies to the most U.S. cities, 14",
-      "answer": "British Airways (British Air accepted)",
+      "category": "CAR TALK",
+      "point_value": 600,
+      "question": "I'd like to ride coast to coast in this classic Lincoln model",
+      "answer": "Continental",
       "is_daily_double": false,
-      "id": "33528"
+      "id": "446665"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "1",
-      "category": "FARMING",
-      "point_value": 100,
-      "question": "According to the book \"Harvesters\", in ancient Rome pigeon droppings were highly prized as this",
-      "answer": "fertilizer",
-      "is_daily_double": false,
-      "id": "33529"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "FARMING",
-      "point_value": 200,
-      "question": "The natural color of butter depends on the breed of cow & this other variable",
-      "answer": "the kind of food the cow eats",
-      "is_daily_double": false,
-      "id": "33530"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "FARMING",
-      "point_value": 300,
-      "question": "From the Latin for \"grain\", this feudal term for farm is used in the name of a U.S. farmer's org.",
-      "answer": "grange",
-      "is_daily_double": false,
-      "id": "33531"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "FARMING",
-      "point_value": 400,
-      "question": "Farmers in the 19th century would \"bust\" this substance & build their homes from it",
-      "answer": "sod",
-      "is_daily_double": false,
-      "id": "33532"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "FARMING",
-      "point_value": 500,
-      "question": "Getting out of the farm machine business, this 50-year-old company changed its name to Navistar in 1986",
-      "answer": "International Harvester",
-      "is_daily_double": false,
-      "id": "33533"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "JAPAN",
-      "point_value": 100,
-      "question": "City where you can visit the Peace Memorial Museum, Hall & Park",
-      "answer": "Hiroshima",
-      "is_daily_double": false,
-      "id": "33534"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "JAPAN",
-      "point_value": 200,
-      "question": "Written with a capital letter, it's Japan's parliament, not its usual cuisine",
-      "answer": "the Diet",
-      "is_daily_double": false,
-      "id": "33535"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "JAPAN",
-      "point_value": 300,
-      "question": "Though ruling in the name of the emperor, for some 700 years they held the real power in Japan",
-      "answer": "the Shogun",
-      "is_daily_double": false,
-      "id": "33536"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "JAPAN",
-      "point_value": 400,
-      "question": "The crest of the Imperial Family shows a 16-petal representation of this golden flower",
-      "answer": "the chrysanthemum",
-      "is_daily_double": false,
-      "id": "33537"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "JAPAN",
-      "point_value": 500,
-      "question": "Year in which, for the 1st time in history, Japan found itself under control of foreign conquerors",
-      "answer": "1945",
-      "is_daily_double": false,
-      "id": "33538"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "MUSICALS",
-      "point_value": 100,
-      "question": "The music for \"Once Upon a Mattress\" was composed by Mary Rodgers, this man's daughter",
-      "answer": "Richard Rodgers",
-      "is_daily_double": false,
-      "id": "33539"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "MUSICALS",
-      "point_value": 200,
-      "question": "\"Say Darling\" was a musical based on the making of this musical about a sleepwear factory",
-      "answer": "The Pajama Game",
-      "is_daily_double": false,
-      "id": "33540"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "MUSICALS",
-      "point_value": 300,
-      "question": "As far as we know, it's the only musical set in a dungeon in Seville",
-      "answer": "Man of La Mancha",
-      "is_daily_double": false,
-      "id": "33541"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "MUSICALS",
-      "point_value": 400,
-      "question": "City \"The Boys\" were from in musical based on \"A Comedy of Errors\"",
-      "answer": "Syracuse",
-      "is_daily_double": false,
-      "id": "33542"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "MUSICALS",
-      "point_value": 500,
-      "question": "\"Illya, Darling\" wasn't based on \"The Man from U.N.C.L.E.\", but on this Melina Mercouri film",
-      "answer": "Never on Sunday",
-      "is_daily_double": false,
-      "id": "33543"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "NAME CHANGES",
-      "point_value": 100,
-      "question": "Rumor had it this movie gangster, born George Ranft, was once a real gangster",
-      "answer": "George Raft",
-      "is_daily_double": false,
-      "id": "33544"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "NAME CHANGES",
-      "point_value": 200,
-      "question": "Born Asa Yoelson in Russia in 1886, his \"mammy\" could tell you he changed his name to this",
-      "answer": "Al Jolson",
-      "is_daily_double": false,
-      "id": "33545"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "NAME CHANGES",
-      "point_value": 300,
-      "question": "Born in Dublin as W. Jos. Shields, he used his brogue as the old priest in \"Going My Way\"",
-      "answer": "Barry Fitzgerald",
-      "is_daily_double": false,
-      "id": "33546"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "NAME CHANGES",
-      "point_value": 400,
-      "question": "Ronald Moodnick, who played Fagin in \"Oliver!\"",
-      "answer": "Ron Moody",
-      "is_daily_double": false,
-      "id": "33547"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "NAME CHANGES",
-      "point_value": 500,
-      "question": "Actress-director Lyova Rosenthal, who won an Oscar for \"Shampoo\"",
-      "answer": "Lee Grant",
-      "is_daily_double": false,
-      "id": "33548"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "SAINTS",
-      "point_value": 100,
-      "question": "Though you may \"doubt\" it, this apostle was reportedly killed in India",
-      "answer": "Thomas",
-      "is_daily_double": false,
-      "id": "33549"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "SAINTS",
-      "point_value": 200,
-      "question": "Legend says 1 of these mythical beasts swallowed St. Margaret",
-      "answer": "a dragon",
-      "is_daily_double": false,
-      "id": "33550"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "1",
-      "category": "SAINTS",
-      "point_value": 300,
-      "question": "It's said this giant's name was Reprobus, but he changed it to this, which means \"Christ-bearer\"",
-      "answer": "St. Christopher",
+      "category": "CAR TALK",
+      "point_value": 800,
+      "question": "The 2015 50th anniversary edition of this pony car was limited to a production run of 1,964",
+      "answer": "the Mustang",
       "is_daily_double": true,
-      "id": "33551"
+      "id": "446666"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "1",
-      "category": "SAINTS",
-      "point_value": 400,
-      "question": "The Latin word for this baby animal is \"agnus\", & St. Agnes is often pictured holding one",
-      "answer": "a lamb",
+      "category": "CAR TALK",
+      "point_value": 1000,
+      "question": "Introduced in the 1980s, this Ferrari model has a name that means \"red head\"",
+      "answer": "the Testarossa",
       "is_daily_double": false,
-      "id": "33552"
+      "id": "446667"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "1",
-      "category": "SAINTS",
-      "point_value": 500,
-      "question": "St. Catherine of Siena played a major role in moving the papacy from this French city back to Rome",
-      "answer": "Avignon",
-      "is_daily_double": false,
-      "id": "33553"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "AMERICAN POETRY",
+      "category": "GIVE ME A \"MINUTE\"",
       "point_value": 200,
-      "question": "Sylvia Plath described these fungi as saying \"We are shelves, we are tables, we are meek, we are edible\"",
-      "answer": "mushrooms",
+      "question": "It tells you when it's quarter till or half past",
+      "answer": "the minute hand",
       "is_daily_double": false,
-      "id": "33554"
+      "id": "446668"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "AMERICAN POETRY",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "GIVE ME A \"MINUTE\"",
       "point_value": 400,
-      "question": "In \"Mending Wall\", Frost can't understand the guy-next-door's attitude that \"Good fences make\" these",
-      "answer": "good neighbors",
+      "question": "A piece of thin, quickly cooked beef",
+      "answer": "a minute steak",
       "is_daily_double": false,
-      "id": "33555"
+      "id": "446669"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "AMERICAN POETRY",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "GIVE ME A \"MINUTE\"",
       "point_value": 600,
-      "question": "According to John G. Whittier, \"For of all words of song or pen, the saddest are these\"",
-      "answer": "it might have been (what might have been accepted)",
+      "question": "Near the end of the second & fourth quarters of an NFL game, a timeout for both teams accompanies this",
+      "answer": "the two-minute warning",
       "is_daily_double": false,
-      "id": "33556"
+      "id": "446670"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "AMERICAN POETRY",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "GIVE ME A \"MINUTE\"",
       "point_value": 800,
-      "question": "Protesting its impending destruction, O.W. Holmes wrote \"Ay, tear her tattered ensign down!\"",
-      "answer": "Old Ironsides (the U.S.S. Constitution)",
+      "question": "In 1774 the Pennsylvania Gazette reported these \"each...should be immediately equipped with an effective fire-arm\"",
+      "answer": "minutemen",
       "is_daily_double": false,
-      "id": "33557"
+      "id": "446671"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "AMERICAN POETRY",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "GIVE ME A \"MINUTE\"",
       "point_value": 1000,
-      "question": "The line \"If I am not worth the wooing, I surely am not worth the winning\" is from this Longfellow poem",
-      "answer": "The Courtship of Miles Standish",
+      "question": "A 1914 book on parliamentary practice says after roll call \"the secretary will\" do this",
+      "answer": "read the minutes",
       "is_daily_double": false,
-      "id": "33558"
+      "id": "446672"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "GIRAFFES",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "SNAKE, BIRD OR MONKEY",
       "point_value": 200,
-      "question": "To teenagers, necking means 1 thing; to giraffes, it's a way young bulls do this",
-      "answer": "fight",
+      "question": "The adder",
+      "answer": "a snake",
       "is_daily_double": false,
-      "id": "33559"
+      "id": "446673"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "GIRAFFES",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "SNAKE, BIRD OR MONKEY",
       "point_value": 400,
-      "question": "On giraffes, as on horses, this grows along the back of the neck to the shoulders",
-      "answer": "a mane",
+      "question": "The stilt",
+      "answer": "a bird",
       "is_daily_double": false,
-      "id": "33560"
+      "id": "446674"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "GIRAFFES",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "SNAKE, BIRD OR MONKEY",
       "point_value": 600,
-      "question": "Of 7, 17, or 27, the # of bones in a giraffe's neck, the same as in a human's",
-      "answer": "7",
+      "question": "The hognose",
+      "answer": "a snake",
       "is_daily_double": false,
-      "id": "33561"
+      "id": "446675"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "PHYSICAL SCIENCE",
-      "point_value": 200,
-      "question": "After aluminum, it's the 2nd most abundant metal in the earth's crust",
-      "answer": "iron",
-      "is_daily_double": false,
-      "id": "33562"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "PHYSICAL SCIENCE",
-      "point_value": 400,
-      "question": "Current can be said to enter a vacuum tube through the anode & leave through this electrode",
-      "answer": "the cathode",
-      "is_daily_double": false,
-      "id": "33563"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "PHYSICAL SCIENCE",
-      "point_value": 600,
-      "question": "Number of decibels in a bel",
-      "answer": "ten",
-      "is_daily_double": false,
-      "id": "33564"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "PHYSICAL SCIENCE",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "SNAKE, BIRD OR MONKEY",
       "point_value": 800,
-      "question": "When a lot of monomers join up, you get a compound referred to as this",
-      "answer": "a polymer",
+      "question": "The tamarin",
+      "answer": "a monkey",
       "is_daily_double": false,
-      "id": "33565"
+      "id": "446676"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "PHYSICAL SCIENCE",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "SNAKE, BIRD OR MONKEY",
       "point_value": 1000,
-      "question": "In 1901 he won the 1st Nobel Prize in Physics for his work developing X-Rays",
-      "answer": "(Wilhelm) Röntgen",
+      "question": "The killdeer",
+      "answer": "a bird",
       "is_daily_double": false,
-      "id": "33566"
+      "id": "446677"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "SECONDS",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "TIME CAPSULE TIME",
       "point_value": 200,
-      "question": "Amount of time, in seconds, it takes to cook a 3-minute egg",
-      "answer": "180",
+      "question": "One of these \"as fresh as the day it was rolled\" gave the smell of tobacco to a 1900 capsule opened in Pennsylvania in 2013",
+      "answer": "a cigar",
       "is_daily_double": false,
-      "id": "33567"
+      "id": "446678"
     },
     {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "SECONDS",
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "TIME CAPSULE TIME",
+      "point_value": 400,
+      "question": "A 1993 capsule opened in Virginia in 2018 included a music recital recorded on this format, but no Walkman to play it",
+      "answer": "cassette",
+      "is_daily_double": false,
+      "id": "446679"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "TIME CAPSULE TIME",
+      "point_value": 600,
+      "question": "A 1913 \"century chest\" opened in 2013 included a pen used by this president to sign the 1900 Oklahoma Free Homes bill",
+      "answer": "McKinley",
+      "is_daily_double": false,
+      "id": "446680"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "TIME CAPSULE TIME",
       "point_value": 800,
-      "question": "Title of the following, it was The Miracles 2nd biggest hit in the '60s: \"Maybe, you want to give me kisses sweet...\"",
-      "answer": "\"I Second That Emotion\"",
+      "question": "In 2015 Boston opened a 1795 capsule from Sam Adams & this guy, including a silver plate he's thought to have made",
+      "answer": "Paul Revere",
+      "is_daily_double": false,
+      "id": "446681"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "TIME CAPSULE TIME",
+      "point_value": 1000,
+      "question": "A capsule created for this event in Queens, N.Y. is scheduled to be opened in 6939, 5,000 years after it closed",
+      "answer": "the World's Fair",
+      "is_daily_double": false,
+      "id": "446682"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WHERE AM I?",
+      "point_value": 200,
+      "question": "(Jimmy of the Clue Crew presents.) I'm at the Shuvalov Palace, now home to the Fabergé Museum in this city that was called Leningrad from 1924 to 1991",
+      "answer": "St. Petersburg",
+      "is_daily_double": false,
+      "id": "446683"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WHERE AM I?",
+      "point_value": 400,
+      "question": "(Sarah of the Clue Crew presents.) I'm outside South Africa's oldest building, the Castle of Good Hope in this city, named for its location on a peninsula",
+      "answer": "Cape Town",
+      "is_daily_double": false,
+      "id": "446684"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WHERE AM I?",
+      "point_value": 600,
+      "question": "(Sarah of the Clue Crew presents.) I'm in the Nyhavn area of this capital—it looks like a fairy tale setting, & fairy tales like \"The Princess and the Pea\" were written here",
+      "answer": "Copenhagen",
+      "is_daily_double": false,
+      "id": "446685"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WHERE AM I?",
+      "point_value": 800,
+      "question": "(Sarah of the Clue Crew presents.) I'm here on this spectacular island, the largest in all of French Polynesia",
+      "answer": "Tahiti",
+      "is_daily_double": false,
+      "id": "446686"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WHERE AM I?",
+      "point_value": 1000,
+      "question": "(Jimmy of the Clue Crew presents.) I'm at the Estonian Open Air Museum in this capital city",
+      "answer": "Tallinn",
+      "is_daily_double": false,
+      "id": "446687"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WOMEN ON TV",
+      "point_value": 200,
+      "question": "She turned the world on with her smile as Laura Petrie & later, on her own eponymous shows",
+      "answer": "Mary Tyler Moore",
+      "is_daily_double": false,
+      "id": "446688"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WOMEN ON TV",
+      "point_value": 400,
+      "question": "In 1992 Dan Quayle criticized this reporter played by Candice Bergen for having a baby out of wedlock",
+      "answer": "Murphy Brown",
+      "is_daily_double": false,
+      "id": "446689"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WOMEN ON TV",
+      "point_value": 600,
+      "question": "In 2018 she became the new permanent co-anchor of the \"Today\" show",
+      "answer": "(Hoda) Kotb",
+      "is_daily_double": false,
+      "id": "446690"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WOMEN ON TV",
+      "point_value": 800,
+      "question": "This Oscar-nominated actress plays a dedicated mom on \"Speechless\"",
+      "answer": "Minnie Driver",
+      "is_daily_double": false,
+      "id": "446691"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "1",
+      "category": "WOMEN ON TV",
+      "point_value": 1000,
+      "question": "She played Dr. Izzie Stevens on \"Grey's Anatomy\", & beginning in 2018, she's set the bar high as Samantha Wheeler on \"Suits\"",
+      "answer": "Katherine Heigl",
+      "is_daily_double": false,
+      "id": "446692"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "GROSS CONFESSIONS",
+      "point_value": 400,
+      "question": "This actress said, \"I hated wearing that outfit & sitting there rigid straight, & I couldn't wait to kill\" Jabba the Hutt",
+      "answer": "Carrie Fisher",
+      "is_daily_double": false,
+      "id": "446693"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "GROSS CONFESSIONS",
+      "point_value": 800,
+      "question": "After an accident, this author learned his nurses had been told by their boss \"in no uncertain terms, don't make any 'Misery' jokes\"",
+      "answer": "Stephen King",
+      "is_daily_double": false,
+      "id": "446694"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "GROSS CONFESSIONS",
+      "point_value": 1200,
+      "question": "Learning archery \"changed (her) body\"; by \"Catching Fire\", \"my shoulders were 2\" broader, my right arm is 1\" longer than my left\"",
+      "answer": "(Jennifer) Lawrence",
+      "is_daily_double": false,
+      "id": "446695"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "GROSS CONFESSIONS",
+      "point_value": 1600,
+      "question": "He said an ad on his Swift boat service \"was skillfully done as an attack ad... if I heard that ad, I wouldn't vote for me\"",
+      "answer": "(John) Kerry",
+      "is_daily_double": false,
+      "id": "446696"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "GROSS CONFESSIONS",
+      "point_value": 2000,
+      "question": "This \"In the Night Kitchen\" author was childless, but would've preferred a daughter; \"if I had a son, I'd leave him at the A & P\"",
+      "answer": "Maurice Sendak",
+      "is_daily_double": false,
+      "id": "446697"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "POSSESSIVE BOOK TITLES",
+      "point_value": 400,
+      "question": "Brobdingnagian, meaning \"of huge size\", comes from this satire by Jonathan Swift",
+      "answer": "Gulliver's Travels",
+      "is_daily_double": false,
+      "id": "446698"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "POSSESSIVE BOOK TITLES",
+      "point_value": 800,
+      "question": "Meryl Streep played the title woman when this William Styron novel became a movie",
+      "answer": "Sophie's Choice",
+      "is_daily_double": false,
+      "id": "446699"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "POSSESSIVE BOOK TITLES",
+      "point_value": 1200,
+      "question": "Wragby Hall is a setting in this controversial novel by D.H. Lawrence",
+      "answer": "Lady Chatterley's Lover",
+      "is_daily_double": false,
+      "id": "446700"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "POSSESSIVE BOOK TITLES",
+      "point_value": 1600,
+      "question": "Somerset Maugham made himself a character in this novel with a sharp title",
+      "answer": "The Razor's Edge",
+      "is_daily_double": false,
+      "id": "446701"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "POSSESSIVE BOOK TITLES",
+      "point_value": 2000,
+      "question": "This work by Norman Mailer tells of convicted killer Gary Gilmore, who chose death by firing squad",
+      "answer": "The Executioner's Song",
+      "is_daily_double": false,
+      "id": "446702"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "ROMAN NAMES",
+      "point_value": 400,
+      "question": "In 27 B.C. Octavian was awarded this title meaning \"revered one\", & it became part of his name",
+      "answer": "Augustus",
+      "is_daily_double": false,
+      "id": "446703"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "ROMAN NAMES",
+      "point_value": 800,
+      "question": "If Libertus were part of your name, you were previously one of these",
+      "answer": "a slave",
       "is_daily_double": true,
-      "id": "33568"
+      "id": "446704"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "2",
-      "category": "SECONDS",
-      "point_value": 1000,
-      "question": "In Christianity, it's also called \"Parousia\"",
-      "answer": "the Second Coming",
+      "category": "ROMAN NAMES",
+      "point_value": 1200,
+      "question": "The name of this rebel who died in 71 B.C honors a Greek city",
+      "answer": "Spartacus",
       "is_daily_double": false,
-      "id": "33569"
+      "id": "446705"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "2",
-      "category": "SINNERS",
-      "point_value": 200,
-      "question": "Gangs called the Dead Rabbits, the Plug Uglies & the Bowery Boys once plagued this city",
-      "answer": "New York City",
+      "category": "ROMAN NAMES",
+      "point_value": 1600,
+      "question": "Publius Cornelius Scipio got the honorific Africanus due to his success in the second of these wars",
+      "answer": "the Punic Wars",
       "is_daily_double": false,
-      "id": "33570"
+      "id": "446706"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "2",
-      "category": "SINNERS",
+      "category": "ROMAN NAMES",
+      "point_value": 2000,
+      "question": "His surname meaning \"chickpea\", this orator had the image of one inscribed on a ceremonial plate in place of his name",
+      "answer": "Cicero",
+      "is_daily_double": false,
+      "id": "446707"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "SCIENCE CENTRAL",
       "point_value": 400,
-      "question": "\"Dr. King\", a real London criminal, was Sax Rohmer's model for this fictional evil genius",
-      "answer": "Fu Manchu",
+      "question": "Seismically speaking, put these 3 letters before \"center\" to get the spot on the surface above the rupture in the crust",
+      "answer": "epi-",
       "is_daily_double": false,
-      "id": "33571"
+      "id": "446708"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "2",
-      "category": "SINNERS",
-      "point_value": 600,
-      "question": "The man who shot Jesse James",
-      "answer": "Robert Ford",
-      "is_daily_double": false,
-      "id": "33572"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "SINNERS",
+      "category": "SCIENCE CENTRAL",
       "point_value": 800,
-      "question": "Every sinner should know that these are 3 of the 7 deadly sins",
-      "answer": "sloth, gluttony & avarice",
+      "question": "A 2017 study by astronomers shows that this part of our sun rotates 4 times as fast as the surface",
+      "answer": "the core",
+      "is_daily_double": false,
+      "id": "446709"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "SCIENCE CENTRAL",
+      "point_value": 1200,
+      "question": "The nucleolus is really central as the most prominent structure in the nucleus of this",
+      "answer": "a cell",
       "is_daily_double": true,
-      "id": "33573"
+      "id": "446710"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "2",
-      "category": "SINNERS",
-      "point_value": 1000,
-      "question": "Leaders of this religion excommunicated the philosopher Spinoza for heresy in 1656",
-      "answer": "Judaism",
+      "category": "SCIENCE CENTRAL",
+      "point_value": 1600,
+      "question": "In 1916 the great chemist Gilbert Lewis called the central part of an atom this, a word we use for the seed in an apricot pit",
+      "answer": "the kernel",
       "is_daily_double": false,
-      "id": "33574"
+      "id": "446711"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "2",
-      "category": "THE 20th CENTURY",
-      "point_value": 200,
-      "question": "From 1937 to 1949 this country referred to itself as \"Eire\"",
-      "answer": "Ireland",
+      "category": "SCIENCE CENTRAL",
+      "point_value": 2000,
+      "question": "The 1880s observation that tall parents have shorter kids than you'd expect is an example of RTM, \"regression to\" this",
+      "answer": "the mean",
       "is_daily_double": false,
-      "id": "33575"
+      "id": "446712"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "2",
-      "category": "THE 20th CENTURY",
+      "category": "SMORGAS-WORD",
       "point_value": 400,
-      "question": "Formerly chancellor of this, Neville Chamberlain became British P.M. in 1937",
-      "answer": "the Exchequer",
+      "question": "Starts with 3 consonants: Ask Atlas—this type of motion conveys indifference",
+      "answer": "shrug",
       "is_daily_double": false,
-      "id": "33576"
+      "id": "446713"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "2",
-      "category": "THE 20th CENTURY",
-      "point_value": 600,
-      "question": "In the past 40 years, this country has been given more foreign aid than any other",
-      "answer": "Israel",
-      "is_daily_double": false,
-      "id": "33577"
-    },
-    {
-      "air_date": "1987-12-08",
-      "round": "2",
-      "category": "THE 20th CENTURY",
+      "category": "SMORGAS-WORD",
       "point_value": 800,
-      "question": "Allied invasion of this island in summer 1943 was the largest WWII amphibious operation until Normandy",
-      "answer": "Sicily",
+      "question": "Retronyms: Before the electric guitar, we had what's now known as this 8-letter kind",
+      "answer": "acoustic",
       "is_daily_double": false,
-      "id": "33578"
+      "id": "446714"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
       "round": "2",
-      "category": "THE 20th CENTURY",
-      "point_value": 1000,
-      "question": "In 1968, this former U.S. Treasurer became the 1st woman to nominate a major presidential candidate",
-      "answer": "Ivy Baker Priest Stevens",
+      "category": "SMORGAS-WORD",
+      "point_value": 1200,
+      "question": "Portmanteaus: To air a program at the same time on TV & radio led to this portmanteau",
+      "answer": "simulcast",
       "is_daily_double": false,
-      "id": "33579"
+      "id": "446715"
     },
     {
-      "air_date": "1987-12-08",
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "SMORGAS-WORD",
+      "point_value": 1600,
+      "question": "Same first & last letter: This type of \"arrest\" means your body's main pump isn't working",
+      "answer": "cardiac",
+      "is_daily_double": false,
+      "id": "446716"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "SMORGAS-WORD",
+      "point_value": 2000,
+      "question": "Almost BEFORE & AFTER: \"Ne m'oubliez pas\" flowers bloom as a \"Dallas\" TV spinoff",
+      "answer": "forget-me-Knots Landing",
+      "is_daily_double": false,
+      "id": "446717"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "WHAT DAY IS THAT SONG?",
+      "point_value": 400,
+      "question": "\"Goodbye\" this title of a No. 1 hit by the Rolling Stones",
+      "answer": "\"Ruby Tuesday\"",
+      "is_daily_double": false,
+      "id": "446718"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "WHAT DAY IS THAT SONG?",
+      "point_value": 800,
+      "question": "\"There's many lost, but tell me who has won?\" asks this U2 song",
+      "answer": "\"Sunday Bloody Sunday\"",
+      "is_daily_double": false,
+      "id": "446719"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "WHAT DAY IS THAT SONG?",
+      "point_value": 1200,
+      "question": "Sam Cooke faced \"Another\" one",
+      "answer": "\"Saturday Night\"",
+      "is_daily_double": false,
+      "id": "446720"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "WHAT DAY IS THAT SONG?",
+      "point_value": 1600,
+      "question": "Boomtown Rats song in which \"I want to shoot the whole day down\"",
+      "answer": "\"I Don't Like Mondays\"",
+      "is_daily_double": false,
+      "id": "446721"
+    },
+    {
+      "air_date": "2019-04-24",
+      "round": "2",
+      "category": "WHAT DAY IS THAT SONG?",
+      "point_value": 2000,
+      "question": "Rebecca Black went viral with this song",
+      "answer": "\"Friday\"",
+      "is_daily_double": false,
+      "id": "446722"
+    },
+    {
+      "air_date": "2019-04-24",
       "round": "3",
-      "category": "U.S. STATES",
+      "category": "GEOGRAPHIC NICKNAMES",
       "point_value": 0,
-      "question": "The names of these 2 adjacent states are Choctaw for \"red people\" & Spanish for \"red\"",
-      "answer": "Colorado & Oklahoma",
+      "question": "This term for an area of the Atlantic originated in 1964 in Argosy, a pulp magazine",
+      "answer": "the Bermuda Triangle",
       "is_daily_double": false,
-      "id": "33580"
+      "id": "446723"
     }
   ]
 }
