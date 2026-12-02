@@ -1,586 +1,616 @@
 {
-  "id": "1340fce9b8d63b6b",
-  "air_date": "1988-11-01",
+  "id": "820b86527ab967b9",
+  "air_date": "2019-02-27",
   "questions": [
     {
-      "air_date": "1988-11-01",
+      "air_date": "2019-02-27",
       "round": "1",
-      "category": "\"WOO\" WORDS",
-      "point_value": 100,
-      "question": "You might have read her novel \"Orlando\" if you're not afraid of her",
-      "answer": "Virginia Woolf",
-      "is_daily_double": false,
-      "id": "44535"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "\"WOO\" WORDS",
+      "category": "4,3,4",
       "point_value": 200,
-      "question": "Flutes, oboes & clarinets, for example",
-      "answer": "woodwinds",
+      "question": "Emily Post says those who get these cards, typically mailed 4 to 6 months before the wedding, must get invitations",
+      "answer": "save the date",
       "is_daily_double": false,
-      "id": "44536"
+      "id": "444286"
     },
     {
-      "air_date": "1988-11-01",
+      "air_date": "2019-02-27",
       "round": "1",
-      "category": "\"WOO\" WORDS",
-      "point_value": 300,
-      "question": "Robert Redford portrayed him in \"All The President's Men\"",
-      "answer": "(Bob) Woodward",
-      "is_daily_double": false,
-      "id": "44537"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "\"WOO\" WORDS",
+      "category": "4,3,4",
       "point_value": 400,
-      "question": "A loudspeaker designed to reproduce low frequencies",
-      "answer": "woofer",
+      "question": "McCrory's was this kind of store named for the coins spent there; John McCrorey dropped his \"E\" for cheaper signage",
+      "answer": "a five and dime",
       "is_daily_double": false,
-      "id": "44538"
+      "id": "444287"
     },
     {
-      "air_date": "1988-11-01",
+      "air_date": "2019-02-27",
       "round": "1",
-      "category": "\"WOO\" WORDS",
-      "point_value": 500,
-      "question": "Dog trainer called \"a cross between a drill sergeant & Dr. Doolittle\", she passed away in July 1988",
-      "answer": "Barbara Woodhouse",
-      "is_daily_double": false,
-      "id": "44539"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "ANIMALS",
-      "point_value": 100,
-      "question": "Contrary to popular belief, diamondbacks don't always do this before striking",
-      "answer": "rattle",
-      "is_daily_double": false,
-      "id": "44513"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "ANIMALS",
-      "point_value": 200,
-      "question": "Often bright green & squawky, true \"lovebirds\" belong to this bird family",
-      "answer": "parrot",
-      "is_daily_double": false,
-      "id": "44514"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "ANIMALS",
-      "point_value": 300,
-      "question": "It's the largest member of the camel family that's native to South America",
-      "answer": "llama",
-      "is_daily_double": false,
-      "id": "44515"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "ANIMALS",
-      "point_value": 400,
-      "question": "This big monkey has blue cheeks, a red nose & a red & blue rump",
-      "answer": "mandrill",
-      "is_daily_double": false,
-      "id": "44516"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "ANIMALS",
-      "point_value": 500,
-      "question": "This tightly curled fur comes from newborn Karakul sheep",
-      "answer": "Astrakhan (Persian lamb)",
-      "is_daily_double": false,
-      "id": "44517"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "COMIC BOOKS",
-      "point_value": 100,
-      "question": "\"There's no need to fear\", this comic is once again here",
-      "answer": "Underdog",
-      "is_daily_double": false,
-      "id": "44518"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "COMIC BOOKS",
-      "point_value": 200,
-      "question": "Archie's pal is Jughead & his rival, this guy",
-      "answer": "Reggie",
-      "is_daily_double": false,
-      "id": "44519"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "COMIC BOOKS",
-      "point_value": 300,
-      "question": "Oh yeah! this wacky soft drink pitchman, er...pitch-pitcher, now has his own comic",
-      "answer": "Kool-Aid Pitcher (Kool-Aid Man)",
-      "is_daily_double": false,
-      "id": "44520"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "COMIC BOOKS",
-      "point_value": 500,
-      "question": "DC comic book group of heroes, they used to be \"of America\", now they're \"International\"",
-      "answer": "Justice League",
-      "is_daily_double": false,
-      "id": "44521"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "LANGUAGES",
-      "point_value": 100,
-      "question": "For centuries the Japanese language has used characters adopted from this language",
-      "answer": "Chinese",
-      "is_daily_double": false,
-      "id": "44522"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "LANGUAGES",
-      "point_value": 200,
-      "question": "The story in Genesis that explains man's diversity of language",
-      "answer": "The Tower of Babel",
-      "is_daily_double": false,
-      "id": "44523"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "LANGUAGES",
-      "point_value": 300,
-      "question": "In Shaw's \"Pygmalion\", it's the dialect Eliza Doolittle is trying to lose",
-      "answer": "Cockney",
-      "is_daily_double": false,
-      "id": "44524"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "LANGUAGES",
-      "point_value": 400,
-      "question": "Though heavily influenced by Italian, Maltese is a dialect of this Semitic language",
-      "answer": "Arabic",
-      "is_daily_double": false,
-      "id": "44525"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "LANGUAGES",
-      "point_value": 500,
-      "question": "In Spanish, the \"tilde\" goes above this letter",
-      "answer": "N",
-      "is_daily_double": false,
-      "id": "44526"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "SEA SONGS",
-      "point_value": 100,
-      "question": "According to the Beach Boys, \"If ev'rybody had an ocean across the U.S.A., then ev'rybody'd be\" doing this",
-      "answer": "\"Surfin' U.S.A.\"",
-      "is_daily_double": false,
-      "id": "44527"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "SEA SONGS",
-      "point_value": 200,
-      "question": "\"Beyond the Sea\", his version of the French song \"La Mer\", was a 1960 hit for this singer",
-      "answer": "Bobby Darin",
-      "is_daily_double": false,
-      "id": "44528"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "SEA SONGS",
-      "point_value": 300,
-      "question": "Song which opens, \"Come all ye young fellows that follow the sea\"",
-      "answer": "\"(Blow) Blow The Man Down\"",
-      "is_daily_double": false,
-      "id": "44529"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "THE WIFE MARRIED",
-      "point_value": 100,
-      "question": "Desi Arnaz & Gary Morton",
-      "answer": "Lucille Ball",
-      "is_daily_double": false,
-      "id": "44530"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "THE WIFE MARRIED",
-      "point_value": 200,
-      "question": "Set designer Tony Walton & director Blake Edwards",
-      "answer": "Julie Andrews",
-      "is_daily_double": false,
-      "id": "44531"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "THE WIFE MARRIED",
-      "point_value": 300,
-      "question": "Spanish photographer Paco Grande, but not Mikhail Baryshnikov or Sam Shepard",
-      "answer": "Jessica Lange",
-      "is_daily_double": false,
-      "id": "44532"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "THE WIFE MARRIED",
-      "point_value": 400,
-      "question": "Frank White, a barber; Jules W. \"Nicky\" Arnstein, a gambler; & Billy Rose, a producer",
-      "answer": "Fanny Brice",
-      "is_daily_double": false,
-      "id": "44533"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "1",
-      "category": "THE WIFE MARRIED",
-      "point_value": 500,
-      "question": "Mel Ferrer & a psychiatrist named Dr. Dotti",
-      "answer": "Audrey Hepburn",
-      "is_daily_double": false,
-      "id": "44534"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "COLLEGES",
-      "point_value": 200,
-      "question": "Since 1778 troops have occupied the site of this U.S. service academy",
-      "answer": "West Point",
-      "is_daily_double": false,
-      "id": "44540"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "COLLEGES",
-      "point_value": 400,
-      "question": "In the mid '80s scientists at this N. England brain trust produced artificial blood vessels from live cells",
-      "answer": "M.I.T.",
-      "is_daily_double": false,
-      "id": "44541"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "COLLEGES",
+      "category": "4,3,4",
       "point_value": 600,
-      "question": "It has the smallest acreage but the largest population within the Calif. University system",
-      "answer": "UCLA",
+      "question": "To ascertain one person's thoughts, as by telepathy",
+      "answer": "read one mind",
       "is_daily_double": false,
-      "id": "44542"
+      "id": "444288"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "COLLEGES",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "4,3,4",
       "point_value": 800,
-      "question": "George Bush played baseball & was Phi Beta Kappa while attending this university",
-      "answer": "Yale",
+      "question": "Don't do this, meaning to put the important part of a news story way down in the article",
+      "answer": "bury the lede",
       "is_daily_double": false,
-      "id": "44543"
+      "id": "444289"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "COLLEGES",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "4,3,4",
       "point_value": 1000,
-      "question": "The 1st modern laboratory for studying parapsychology was set up at this university in Durham, N.C.",
-      "answer": "Duke",
+      "question": "A body part is in this expression meaning to pay expenses someone has run up",
+      "answer": "foot the bill",
       "is_daily_double": false,
-      "id": "44544"
+      "id": "444290"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "FAMOUS KNIGHTS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "A WALK IN THE PARK",
       "point_value": 200,
-      "question": "He planted the 1st potatoes in Europe on the Irish estate he got from Queen Elizabeth I",
-      "answer": "Sir Walter Raleigh",
+      "question": "Walk through the Vanderbilt Gate at 5th Avenue & 105th Street to get to the conservatory garden in this park",
+      "answer": "Central Park",
       "is_daily_double": false,
-      "id": "44545"
+      "id": "444291"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "FAMOUS KNIGHTS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "A WALK IN THE PARK",
       "point_value": 400,
-      "question": "He said he gave up 40 acting roles & a dozen directing jobs in order to make \"Gandhi\"",
-      "answer": "Sir Richard Attenborough",
+      "question": "Walk through Philly's Pennypack Park, not far from Temple University, & you might see a great horned one of these birds",
+      "answer": "an owl",
       "is_daily_double": false,
-      "id": "44546"
+      "id": "444292"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "FAMOUS KNIGHTS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "A WALK IN THE PARK",
       "point_value": 600,
-      "question": "On September 26, 1977 he inaugurated the cheap transatlantic \"Skytrain\"",
-      "answer": "Sir Freddie Laker",
+      "question": "You can walk up Hippie Hill in this alliterative San Francisco park",
+      "answer": "Golden Gate Park",
       "is_daily_double": false,
-      "id": "44547"
+      "id": "444293"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "FAMOUS KNIGHTS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "A WALK IN THE PARK",
       "point_value": 800,
-      "question": "These musical writing partners were knighted 24 years apart, in 1883 & 1907",
-      "answer": "Gilbert & Sullivan",
+      "question": "30-mile Wildwood Trail is in this northwest city's Forest Park; William Clark visited when it was just forest",
+      "answer": "Portland, Oregon",
       "is_daily_double": false,
-      "id": "44548"
+      "id": "444294"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "FAMOUS KNIGHTS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "A WALK IN THE PARK",
       "point_value": 1000,
-      "question": "These 2 knights were part of \"A Passage to India\"; one as director, one in a leading role",
-      "answer": "David Lean & Alec Guinness",
+      "question": "Stop to enjoy the landscaping of Dumbarton Oaks park in this city",
+      "answer": "D.C., or Washington, D.C.",
       "is_daily_double": false,
-      "id": "44549"
+      "id": "444295"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "MAPS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "FAMILIAR BRANDS IN SONGS",
       "point_value": 200,
-      "question": "This continental name 1st appeared on a map in 1507",
-      "answer": "America",
+      "question": "OutKast instructed, \"Shake it like\" this; the company said, no, don't—that can actually hurt the image",
+      "answer": "a Polaroid picture",
       "is_daily_double": false,
-      "id": "44550"
+      "id": "444296"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "MAPS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "FAMILIAR BRANDS IN SONGS",
       "point_value": 400,
-      "question": "While the term \"map\" refers particularly to land area, this term refers to marine maps",
-      "answer": "charts",
+      "question": "This Meghan Trainor tune says, \"I see the magazines working that Photoshop, we know that...ain't real\"",
+      "answer": "\"All About That Bass\"",
       "is_daily_double": false,
-      "id": "44551"
+      "id": "444297"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "MAPS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "FAMILIAR BRANDS IN SONGS",
       "point_value": 600,
-      "question": "Until the 1500s maps were based on writings of this Greek geographer & astronomer",
-      "answer": "Ptolemy",
+      "question": "In \"The Boys of Summer\", Don Henley sings, \"You got that hair slicked back\" & these Ray-Bans on",
+      "answer": "Wayfarers",
       "is_daily_double": false,
-      "id": "44552"
+      "id": "444298"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "MAPS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "FAMILIAR BRANDS IN SONGS",
       "point_value": 800,
-      "question": "Type of map that depicts land configurations with contour lines & shading",
-      "answer": "topographical (relief)",
+      "question": "Grey Poupon & Evian are featured in this No. 1 hit by Kendrick Lamar",
+      "answer": "\"HUMBLE.\"",
       "is_daily_double": false,
-      "id": "44553"
+      "id": "444299"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "MAPS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "FAMILIAR BRANDS IN SONGS",
       "point_value": 1000,
-      "question": "The vertical & horizontal lines of a map's grids cross at points called these",
-      "answer": "coordinates",
+      "question": "Lorde was still a teenager when she wrote \"Royals\", which namechecks Cristal & this French vodka",
+      "answer": "Grey Goose",
       "is_daily_double": false,
-      "id": "44554"
+      "id": "444300"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "PLAYS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "RECENT BOOKS",
       "point_value": 200,
-      "question": "\"Inherit the Wind\" was inspired by this famous trial, & we're not monkeying around",
-      "answer": "Scopes Monkey Trial",
+      "question": "This actress's grandmother described Southern women as \"Whiskey in a Teacup\", the title of her 2018 book",
+      "answer": "(Reese) Witherspoon",
       "is_daily_double": false,
-      "id": "44555"
+      "id": "444301"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "PLAYS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "RECENT BOOKS",
       "point_value": 400,
-      "question": "He rewrote his 1st full-length play \"Battle of Angels\" & called it \"Orpheus Descending\"",
-      "answer": "Tennessee Williams",
+      "question": "This co-founder of CAA & onetime Disney president wrote a very candid 2018 memoir",
+      "answer": "Michael Ovitz",
       "is_daily_double": false,
-      "id": "44556"
+      "id": "444302"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "PLAYS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "RECENT BOOKS",
       "point_value": 600,
-      "question": "Of a gate, a bandit or a Buddhist priest, what Rashomon is in the play \"Rashomon\"",
-      "answer": "gate",
+      "question": "This author of \"The Kite Runner\" wrote \"Sea Prayer\" in response to the current refugee crisis",
+      "answer": "Khaled Hosseini",
       "is_daily_double": false,
-      "id": "44557"
+      "id": "444303"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "PLAYS",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "RECENT BOOKS",
       "point_value": 800,
-      "question": "His offbeat play \"The Skin of our Teeth\" features a talking baby dinosaur",
-      "answer": "Thornton Wilder",
-      "is_daily_double": false,
-      "id": "44558"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "PLAYS",
-      "point_value": 1000,
-      "question": "When this playwright 1st presented \"Medea\" in an Athenian drama contest, it came in last",
-      "answer": "Euripides",
-      "is_daily_double": false,
-      "id": "44559"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "SCIENCE",
-      "point_value": 200,
-      "question": "Part of your body in which you might find an amalgam of silver",
-      "answer": "teeth (fillings)",
-      "is_daily_double": false,
-      "id": "44560"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "SCIENCE",
-      "point_value": 400,
-      "question": "At sea level the speed of this is 332 meters per second",
-      "answer": "sound",
-      "is_daily_double": false,
-      "id": "44561"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "SCIENCE",
-      "point_value": 600,
-      "question": "On contact with air, phosphorus will do this",
-      "answer": "ignite",
-      "is_daily_double": false,
-      "id": "44562"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "SCIENCE",
-      "point_value": 800,
-      "question": "The federal government's \"Superfund\" program cleans these up",
-      "answer": "toxic waste dumps",
-      "is_daily_double": false,
-      "id": "44563"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "SCIENCE",
-      "point_value": 1000,
-      "question": "A foot-candle is a unit of illumination & a foot-pound is a unit of this",
-      "answer": "work",
+      "question": "This 3-named historian studied Lincoln, Teddy Roosevelt, FDR & LBJ for her book \"Leadership in Turbulent Times\"",
+      "answer": "Doris Kearns Goodwin",
       "is_daily_double": true,
-      "id": "44564"
+      "id": "444304"
     },
     {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "THE 1970s",
-      "point_value": 200,
-      "question": "On July 9, 1971 Henry Kissinger visited this Asian capital secretly",
-      "answer": "Peking",
-      "is_daily_double": false,
-      "id": "44565"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "THE 1970s",
-      "point_value": 400,
-      "question": "He escaped 2 assassination attempts in September 1975",
-      "answer": "Gerald R. Ford",
-      "is_daily_double": false,
-      "id": "44566"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "THE 1970s",
-      "point_value": 600,
-      "question": "President Nixon signed the bill November 16, 1973 to build this 789-mile-long project",
-      "answer": "Alaska Pipeline",
-      "is_daily_double": true,
-      "id": "44567"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "THE 1970s",
-      "point_value": 800,
-      "question": "In 1975 NASA launched Viking I & II, & in 1977 launched 2 space probes with this name",
-      "answer": "Voyager",
-      "is_daily_double": false,
-      "id": "44568"
-    },
-    {
-      "air_date": "1988-11-01",
-      "round": "2",
-      "category": "THE 1970s",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "RECENT BOOKS",
       "point_value": 1000,
-      "question": "In September 1971 the Arab Republic of Egypt was proclaimed & they no longer used this former name",
-      "answer": "United Arab Republic",
+      "question": "He wrote \"Little Children\", covered high school in \"Election\", then gave us \"Mrs. Fletcher\", whose son is off to college",
+      "answer": "Tom Perotta",
       "is_daily_double": false,
-      "id": "44569"
+      "id": "444305"
     },
     {
-      "air_date": "1988-11-01",
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "SHOOTING BLANKS",
+      "point_value": 200,
+      "question": "1998 U.S. & British bombing of Iraq: Operation ____ Fox",
+      "answer": "Desert Fox",
+      "is_daily_double": false,
+      "id": "444306"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "SHOOTING BLANKS",
+      "point_value": 400,
+      "question": "1862 Confederate victory at a Blue Ridge sore spot: Battle of ____ Ferry",
+      "answer": "Harpers",
+      "is_daily_double": false,
+      "id": "444307"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "SHOOTING BLANKS",
+      "point_value": 600,
+      "question": "Battleship nicknamed \"Mighty Mo\": USS ____",
+      "answer": "Missouri",
+      "is_daily_double": false,
+      "id": "444308"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "SHOOTING BLANKS",
+      "point_value": 800,
+      "question": "1904-05 fight in the Far East: Russo-____ War",
+      "answer": "Japanese",
+      "is_daily_double": false,
+      "id": "444309"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "SHOOTING BLANKS",
+      "point_value": 1000,
+      "question": "3-winged mount of the Red Baron: Fokker ____",
+      "answer": "triplane",
+      "is_daily_double": false,
+      "id": "444310"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "WHAT A CIRCUS!",
+      "point_value": 200,
+      "question": "This name for the one in charge of the big top is also an appropriate title for Sauron",
+      "answer": "the ringmaster",
+      "is_daily_double": false,
+      "id": "444311"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "WHAT A CIRCUS!",
+      "point_value": 400,
+      "question": "Mario Zacchini, AKA the \"human\" this, once said, \"Flying isn't the hard part, landing in the net is\"",
+      "answer": "a cannonball",
+      "is_daily_double": false,
+      "id": "444312"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "WHAT A CIRCUS!",
+      "point_value": 600,
+      "question": "Caught by his brother, in 1982 Miguel Vasquez did the first quadruple somersault using this apparatus",
+      "answer": "a trapeze",
+      "is_daily_double": false,
+      "id": "444313"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "WHAT A CIRCUS!",
+      "point_value": 800,
+      "question": "Pierrot & grotesque are 2 of the white-faced these you may see at the circus",
+      "answer": "a clown",
+      "is_daily_double": false,
+      "id": "444314"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "1",
+      "category": "WHAT A CIRCUS!",
+      "point_value": 1000,
+      "question": "In 1902 Will Rogers joined Texas Jack's American circus as a bronco rider & trick artist using these",
+      "answer": "a lasso",
+      "is_daily_double": false,
+      "id": "444315"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "A LONG, LONG TIME AGO",
+      "point_value": 400,
+      "question": "This always frozen subsoil started forming around the time of Earth's first glaciation, 2 billion-plus years ago",
+      "answer": "permafrost",
+      "is_daily_double": false,
+      "id": "444316"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "A LONG, LONG TIME AGO",
+      "point_value": 800,
+      "question": "Erosion by glaciers created the lakes of these mountains, including Lake Garda & Lake Lucerne",
+      "answer": "the Alps",
+      "is_daily_double": false,
+      "id": "444317"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "A LONG, LONG TIME AGO",
+      "point_value": 1200,
+      "question": "Don't call Ayla in \"The Clan of the Cave Bear\" a Neanderthal—she's this kind of human that emerged later, around 40,000 B.C.",
+      "answer": "a Cro Magnon",
+      "is_daily_double": false,
+      "id": "444318"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "A LONG, LONG TIME AGO",
+      "point_value": 1600,
+      "question": "Pangea, one of these, formed around 300 million & broke up around 200 million years ago",
+      "answer": "a supercontinent",
+      "is_daily_double": false,
+      "id": "444319"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "A LONG, LONG TIME AGO",
+      "point_value": 2000,
+      "question": "This dinosaur of 100 million+ years ago got its name because its teeth resembled those of a lizard that's still around",
+      "answer": "an iguanodon",
+      "is_daily_double": false,
+      "id": "444320"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "AFRICAN-AMERICAN ACTRESSES",
+      "point_value": 400,
+      "question": "She's played a Desperate Housewife & the scheming Wilhemina on \"Ugly Betty\"",
+      "answer": "(Vanessa) Williams",
+      "is_daily_double": false,
+      "id": "444321"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "AFRICAN-AMERICAN ACTRESSES",
+      "point_value": 800,
+      "question": "Jennifer Hudson, Beyonce & Anika Noni Rose are the singing trio in this film adaptation of a Broadway show",
+      "answer": "Dreamgirls",
+      "is_daily_double": false,
+      "id": "444322"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "AFRICAN-AMERICAN ACTRESSES",
+      "point_value": 1200,
+      "question": "The mom of TV's Huxtable family, in 2004 she became the first black actress to win the Tony for a leading role in a play",
+      "answer": "Phylicia Rashad",
+      "is_daily_double": false,
+      "id": "444323"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "AFRICAN-AMERICAN ACTRESSES",
+      "point_value": 1600,
+      "question": "Maidie Norman, the maid who got offed by Bette Davis in this 1962 film, rewrote her lines so they wouldn't sound so stereotypical",
+      "answer": "What Ever Happened to Baby Jane?",
+      "is_daily_double": false,
+      "id": "444324"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "AFRICAN-AMERICAN ACTRESSES",
+      "point_value": 2000,
+      "question": "Awarded an honorary Oscar in 2018, she has a 6-decade acting career that includes \"Roots\" & \"The Help\"",
+      "answer": "Cicely Tyson",
+      "is_daily_double": false,
+      "id": "444325"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "ART & ARTISTS",
+      "point_value": 400,
+      "question": "A first century B.C. writer said of sculptor Praxiteles that he imbued this material with the passions of the soul",
+      "answer": "marble",
+      "is_daily_double": false,
+      "id": "444326"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "ART & ARTISTS",
+      "point_value": 800,
+      "question": "Last name of the family that includes 3 generations of artists—illustrator N.C., Andrew & Jamie",
+      "answer": "Wyeth",
+      "is_daily_double": false,
+      "id": "444327"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "ART & ARTISTS",
+      "point_value": 1200,
+      "question": "He worked with Giorgione on frescos in 1508, then took over as Venice's greatest 1-named painter",
+      "answer": "Titian",
+      "is_daily_double": false,
+      "id": "444328"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "ART & ARTISTS",
+      "point_value": 1600,
+      "question": "Picasso saw himself & this painter as the Wright Brothers of Cubism & even called him \"Wilbur\"",
+      "answer": "Braque",
+      "is_daily_double": false,
+      "id": "444329"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "ART & ARTISTS",
+      "point_value": 2000,
+      "question": "In 1504 Durer tried to show perfect human forms in this pair, each holding a tree branch",
+      "answer": "Adam and Eve",
+      "is_daily_double": true,
+      "id": "444330"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "CROSSWORD CLUES \"V\"",
+      "point_value": 400,
+      "question": "Part of a bride's ensemble (4)",
+      "answer": "her veil",
+      "is_daily_double": false,
+      "id": "444331"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "CROSSWORD CLUES \"V\"",
+      "point_value": 800,
+      "question": "The heart, lungs, liver, kidneys, etc. (7)",
+      "answer": "viscera",
+      "is_daily_double": false,
+      "id": "444332"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "CROSSWORD CLUES \"V\"",
+      "point_value": 1200,
+      "question": "Ear-splitting World Cup noisemaker (8)",
+      "answer": "a vuvuzela",
+      "is_daily_double": false,
+      "id": "444333"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "CROSSWORD CLUES \"V\"",
+      "point_value": 1600,
+      "question": "The left-hand page of a book or manuscript (5)",
+      "answer": "the verso",
+      "is_daily_double": false,
+      "id": "444334"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "CROSSWORD CLUES \"V\"",
+      "point_value": 2000,
+      "question": "An early bike or trike (10)",
+      "answer": "a velocipede",
+      "is_daily_double": false,
+      "id": "444335"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "DATES",
+      "point_value": 400,
+      "question": "1918 date when WWI combat officially ceased",
+      "answer": "November 11",
+      "is_daily_double": false,
+      "id": "444336"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "DATES",
+      "point_value": 800,
+      "question": "2018 date on which Mark Hamill, shamrock & all, was the guest of honor at Dublin's big parade",
+      "answer": "March 17th",
+      "is_daily_double": false,
+      "id": "444337"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "DATES",
+      "point_value": 1200,
+      "question": "Until it was moved up to January 20, this was the official presidential inauguration date",
+      "answer": "March 4th",
+      "is_daily_double": false,
+      "id": "444338"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "DATES",
+      "point_value": 1600,
+      "question": "1926 date on which Houdini died",
+      "answer": "October 31st",
+      "is_daily_double": false,
+      "id": "444339"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "DATES",
+      "point_value": 2000,
+      "question": "The Dominion of Canada was proclaimed on this date in 1867",
+      "answer": "July 1st",
+      "is_daily_double": false,
+      "id": "444340"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "INTERNATIONAL DISPUTES",
+      "point_value": 400,
+      "question": "The 1993 Cherbourg dispute was between Britain & France over fishing rights in & around this island group",
+      "answer": "the Channel Islands",
+      "is_daily_double": false,
+      "id": "444341"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "INTERNATIONAL DISPUTES",
+      "point_value": 800,
+      "question": "The self-proclaimed Saharan Arab Democratic Republic disputes the territory of Western Sahara with this nation",
+      "answer": "Morocco",
+      "is_daily_double": true,
+      "id": "444342"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "INTERNATIONAL DISPUTES",
+      "point_value": 1200,
+      "question": "The Abyssinia crisis of 1935-36 was a conflict between these 2 nations, one in Africa & one in Europe",
+      "answer": "Italy and Ethiopia",
+      "is_daily_double": false,
+      "id": "444343"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "INTERNATIONAL DISPUTES",
+      "point_value": 1600,
+      "question": "A 2012 Japan Times editorial accused China of engaging in this force-based \"diplomacy\" named for a type of warship",
+      "answer": "gunboat",
+      "is_daily_double": false,
+      "id": "444344"
+    },
+    {
+      "air_date": "2019-02-27",
+      "round": "2",
+      "category": "INTERNATIONAL DISPUTES",
+      "point_value": 2000,
+      "question": "Falklands foes Argentina & the U.K. also bicker over the South these Islands, an old name for far-off Hawaii",
+      "answer": "the South Sandwich Islands",
+      "is_daily_double": false,
+      "id": "444345"
+    },
+    {
+      "air_date": "2019-02-27",
       "round": "3",
-      "category": "POLITICIANS",
+      "category": "20th CENTURY HISTORY",
       "point_value": 0,
-      "question": "Carl Hayden represented this state in Congress from when it joined the Union until 1969",
-      "answer": "Arizona",
+      "question": "Interpreting for Vaclav Havel, future ambassador Rita Klimova gave us this phrase for a smooth change of government",
+      "answer": "the velvet revolution",
       "is_daily_double": false,
-      "id": "44570"
+      "id": "444346"
     }
   ]
 }
