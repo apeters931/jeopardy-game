@@ -1,616 +1,586 @@
 {
-  "id": "2eadd966811add2c",
-  "air_date": "2009-02-04",
+  "id": "0f6f9e87a4779d45",
+  "air_date": "1997-04-03",
   "questions": [
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FAMILIAR PHRASES",
+      "category": "20th CENTURY POP CULTURE",
+      "point_value": 100,
+      "question": "Hunter S. Thompson's first book was about this motorcycle gang",
+      "answer": "Hell's Angels",
+      "is_daily_double": false,
+      "id": "153205"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "20th CENTURY POP CULTURE",
       "point_value": 200,
-      "question": "A great fuss about something trivial is \"a tempest in\" this, like chip's mother",
-      "answer": "a teapot",
+      "question": "In 1982 this magazine company condensed the Bible",
+      "answer": "Reader's Digest",
       "is_daily_double": false,
-      "id": "309592"
+      "id": "153206"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FAMILIAR PHRASES",
+      "category": "20th CENTURY POP CULTURE",
+      "point_value": 300,
+      "question": "D.J. Alan Freed received partial composer credit on this singer's \"Maybellene\"",
+      "answer": "Chuck Berry",
+      "is_daily_double": false,
+      "id": "153207"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "20th CENTURY POP CULTURE",
       "point_value": 400,
-      "question": "If we could find him, a soldier who's gone AWOL could tell us that AWOL stands for this",
-      "answer": "Absent Without Leave",
+      "question": "Founded in 1934, this corporation provides recorded music to subscribers like restaurants & supermarkets",
+      "answer": "Muzak",
       "is_daily_double": false,
-      "id": "309593"
+      "id": "153208"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FAMILIAR PHRASES",
-      "point_value": 600,
-      "question": "In a song he wrote during WWII Frank Loesser popularized the phrase, \"Praise the lord and pass\" this",
-      "answer": "the ammunition",
+      "category": "20th CENTURY POP CULTURE",
+      "point_value": 500,
+      "question": "In 1996 she \"Singled Out\" guys & gals in an MTV game show",
+      "answer": "Jenny McCarthy",
       "is_daily_double": false,
-      "id": "309594"
+      "id": "153209"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FAMILIAR PHRASES",
-      "point_value": 800,
-      "question": "From \"Casey at the Bat\", when there's a letdown or disappointment \"There is no joy in\" this place",
-      "answer": "Mudville",
+      "category": "ANIMALS",
+      "point_value": 100,
+      "question": "The Tiger Swallowtail & Zebra Swallowtail are species of this insect",
+      "answer": "Butterfly",
+      "is_daily_double": false,
+      "id": "153210"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "ANIMALS",
+      "point_value": 200,
+      "question": "These medicinal worms were once used to treat headaches & mental illnesses",
+      "answer": "Leeches",
+      "is_daily_double": false,
+      "id": "153211"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "ANIMALS",
+      "point_value": 300,
+      "question": "This rodent in the genus Neotoma is named for its habit of hoarding small objects",
+      "answer": "Pack rat",
+      "is_daily_double": false,
+      "id": "153212"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "ANIMALS",
+      "point_value": 400,
+      "question": "Also called a warrigal, this wild dog is one of the few nonmarsupial mammals of Australia",
+      "answer": "Dingo",
+      "is_daily_double": false,
+      "id": "153213"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "ANIMALS",
+      "point_value": 500,
+      "question": "This catlike carnivore of Africa is valued for its musk",
+      "answer": "Civet",
+      "is_daily_double": false,
+      "id": "153214"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "DANCE",
+      "point_value": 100,
+      "question": "Some trace this American dance back to the musical theatre star Harry Fox",
+      "answer": "Foxtrot",
+      "is_daily_double": false,
+      "id": "153215"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "DANCE",
+      "point_value": 200,
+      "question": "The czardas is the national dance of this country & Liszt used it as a basis for his rhapsodies",
+      "answer": "Hungary",
+      "is_daily_double": false,
+      "id": "153216"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "DANCE",
+      "point_value": 300,
+      "question": "\"Que Alegria Es Cosa Buena\", this Los Del Rio dance hit has taken the world by storm",
+      "answer": "\"Macarena\"",
+      "is_daily_double": false,
+      "id": "153217"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "DANCE",
+      "point_value": 400,
+      "question": "A fierce competition in this Mideast specialty might be called \"navel warfare\"",
+      "answer": "Belly dancing",
+      "is_daily_double": false,
+      "id": "153218"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "DANCE",
+      "point_value": 500,
+      "question": "First popular in Paris music halls around 1840 & considered vulgar, its name is French for \"gossip\"",
+      "answer": "Can-Can",
+      "is_daily_double": false,
+      "id": "153219"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "PRODUCE",
+      "point_value": 100,
+      "question": "Introduced to Ireland in the 1600s, a 6-ounce one, without butter & sour cream, has about 130 calories",
+      "answer": "Potato",
+      "is_daily_double": false,
+      "id": "153220"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "PRODUCE",
+      "point_value": 200,
+      "question": "Tokay or Emperor ones of these have about 40 calories; 10 Thompson seedless ones, about 35",
+      "answer": "Grapes",
+      "is_daily_double": false,
+      "id": "153221"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "PRODUCE",
+      "point_value": 300,
+      "question": "Depending on the variety, you may find 8-24 rows of kernels on one of these",
+      "answer": "Ear of corn",
+      "is_daily_double": false,
+      "id": "153222"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "PRODUCE",
+      "point_value": 400,
+      "question": "Florence's Catherine de Medici supposedly liked this; that's why dishes with it are \"A la Florentine\"",
+      "answer": "Spinach",
       "is_daily_double": true,
-      "id": "309595"
+      "id": "153223"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FAMILIAR PHRASES",
-      "point_value": 1000,
-      "question": "The future is inevitable, at least according to this phrase translated from the Latin \"iacta alea est\"",
-      "answer": "the die is cast",
+      "category": "PRODUCE",
+      "point_value": 500,
+      "question": "Ache is a wild variety of this vegetable that when eaten \"raw, develops the jaw\"",
+      "answer": "Celery",
       "is_daily_double": false,
-      "id": "309596"
+      "id": "153224"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FUNERAL OFFICIANTS",
+      "category": "REDUNDANCY & REPETITION",
+      "point_value": 100,
+      "question": "The name of this, the world's largest desert, means \"desert\"",
+      "answer": "Sahara",
+      "is_daily_double": false,
+      "id": "153225"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "REDUNDANCY & REPETITION",
       "point_value": 200,
-      "question": "Joseph Hopkins Twichell, this man's \"Tramp Abroad\" traveling companion, conducted his funeral service",
-      "answer": "Mark Twain",
+      "question": "The phrase \"ATM machine\" is redundant because ATM stands for this",
+      "answer": "Automated/Automatic Teller Machine",
       "is_daily_double": false,
-      "id": "309597"
+      "id": "153226"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FUNERAL OFFICIANTS",
+      "category": "REDUNDANCY & REPETITION",
+      "point_value": 300,
+      "question": "We admit there's some redundancy in the \"Jeopardy!\" category title \"U.S.\" these",
+      "answer": "States",
+      "is_daily_double": false,
+      "id": "153227"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "REDUNDANCY & REPETITION",
       "point_value": 400,
-      "question": "The Archbishop of Canterbury who presided over this royal's 2002 service was the ninth in her long life",
-      "answer": "the Queen Mother",
+      "question": "The name of this site includes the Spanish word for tar, so L.A. tourists are visiting the the tar tar pits",
+      "answer": "La Brea Tar Pits",
       "is_daily_double": false,
-      "id": "309598"
+      "id": "153228"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FUNERAL OFFICIANTS",
-      "point_value": 600,
-      "question": "In April 2005 Joseph Ratzinger officiated at this man's funeral",
-      "answer": "John Paul II",
+      "category": "REDUNDANCY & REPETITION",
+      "point_value": 500,
+      "question": "It's an opinion reached by a group as a whole; adding the word \"general\" is superfluous",
+      "answer": "Consensus",
       "is_daily_double": false,
-      "id": "309599"
+      "id": "153229"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FUNERAL OFFICIANTS",
-      "point_value": 800,
-      "question": "This Arizona senator's sendoff in 1998 was presided over by Rev. Carlozzi & Rabbi Plotkin",
-      "answer": "Barry Goldwater",
+      "category": "TRAVEL CANADA",
+      "point_value": 100,
+      "question": "Kids compete in the Little Britches Rodeo in High River, near this city known for its \"stampede\"",
+      "answer": "Calgary",
       "is_daily_double": false,
-      "id": "309600"
+      "id": "153230"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "FUNERAL OFFICIANTS",
-      "point_value": 1000,
-      "question": "Ralph Abernathy conducted his friend Martin Luther King Jr.'s funeral service at this church",
-      "answer": "Ebenezer Baptist Church",
-      "is_daily_double": false,
-      "id": "309601"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "PODGE-POURRI",
+      "category": "TRAVEL CANADA",
       "point_value": 200,
-      "question": "In Esperanto \"no man is an\" insulo, this",
-      "answer": "an island",
+      "question": "The Bat Cave in this capital of Ontario displays 3,000 life-like vinyl & wax bats in a walk-through tunnel",
+      "answer": "Toronto",
       "is_daily_double": false,
-      "id": "309602"
+      "id": "153231"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "PODGE-POURRI",
+      "category": "TRAVEL CANADA",
+      "point_value": 300,
+      "question": "Victoria, B.C. boasts a replica of the famous thatched cottage of this woman, Shakespeare's wife",
+      "answer": "Anne Hathaway",
+      "is_daily_double": false,
+      "id": "153232"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "1",
+      "category": "TRAVEL CANADA",
       "point_value": 400,
-      "question": "It began in 1986 as a 20-person Summer Solstice Fest at S.F.'s Baker Beach; in 2008, 49,599 went, but to a different place",
-      "answer": "Burning Man",
+      "question": "The Just For Laughs Comedy Festival in this Quebec city spawned its own museum of humor",
+      "answer": "Montreal",
       "is_daily_double": false,
-      "id": "309603"
+      "id": "153233"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "1",
-      "category": "PODGE-POURRI",
-      "point_value": 600,
-      "question": "Don't take \"four score & seven years\" to tell us it equals this many total years",
-      "answer": "87",
+      "category": "TRAVEL CANADA",
+      "point_value": 500,
+      "question": "Tea leaves are read at the 1918 Chocolate Shop, the oldest restaurant in this Manitoba capital",
+      "answer": "Winnipeg",
       "is_daily_double": false,
-      "id": "309604"
+      "id": "153234"
     },
     {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "PODGE-POURRI",
-      "point_value": 800,
-      "question": "This composer's Nibelungs stopped working Feb. 13, 1883",
-      "answer": "Wagner",
-      "is_daily_double": false,
-      "id": "309605"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "PODGE-POURRI",
-      "point_value": 1000,
-      "question": "\"Dynam\" is a combining form meaning this 5-letter word that can precede drill, broker or brake",
-      "answer": "power",
-      "is_daily_double": false,
-      "id": "309606"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "ROTTEN POETRY ABOUT GOOD POETS",
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "\"ANG\"ST",
       "point_value": 200,
-      "question": "Okay, we've been savin' / His poem, \"The Raven\" / But to go even deeper / Check out \"The Sleeper\"",
-      "answer": "(Edgar Allan) Poe",
+      "question": "It's the slant or bias reporters give their stories",
+      "answer": "Angle",
       "is_daily_double": false,
-      "id": "309607"
+      "id": "153257"
     },
     {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "ROTTEN POETRY ABOUT GOOD POETS",
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "\"ANG\"ST",
       "point_value": 400,
-      "question": "Our New Year's are fine / 'Cause he wrote \"Auld Lang Syne\" / His pen was hot, man / He's the national poet of Scotland",
-      "answer": "(Robert) Burns",
+      "question": "This procedure, an X-ray of blood vessels, can tell you if you have a blood clot or aneurysm",
+      "answer": "Angiogram",
       "is_daily_double": false,
-      "id": "309608"
+      "id": "153258"
     },
     {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "ROTTEN POETRY ABOUT GOOD POETS",
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "\"ANG\"ST",
       "point_value": 600,
-      "question": "Blind by 1652 / 22 years of life remained / Still much for him to do / Like pen \"Paradise Regained\"",
-      "answer": "Milton",
+      "question": "It's one of the few types of cakes not loaded with fat",
+      "answer": "Angel food",
       "is_daily_double": false,
-      "id": "309609"
+      "id": "153259"
     },
     {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "ROTTEN POETRY ABOUT GOOD POETS",
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "\"ANG\"ST",
       "point_value": 800,
-      "question": "Remember your classes / His \"Bells and Pomegranates\" collection / Includes \"Pippa Passes\"",
-      "answer": "Robert Browning",
+      "question": "Last name of the Updike character nicknamed \"Rabbit\"",
+      "answer": "Harry \"Rabbit\" Angstrom",
       "is_daily_double": false,
-      "id": "309610"
+      "id": "153260"
     },
     {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "ROTTEN POETRY ABOUT GOOD POETS",
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "\"ANG\"ST",
       "point_value": 1000,
-      "question": "A 19th c. shut-in / We really don't mean to butt in / Her \"A Route of Evanescence\" / Would've thrilled Donald Pleasence",
-      "answer": "Emily Dickinson",
+      "question": "Jimmy Porter represents the English class system in this John Osborne play",
+      "answer": "Look Back In Anger",
       "is_daily_double": false,
-      "id": "309611"
+      "id": "153261"
     },
     {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "THEIR GREATEST HITS ALBUMS",
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "AROUND THE WORLD",
       "point_value": 200,
-      "question": "\"The Immaculate Collection\" (1990)",
-      "answer": "Madonna",
+      "question": "Founded in 1611, the University of Santo Tomas in Manila is this country's oldest",
+      "answer": "Philippines",
       "is_daily_double": false,
-      "id": "309612"
+      "id": "153235"
     },
     {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "THEIR GREATEST HITS ALBUMS",
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "AROUND THE WORLD",
       "point_value": 400,
-      "question": "\"Forty Licks\" (2002) & \"Hot Rocks: 1964-1971\"",
-      "answer": "The Rolling Stones",
+      "question": "Before it received its present name, this \"colorful\" South African river was called the Groot",
+      "answer": "Orange River",
       "is_daily_double": false,
-      "id": "309613"
+      "id": "153236"
     },
     {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "THEIR GREATEST HITS ALBUMS",
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "AROUND THE WORLD",
       "point_value": 600,
-      "question": "\"Greatest Hits: Straight Up!\" (2007)",
-      "answer": "Paula Abdul",
-      "is_daily_double": false,
-      "id": "309614"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "THEIR GREATEST HITS ALBUMS",
-      "point_value": 800,
-      "question": "\"My Generation: The Very Best of...\" (1996)",
-      "answer": "The Who",
-      "is_daily_double": false,
-      "id": "309615"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "THEIR GREATEST HITS ALBUMS",
-      "point_value": 1000,
-      "question": "\"All the Hits: From Surf City to Drag City\" (2004)",
-      "answer": "Jan & Dean",
-      "is_daily_double": false,
-      "id": "309616"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "VETERANS' BENEFITS",
-      "point_value": 200,
-      "question": "For eligible vets, the VA offers guaranteed ones of these with competitive rates & little or no down payment",
-      "answer": "mortgages (home loans)",
-      "is_daily_double": false,
-      "id": "309617"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "VETERANS' BENEFITS",
-      "point_value": 400,
-      "question": "20,000 veterans of this war marched on Washington in 1932 demanding a war bonus that had been promised them",
-      "answer": "World War I",
-      "is_daily_double": false,
-      "id": "309618"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "VETERANS' BENEFITS",
-      "point_value": 600,
-      "question": "In 1988 this president created the cabinet-level Department of Veterans Affairs",
-      "answer": "Ronald Reagan",
-      "is_daily_double": false,
-      "id": "309619"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "VETERANS' BENEFITS",
-      "point_value": 800,
-      "question": "The U.S. government expanded veterans' medical benefits following this conflict that ended in 1975",
-      "answer": "the Vietnam War",
-      "is_daily_double": false,
-      "id": "309620"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "1",
-      "category": "VETERANS' BENEFITS",
-      "point_value": 1000,
-      "question": "The G.I. Bill is officially the SRA, this group's \"Readjustment Act\"",
-      "answer": "Servicemen",
-      "is_daily_double": false,
-      "id": "309621"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "AH, WILDERNESS!",
-      "point_value": 400,
-      "question": "O3, aka this, can be detected many miles downwind from urban centers & can harm forest vegetation",
-      "answer": "ozone",
-      "is_daily_double": false,
-      "id": "309622"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "AH, WILDERNESS!",
-      "point_value": 800,
-      "question": "This term can refer to a decisive \"event\" or to an area that drains to a common waterway",
-      "answer": "a watershed",
-      "is_daily_double": false,
-      "id": "309623"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "AH, WILDERNESS!",
-      "point_value": 1200,
-      "question": "(Kelly of the Clue Crew shows an animation on the monitor.) During rainstorms, forest floors can hold as much as five times their weight in water; the trees' roots hold the saturated soil in place, controlling this",
-      "answer": "erosion",
-      "is_daily_double": false,
-      "id": "309624"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "AH, WILDERNESS!",
-      "point_value": 1600,
-      "question": "In rain forests epiphytes, AKA air plants, grow both in the understory & in this top forest layer",
-      "answer": "the canopy",
-      "is_daily_double": false,
-      "id": "309625"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "AH, WILDERNESS!",
-      "point_value": 2000,
-      "question": "Most endangered species become that way because of the loss of this, Latin for \"it dwells\"",
-      "answer": "habitat",
-      "is_daily_double": false,
-      "id": "309626"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "BEYOND THE HORIZON",
-      "point_value": 400,
-      "question": "Set out like Hemingway on a fishing trip due south from Key West & you eventually reach this nation",
-      "answer": "Cuba",
-      "is_daily_double": false,
-      "id": "309627"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "BEYOND THE HORIZON",
-      "point_value": 800,
-      "question": "Brush up on your kana & kanji if you head due west out of L.A. because you'll need them in this nation you reach",
-      "answer": "Japan",
-      "is_daily_double": false,
-      "id": "309628"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "BEYOND THE HORIZON",
-      "point_value": 1200,
-      "question": "Head due east from Washington, D.C. or New York City & you'll first hit this Southern European country",
-      "answer": "Portugal",
+      "question": "Known for its lovely beaches, Peter Island lies near Tortola in this island group",
+      "answer": "British Virgin Islands",
       "is_daily_double": true,
-      "id": "309629"
+      "id": "153237"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "BEYOND THE HORIZON",
-      "point_value": 1600,
-      "question": "Attu island in the Aleutians is only 560 miles due east of this Russian peninsula",
-      "answer": "Kamchatka",
-      "is_daily_double": false,
-      "id": "309630"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "BEYOND THE HORIZON",
-      "point_value": 2000,
-      "question": "The closest nation to the contiguous U.S. that it doesn't border is this archipelagic country",
-      "answer": "the Bahamas",
-      "is_daily_double": false,
-      "id": "309631"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "EUGENE O'NEILL",
-      "point_value": 400,
-      "question": "In the 1910s O'Neill lived in this region of lower Manhattan where many an artist has found his \"voice\"",
-      "answer": "Greenwich Village",
-      "is_daily_double": false,
-      "id": "309632"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "EUGENE O'NEILL",
+      "category": "AROUND THE WORLD",
       "point_value": 800,
-      "question": "O'Neill was furious when this 18-year-old daughter of his married 54-year-old Charlie Chaplin",
-      "answer": "Oona O'Neill",
+      "question": "This European language is official in Togo, though Ewe, a Kwa language, is more commonly spoken",
+      "answer": "French",
       "is_daily_double": false,
-      "id": "309633"
+      "id": "153238"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "EUGENE O'NEILL",
-      "point_value": 1200,
-      "question": "In 1929 O'Neill's play \"Strange\" this was banned in Boston, so it played in nearby Quincy instead",
-      "answer": "Strange Interlude",
+      "category": "AROUND THE WORLD",
+      "point_value": 1000,
+      "question": "Quetzaltenango is a major city in this Central American country whose national bird is the quetzal",
+      "answer": "Guatemala",
       "is_daily_double": false,
-      "id": "309634"
+      "id": "153239"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "EUGENE O'NEILL",
-      "point_value": 1600,
-      "question": "As a young man O'Neill was fast friends with this reporter & Communist Labor Party co-founder",
-      "answer": "John Reed",
+      "category": "MOVIE TITLE CHARACTERS",
+      "point_value": 200,
+      "question": "Paranormal investigators Egon Spengler, Raymond Stantz & Peter Venkman were this title group",
+      "answer": "Ghostbusters",
       "is_daily_double": false,
-      "id": "309635"
+      "id": "153240"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "EUGENE O'NEILL",
-      "point_value": 2000,
-      "question": "This epic O'Neill work is based partly on the \"Oresteia\" of Aeschylus",
-      "answer": "Mourning Becomes Electra",
+      "category": "MOVIE TITLE CHARACTERS",
+      "point_value": 400,
+      "question": "This silent comic played the title role in \"The Saphead\" & \"Sherlock Jr.\", but not in \"The General\"",
+      "answer": "Buster Keaton",
+      "is_daily_double": false,
+      "id": "153241"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "MOVIE TITLE CHARACTERS",
+      "point_value": 600,
+      "question": "In a 1996 release, they're the 2 lions Val Kilmer & Michael Douglas hunt down",
+      "answer": "The Ghost and the Darkness",
+      "is_daily_double": false,
+      "id": "153242"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "MOVIE TITLE CHARACTERS",
+      "point_value": 800,
+      "question": "In 1993 Wes Studi played this Apache, \"An American Legend\"",
+      "answer": "Geronimo",
+      "is_daily_double": false,
+      "id": "153243"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "MOVIE TITLE CHARACTERS",
+      "point_value": 1000,
+      "question": "In a 1941 classic he dictates: \"Dear Wheeler, you provide the prose poems. I'll provide the war.\"",
+      "answer": "Charles Foster Kane (in \"Citizen Kane\")",
       "is_daily_double": true,
-      "id": "309636"
+      "id": "153244"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "MORE STATELY MANSIONS",
-      "point_value": 400,
-      "question": "This mansion is the official residence of the mayor of New York City",
-      "answer": "Gracie",
+      "category": "NONFICTION",
+      "point_value": 600,
+      "question": "The trylon & perisphere are on the jacket of David Gelernter's book about this 1939 event",
+      "answer": "World's Fair",
       "is_daily_double": false,
-      "id": "309637"
+      "id": "153245"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "MORE STATELY MANSIONS",
+      "category": "NONFICTION",
       "point_value": 800,
-      "question": "Tired of camping in tents at his San Simeon ranch, he told architect Julia Morgan \"to build a little something\"",
-      "answer": "(William Randolph) Hearst",
+      "question": "Jacob Bronowski punned on a Darwin title in this book & TV series about the history of science",
+      "answer": "The Ascent Of Man",
       "is_daily_double": false,
-      "id": "309638"
+      "id": "153246"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "MORE STATELY MANSIONS",
-      "point_value": 1200,
-      "question": "An official residence of Queen Elizabeth, it's the largest occupied castle in the world",
-      "answer": "Windsor Castle",
+      "category": "PSYCHOLOGY",
+      "point_value": 200,
+      "question": "Displacement, denial & rationalization are examples of these mechanisms",
+      "answer": "Defenses",
       "is_daily_double": false,
-      "id": "309639"
+      "id": "153247"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "MORE STATELY MANSIONS",
-      "point_value": 1600,
-      "question": "This chateau just outside of Paris was built in 1623 as a hunting lodge for Louis XIII",
-      "answer": "Versailles",
-      "is_daily_double": false,
-      "id": "309640"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "MORE STATELY MANSIONS",
-      "point_value": 2000,
-      "question": "This 70-room palazzo in Newport, Rhode Island was the Vanderbilts' summer cottage",
-      "answer": "The Breakers",
-      "is_daily_double": false,
-      "id": "309641"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "THE \"ICE\" MAN COMETH",
+      "category": "PSYCHOLOGY",
       "point_value": 400,
-      "question": "Any edible, aromatic vegetable substance added to food for flavor",
-      "answer": "spice",
+      "question": "Extroverts & introverts are opposing types in this Swiss psychiatrist's theory",
+      "answer": "Carl Jung",
       "is_daily_double": false,
-      "id": "309642"
+      "id": "153248"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "THE \"ICE\" MAN COMETH",
+      "category": "PSYCHOLOGY",
+      "point_value": 600,
+      "question": "Early psychologists identified 4 basic skin sensations: warmth, cold, pressure & this",
+      "answer": "Pain",
+      "is_daily_double": false,
+      "id": "153249"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "PSYCHOLOGY",
       "point_value": 800,
-      "question": "A move in baseball that results in an out for you, but advances any runner on base",
-      "answer": "a sacrifice",
+      "question": "Abrreviated PTSD, it can affect anyone who has survived any terrible ordeal",
+      "answer": "Post-Traumatic Stress Disorder",
       "is_daily_double": false,
-      "id": "309643"
+      "id": "153250"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "THE \"ICE\" MAN COMETH",
-      "point_value": 1200,
-      "question": "From the Latin for \"in my view\", it's guidance offered to another",
-      "answer": "advice",
+      "category": "PSYCHOLOGY",
+      "point_value": 1000,
+      "question": "Ritalin use for children has increased greatly for the treatment of this hyperactive disorder",
+      "answer": "ADHD (Attention Deficit Hyperactivity Disorder)",
       "is_daily_double": false,
-      "id": "309644"
+      "id": "153251"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "THE \"ICE\" MAN COMETH",
-      "point_value": 1600,
-      "question": "To lure or lead on by exciting hope or desire",
-      "answer": "entice",
+      "category": "U.S. HISTORY",
+      "point_value": 200,
+      "question": "The 1902 Spooner Act authorized the purchase of this \"zone\" from Colombia",
+      "answer": "Panama Canal Zone",
       "is_daily_double": false,
-      "id": "309645"
+      "id": "153252"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "THE \"ICE\" MAN COMETH",
-      "point_value": 2000,
-      "question": "Governor of a province who rules as the representative of his sovereign",
-      "answer": "a viceroy",
-      "is_daily_double": false,
-      "id": "309646"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "THE HAIRY APE",
+      "category": "U.S. HISTORY",
       "point_value": 400,
-      "question": "He played a trucker whose sidekick was an orangutan named Clyde in \"Every Which Way But Loose\"",
-      "answer": "Clint Eastwood",
+      "question": "Under the 1783 Treaty of Paris, this river became the western boundary of the U.S.",
+      "answer": "Mississippi River",
       "is_daily_double": false,
-      "id": "309647"
+      "id": "153253"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "THE HAIRY APE",
+      "category": "U.S. HISTORY",
+      "point_value": 600,
+      "question": "In 1972 he resigned as attorney general to head CREEP, the president's reelection committee",
+      "answer": "John Mitchell",
+      "is_daily_double": false,
+      "id": "153254"
+    },
+    {
+      "air_date": "1997-04-03",
+      "round": "2",
+      "category": "U.S. HISTORY",
       "point_value": 800,
-      "question": "This cartoon ape lives at Mr. Peebles' pet store—he won't stay sold",
-      "answer": "Magilla Gorilla",
+      "question": "His \"Narrative of the Expedition of an American Squadron to the China Seas & Japan\" was published in 1856",
+      "answer": "Commodore Matthew Perry",
       "is_daily_double": false,
-      "id": "309648"
+      "id": "153255"
     },
     {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "2",
-      "category": "THE HAIRY APE",
-      "point_value": 1200,
-      "question": "Rod Serling co-wrote the screenplay for this 1968 classic—you damned dirty ape!",
-      "answer": "Planet of the Apes",
+      "category": "U.S. HISTORY",
+      "point_value": 1000,
+      "question": "This Denison, Texas native had never held elective office before he was U.S. president",
+      "answer": "Dwight D. Eisenhower",
       "is_daily_double": false,
-      "id": "309649"
+      "id": "153256"
     },
     {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "THE HAIRY APE",
-      "point_value": 1600,
-      "question": "Alisa Berk played Kala, the primate mother, in this 1984 film subtitled \"The Legend of Tarzan, Lord of the Apes\"",
-      "answer": "Greystoke",
-      "is_daily_double": false,
-      "id": "309650"
-    },
-    {
-      "air_date": "2009-02-04",
-      "round": "2",
-      "category": "THE HAIRY APE",
-      "point_value": 2000,
-      "question": "He's the wise shaman baboon in \"The Lion King\"",
-      "answer": "Rafiki",
-      "is_daily_double": false,
-      "id": "309651"
-    },
-    {
-      "air_date": "2009-02-04",
+      "air_date": "1997-04-03",
       "round": "3",
-      "category": "20th CENTURY FIRSTS",
+      "category": "INTERNATIONAL SONGS",
       "point_value": 0,
-      "question": "On Oct. 14, 1947 in the Mojave Desert the first of these sounds was made by man; it was the byproduct of another first",
-      "answer": "sonic boom",
+      "question": "Bush poet A.B. Paterson, who died in 1941, wrote the words to this internationally famous song",
+      "answer": "\"Waltzing Matilda\"",
       "is_daily_double": false,
-      "id": "309652"
+      "id": "153262"
     }
   ]
 }
