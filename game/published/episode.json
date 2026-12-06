@@ -1,596 +1,616 @@
 {
-  "id": "336cd4a16973f0ad",
-  "air_date": "2010-12-22",
+  "id": "f23f37342eb6d990",
+  "air_date": "2023-04-04",
   "questions": [
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "1",
-      "category": "GATHER 'ROUND THE \"TRE\"",
+      "category": "ALL THE DAYS OF MY LIFE",
       "point_value": 200,
-      "question": "It's the crime of undermining one's own government",
-      "answer": "treason",
+      "question": "He racked up a number of wedding days: June 11, 1509; Jan, 25, 1533; May 30, 1536; Jan, 6, 1540; July 28, 1540; & July 12, 1543",
+      "answer": "Henry VIII",
       "is_daily_double": false,
-      "id": "334466"
+      "id": "497575"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "1",
-      "category": "GATHER 'ROUND THE \"TRE\"",
+      "category": "ALL THE DAYS OF MY LIFE",
       "point_value": 400,
-      "question": "It's where you'll find a baby in a bough-borne cradle in a popular lullaby",
-      "answer": "the tree tops",
+      "question": "Jawaharlal Nehru's only child, she worked in government before becoming India's first female prime minister",
+      "answer": "Indira Gandhi",
       "is_daily_double": false,
-      "id": "334467"
+      "id": "497576"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "1",
-      "category": "GATHER 'ROUND THE \"TRE\"",
+      "category": "ALL THE DAYS OF MY LIFE",
       "point_value": 600,
-      "question": "Korean War General Oliver Smith said, \"we are not\" doing this, but \"advancing in a different direction\"",
-      "answer": "retreating",
-      "is_daily_double": false,
-      "id": "334468"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "GATHER 'ROUND THE \"TRE\"",
-      "point_value": 800,
-      "question": "You might \"desire\" this urban vehicle that runs on rails & is often powered by electricity",
-      "answer": "a streetcar",
-      "is_daily_double": false,
-      "id": "334469"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "GATHER 'ROUND THE \"TRE\"",
-      "point_value": 1000,
-      "question": "The metropolitan area of this Canadian city of 3.6 million spills off its main island",
-      "answer": "Montreal",
-      "is_daily_double": false,
-      "id": "334470"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "HOLIDAY ALBUMS",
-      "point_value": 200,
-      "question": "Vince Guaraldi's LP from a 1965 TV special about this title animated boy featured \"Christmas Time Is Here\"",
-      "answer": "Charlie Brown",
-      "is_daily_double": false,
-      "id": "334471"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "HOLIDAY ALBUMS",
-      "point_value": 400,
-      "question": "This crooner's 1955 album \"White Christmas\" consisted of 10 songs recorded in 1945",
-      "answer": "Bing Crosby",
-      "is_daily_double": false,
-      "id": "334472"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "HOLIDAY ALBUMS",
-      "point_value": 600,
-      "question": "This saxophonist's \"Miracles: The Holiday Album\" is said to be the bestselling Christmas album of all time",
-      "answer": "Kenny G",
-      "is_daily_double": false,
-      "id": "334473"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "HOLIDAY ALBUMS",
-      "point_value": 800,
-      "question": "\"All I Want For Christmas Is You\" from her \"Merry Christmas\" CD was the first holiday song to sell 1 million downloads",
-      "answer": "Mariah Carey",
-      "is_daily_double": false,
-      "id": "334474"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "HOLIDAY ALBUMS",
-      "point_value": 1000,
-      "question": "This brother-sister duo's 1978 million-selling LP \"Christmas Portrait\" featured \"Merry Christmas, Darling\"",
-      "answer": "the Carpenters",
-      "is_daily_double": false,
-      "id": "334475"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "IN DEFENSE OF FRUITCAKE",
-      "point_value": 200,
-      "question": "In The Bahamas not only is the fruitcake drenched in this potent potable, the ingredients are as well",
-      "answer": "rum",
-      "is_daily_double": false,
-      "id": "334476"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "IN DEFENSE OF FRUITCAKE",
-      "point_value": 400,
-      "question": "In \"Martin Chuzzlewit\", this author called fruitcake \"a geological homemade cake\"",
-      "answer": "Dickens",
-      "is_daily_double": false,
-      "id": "334477"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "IN DEFENSE OF FRUITCAKE",
-      "point_value": 600,
-      "question": "A spicy fruitcake from Italy, panforte means \"strong\" this",
-      "answer": "bread",
-      "is_daily_double": false,
-      "id": "334478"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "IN DEFENSE OF FRUITCAKE",
-      "point_value": 800,
-      "question": "Gugelhupf, a German fruitcake also called turban cake, may date from the effort of these people to conquer the region",
-      "answer": "the Ottomans (or the Turks)",
-      "is_daily_double": false,
-      "id": "334479"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "IN DEFENSE OF FRUITCAKE",
-      "point_value": 1000,
-      "question": "In theirs, the ancient Romans used pine nuts, barley mash & seeds from this red fruit associated with Persephone",
-      "answer": "the pomegranate",
-      "is_daily_double": false,
-      "id": "334480"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "JOYCE TO THE WORLD",
-      "point_value": 200,
-      "question": "Joyce Hall co-founded this greeting card company",
-      "answer": "Hallmark",
-      "is_daily_double": false,
-      "id": "334481"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "JOYCE TO THE WORLD",
-      "point_value": 400,
-      "question": "Familiar to TV viewers as a talk show guest, this psychologist received her Ph.D. from Columbia University",
-      "answer": "Dr. Joyce Brothers",
-      "is_daily_double": false,
-      "id": "334482"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "JOYCE TO THE WORLD",
-      "point_value": 600,
-      "question": "This \"Trees\" poet was posthumously awarded the Croix de Guerre",
-      "answer": "(Joyce) Kilmer",
-      "is_daily_double": false,
-      "id": "334483"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "JOYCE TO THE WORLD",
-      "point_value": 800,
-      "question": "His 1901 essay \"The Day of the Rabblement\" attacked the Irish Literary Theatre for catering to popular taste",
-      "answer": "James Joyce",
-      "is_daily_double": false,
-      "id": "334484"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "JOYCE TO THE WORLD",
-      "point_value": 1000,
-      "question": "You heard it here: Anglo-Irish writer Joyce Cary wrote the comic novel \"The Horse's\" this",
-      "answer": "Mouth",
-      "is_daily_double": false,
-      "id": "334485"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "OH BOY! PRESENTS!",
-      "point_value": 200,
-      "question": "Aspiring rockers will love banging away on the sound percussion pro 5-piece set of these, cymbals included",
-      "answer": "a drum set",
-      "is_daily_double": false,
-      "id": "334486"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "OH BOY! PRESENTS!",
-      "point_value": 400,
-      "question": "Fore! How about a Wham-O equipment set for playing \"golf\" with mini versions of this flying disc",
-      "answer": "a frisbee",
-      "is_daily_double": false,
-      "id": "334487"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "OH BOY! PRESENTS!",
-      "point_value": 600,
-      "question": "For folks living in inclement climes, Senz makes these built to withstand 70 mph winds without turning inside out",
-      "answer": "umbrellas",
-      "is_daily_double": false,
-      "id": "334488"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "OH BOY! PRESENTS!",
-      "point_value": 800,
-      "question": "Maybe someone on your list would like a Bjursta dining table from this retailer (while you're there, pick up some meatballs)",
-      "answer": "IKEA",
-      "is_daily_double": false,
-      "id": "334489"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "OH BOY! PRESENTS!",
-      "point_value": 1000,
-      "question": "Fans of this comedienne's 1970s variety show might enjoy a copy of her best-selling memoir \"This Time Together\"",
-      "answer": "(Carol) Burnett",
-      "is_daily_double": false,
-      "id": "334490"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "ON THE DAY AFTER CHRISTMAS",
-      "point_value": 200,
-      "question": "In 1982 Time magazine named this machine its \"man of the year\"",
-      "answer": "the computer",
-      "is_daily_double": false,
-      "id": "334491"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "ON THE DAY AFTER CHRISTMAS",
-      "point_value": 400,
-      "question": "In Los Angeles in 1966, this African-American holiday was celebrated for the first time",
-      "answer": "Kwanzaa",
-      "is_daily_double": false,
-      "id": "334492"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "1",
-      "category": "ON THE DAY AFTER CHRISTMAS",
-      "point_value": 600,
-      "question": "In 1944 this man's Third Army tanks broke through the German lines surrounding Allied forces at Bastogne",
-      "answer": "General Patton",
+      "question": "He worked to develop a flu vaccine before coming up with one for polio, declared safe on April 12, 1955",
+      "answer": "Jonas Salk",
       "is_daily_double": true,
-      "id": "334493"
+      "id": "497577"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "1",
-      "category": "ON THE DAY AFTER CHRISTMAS",
+      "category": "ALL THE DAYS OF MY LIFE",
       "point_value": 800,
-      "question": "In 1792 this man's trial began in Paris",
-      "answer": "Louis XVI",
+      "question": "His P-51 Mustang took out 5 German planes in a single dogfight in World War II; being first to break the sound barrier came later",
+      "answer": "Chuck Yeager",
       "is_daily_double": false,
-      "id": "334494"
+      "id": "497578"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "1",
-      "category": "ON THE DAY AFTER CHRISTMAS",
+      "category": "ALL THE DAYS OF MY LIFE",
       "point_value": 1000,
-      "question": "In 1776 George Washington & the continental army defeated the Hessians at the battle of this New Jersey city",
-      "answer": "Trenton",
+      "question": "Born into slavery, she wrote under the name Iola, became a newspaper owner & campaigned against lynching",
+      "answer": "Ida B. Wells",
       "is_daily_double": false,
-      "id": "334495"
+      "id": "497579"
     },
     {
-      "air_date": "2010-12-22",
-      "round": "2",
-      "category": "\"PP\"s ON EARTH",
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "GOODNESS & MERCY",
+      "point_value": 200,
+      "question": "What you do when you give up trying to collect a debt; it's paired with \"& forget\"",
+      "answer": "forgive",
+      "is_daily_double": false,
+      "id": "497580"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "GOODNESS & MERCY",
       "point_value": 400,
-      "question": "To go to a higher court to try & reverse a legal judgment",
-      "answer": "to appeal",
+      "question": "Benevolence, or an organization that has 3,000 stores where you can get a tax-deductible receipt when you donate there",
+      "answer": "good will",
       "is_daily_double": false,
-      "id": "334519"
+      "id": "497581"
     },
     {
-      "air_date": "2010-12-22",
-      "round": "2",
-      "category": "\"PP\"s ON EARTH",
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "GOODNESS & MERCY",
+      "point_value": 600,
+      "question": "To phrase a coin, we're giving this word that means to decide not to put an enemy to death",
+      "answer": "a quarter",
+      "is_daily_double": false,
+      "id": "497582"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "GOODNESS & MERCY",
       "point_value": 800,
-      "question": "A student who habitually fails to attend class, or the captain of a naval vessel",
-      "answer": "a skipper",
+      "question": "In 2022 Oklahoma's pardon & parole board made a 3-1 recommendation of this to the governor about an execution; the gov said OK",
+      "answer": "clemency",
       "is_daily_double": false,
-      "id": "334520"
+      "id": "497583"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "GOODNESS & MERCY",
+      "point_value": 1000,
+      "question": "To someone who's upset, you might offer \"Tea &\" this, as in the title of a play",
+      "answer": "Sympathy",
+      "is_daily_double": false,
+      "id": "497584"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "LOOKS GOOD ENOUGH TO EAT",
+      "point_value": 200,
+      "question": "As the saying goes, you can't make this without breaking eggs",
+      "answer": "an omelet",
+      "is_daily_double": false,
+      "id": "497585"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "LOOKS GOOD ENOUGH TO EAT",
+      "point_value": 400,
+      "question": "Named for, & fit for a queen, this pizza has the same colors as the Italian flag",
+      "answer": "Margherita",
+      "is_daily_double": false,
+      "id": "497586"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "LOOKS GOOD ENOUGH TO EAT",
+      "point_value": 600,
+      "question": "These aren't real fruit; they're this confection made from almond paste",
+      "answer": "marzipan",
+      "is_daily_double": false,
+      "id": "497587"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "LOOKS GOOD ENOUGH TO EAT",
+      "point_value": 800,
+      "question": "Yum! It's this dessert with a caramelized sugar top; can't wait to get to the custard below",
+      "answer": "crème brûlée",
+      "is_daily_double": false,
+      "id": "497588"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "LOOKS GOOD ENOUGH TO EAT",
+      "point_value": 1000,
+      "question": "It's a popular street food in Bangkok, but you don't have to go that far to get it",
+      "answer": "pad thai",
+      "is_daily_double": false,
+      "id": "497589"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "REMEMBER RERUNS?",
+      "point_value": 200,
+      "question": "In reruns & syndication, \"Mystery Science Theater\" was followed by \"Hour\", replacing this number",
+      "answer": "3000",
+      "is_daily_double": false,
+      "id": "497590"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "REMEMBER RERUNS?",
+      "point_value": 400,
+      "question": "\"The Andy Griffith Show\" came back around as \"Andy of\" here",
+      "answer": "Mayberry",
+      "is_daily_double": false,
+      "id": "497591"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "REMEMBER RERUNS?",
+      "point_value": 600,
+      "question": "Her \"& Friends\"—Harvey Korman, Vicki Lawrence & others—was a half-hour rerun of her \"Show\"",
+      "answer": "Carol Burnett",
+      "is_daily_double": false,
+      "id": "497592"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "REMEMBER RERUNS?",
+      "point_value": 800,
+      "question": "Ponderosa was a ranch on & a rerun title of this show",
+      "answer": "Bonanza",
+      "is_daily_double": false,
+      "id": "497593"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "REMEMBER RERUNS?",
+      "point_value": 1000,
+      "question": "\"The Best of Groucho\" was a rerun title of this game show",
+      "answer": "You Bet Your Life",
+      "is_daily_double": false,
+      "id": "497594"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "SHALL FOLLOW ME",
+      "point_value": 200,
+      "question": "All the kids in the line must do what the one in front does in this children's game with a 3-word name",
+      "answer": "follow the leader",
+      "is_daily_double": false,
+      "id": "497595"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "SHALL FOLLOW ME",
+      "point_value": 400,
+      "question": "In 2021 the Journal of Fluid Mechanics reported on how these youngsters save their energy by swimming in a line behind their mother",
+      "answer": "ducklings",
+      "is_daily_double": false,
+      "id": "497596"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "SHALL FOLLOW ME",
+      "point_value": 600,
+      "question": "\"We got a mighty\" one of these 6-letter groups, consisting of a bunch of semi trailers following in tow",
+      "answer": "a convoy",
+      "is_daily_double": false,
+      "id": "497597"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "SHALL FOLLOW ME",
+      "point_value": 800,
+      "question": "In 1992 a stolen car followed by the CHP, this organization, became L.A.'s first live TV police chase as KCOP broke into a \"Matlock\" rerun",
+      "answer": "the California Highway Patrol",
+      "is_daily_double": false,
+      "id": "497598"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "SHALL FOLLOW ME",
+      "point_value": 1000,
+      "question": "Proposed by Truman, it theorized that the fall of a noncommunist state to communism could spread to neighboring states",
+      "answer": "the Domino Theory",
+      "is_daily_double": false,
+      "id": "497599"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "THE WORLD OF MIDDLE-EARTH",
+      "point_value": 200,
+      "question": "This is the land where most Hobbits live in Middle-earth",
+      "answer": "the Shire",
+      "is_daily_double": false,
+      "id": "497600"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "THE WORLD OF MIDDLE-EARTH",
+      "point_value": 400,
+      "question": "This creepy guy calls the ring of power his \"precious\"",
+      "answer": "Sméagol (Gollum)",
+      "is_daily_double": false,
+      "id": "497601"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "THE WORLD OF MIDDLE-EARTH",
+      "point_value": 600,
+      "question": "This peak is where the ring was forged & the only place it can be destroyed",
+      "answer": "Mount Doom",
+      "is_daily_double": false,
+      "id": "497602"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "THE WORLD OF MIDDLE-EARTH",
+      "point_value": 800,
+      "question": "Sting is the name Bilbo gives to this possession",
+      "answer": "his sword",
+      "is_daily_double": false,
+      "id": "497603"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "1",
+      "category": "THE WORLD OF MIDDLE-EARTH",
+      "point_value": 1000,
+      "question": "It's the priceless, durable silvery metal mined by the Dwarves of Middle-earth",
+      "answer": "mithril",
+      "is_daily_double": false,
+      "id": "497604"
+    },
+    {
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "\"PP\"s ON EARTH",
+      "category": "\"ODD\"s & \"END\"s",
+      "point_value": 400,
+      "question": "A section at the end of a book, or a vestigial body part",
+      "answer": "an appendix",
+      "is_daily_double": false,
+      "id": "497630"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "\"ODD\"s & \"END\"s",
+      "point_value": 800,
+      "question": "To \"make\" these means to correct a past wrong",
+      "answer": "amends",
+      "is_daily_double": false,
+      "id": "497631"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "\"ODD\"s & \"END\"s",
       "point_value": 1200,
-      "question": "A quantity like extra vitamins, added to make up for a deficiency",
-      "answer": "a supplement",
+      "question": "A popular vote held to decide a single issue",
+      "answer": "a referendum",
       "is_daily_double": false,
-      "id": "334521"
+      "id": "497632"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "\"PP\"s ON EARTH",
+      "category": "\"ODD\"s & \"END\"s",
       "point_value": 1600,
-      "question": "German word for a ghostly double of a living person that haunts its counterpart",
-      "answer": "a doppelgänger",
+      "question": "Absolutely soaked with water",
+      "answer": "sodden",
       "is_daily_double": false,
-      "id": "334522"
+      "id": "497633"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "\"PP\"s ON EARTH",
+      "category": "\"ODD\"s & \"END\"s",
       "point_value": 2000,
-      "question": "Beastly title of a Hermann Hesse novel",
-      "answer": "Steppenwolf",
+      "question": "Hay or straw given to livestock",
+      "answer": "fodder",
       "is_daily_double": false,
-      "id": "334523"
+      "id": "497634"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "CELEBRITY MEMOIRS",
+      "category": "PAINT ME A PICTURE",
       "point_value": 400,
-      "question": "This actress & reality TV star moved into \"Uncharted Territori\" with her 2010 memoir",
-      "answer": "Tori Spelling",
+      "question": "\"The Old Guitarist\" is one of the most famous paintings of this artist's Blue Period",
+      "answer": "Picasso",
       "is_daily_double": false,
-      "id": "334496"
+      "id": "497605"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "CELEBRITY MEMOIRS",
+      "category": "PAINT ME A PICTURE",
       "point_value": 800,
-      "question": "In 2010 you could go-go to the bookstore to buy this lead singer's memoir \"Lips Unsealed\"",
-      "answer": "Belinda Carlisle",
+      "question": "His \"Symphony in White, No. 1\" isn't of his mother, but of his mistress & frequent companion, Joanna Hiffernan",
+      "answer": "Whistler",
       "is_daily_double": false,
-      "id": "334497"
+      "id": "497606"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "CELEBRITY MEMOIRS",
+      "category": "PAINT ME A PICTURE",
       "point_value": 1200,
-      "question": "This rocker hit readers with her best shot in 2010: a memoir called \"Between a Heart and a Rock Place\"",
-      "answer": "Pat Benatar",
-      "is_daily_double": false,
-      "id": "334498"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "2",
-      "category": "CELEBRITY MEMOIRS",
-      "point_value": 1600,
-      "question": "Turning 70, this fabulous star of \"One Million Years B.C.\" took readers \"Beyond the Cleavage\"",
-      "answer": "Raquel Welch",
-      "is_daily_double": false,
-      "id": "334499"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "2",
-      "category": "CELEBRITY MEMOIRS",
-      "point_value": 2000,
-      "question": "\"Growing Up Again\", this TV star's memoir, is subtitled \"Life, Loves, and oh yeah, Diabetes\"",
-      "answer": "Mary Tyler Moore",
-      "is_daily_double": false,
-      "id": "334500"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "2",
-      "category": "COMMON BONDS",
-      "point_value": 400,
-      "question": "A battery, a claim, a checkers piece",
-      "answer": "things you jump",
-      "is_daily_double": false,
-      "id": "334501"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "2",
-      "category": "COMMON BONDS",
-      "point_value": 800,
-      "question": "Spanish punctuation, pineapple cake, people owing $400,000 on a home now worth $300,000",
-      "answer": "upside-down",
-      "is_daily_double": false,
-      "id": "334502"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "2",
-      "category": "COMMON BONDS",
-      "point_value": 1200,
-      "question": "ICE, DARPA, NIST",
-      "answer": "acronyms (of U.S. Government Agencies)",
-      "is_daily_double": false,
-      "id": "334503"
-    },
-    {
-      "air_date": "2010-12-22",
-      "round": "2",
-      "category": "COMMON BONDS",
-      "point_value": 1600,
-      "question": "The Beastie Boys, a Chrysler model, Pauline Kael's workplace",
-      "answer": "New Yorkers",
+      "question": "This 17th century masterpiece has been called \"The Dutch Mona Lisa\"",
+      "answer": "the Girl with a Pearl Earring",
       "is_daily_double": true,
-      "id": "334504"
+      "id": "497607"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "COMMON BONDS",
-      "point_value": 2000,
-      "question": "Pork bellies, talented teenagers, verb tenses",
-      "answer": "(things with) futures",
+      "category": "PAINT ME A PICTURE",
+      "point_value": 1600,
+      "question": "Manet's scandalous \"Le Dejeuner sur l'herbe\" is known as this in English",
+      "answer": "Luncheon on the Grass",
       "is_daily_double": false,
-      "id": "334505"
+      "id": "497608"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "LIFE IS SHORT",
+      "category": "PAINT ME A PICTURE",
+      "point_value": 2000,
+      "question": "Following the Civil War, he turned to scenes of the beach & sea like these three bathers on a beach in his native Massachusetts",
+      "answer": "Winslow Homer",
+      "is_daily_double": false,
+      "id": "497609"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "SPORTS MEDICINE",
       "point_value": 400,
-      "question": "Being only 4'11'' tall didn't stop this artist from painting posters like 1895's \"La Revue Blanche\"",
-      "answer": "Toulouse-Lautrec",
+      "question": "To promote healing, some players receive PRP injections, short for \"platelet-rich\" this",
+      "answer": "plasma",
       "is_daily_double": false,
-      "id": "334506"
+      "id": "497610"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "LIFE IS SHORT",
+      "category": "SPORTS MEDICINE",
+      "point_value": 800,
+      "question": "Lateral epicondylitis is better known as this, which despite its name, isn't limited to guys like Novak Djokovic",
+      "answer": "tennis elbow",
+      "is_daily_double": false,
+      "id": "497611"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "SPORTS MEDICINE",
       "point_value": 1200,
-      "question": "Only 4'6'' he was the first full-blooded Native American President of Mexico",
-      "answer": "Benito Juárez",
+      "question": "Medial tibial stress syndrome is the medical term for this, perhaps caused by increasing the duration or intensity of a run",
+      "answer": "shin splints",
       "is_daily_double": false,
-      "id": "334507"
+      "id": "497612"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "LIFE IS SHORT",
+      "category": "SPORTS MEDICINE",
       "point_value": 1600,
-      "question": "Now a professor at Berkeley all 4'10'' of him served as Clinton's first Labor Secretary",
-      "answer": "Robert Reich",
+      "question": "In 1974 this Los Angeles Dodgers pitcher had ligament surgery & the operation subsequently bore his name",
+      "answer": "Tommy John",
       "is_daily_double": false,
-      "id": "334508"
+      "id": "497613"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "LIFE IS SHORT",
+      "category": "SPORTS MEDICINE",
       "point_value": 2000,
-      "question": "This German epistemological philosopher who lived from 1724 to 1804 was categorically, exactly 5' tall",
-      "answer": "(Immanuel) Kant",
+      "question": "A doctor in the French army lent his name to this part of the foot which athletes are often injuring",
+      "answer": "the Lisfranc joint",
       "is_daily_double": false,
-      "id": "334509"
+      "id": "497614"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "LITERARY CANINES & FELINES",
+      "category": "TARANTINO FILMS",
       "point_value": 400,
-      "question": "In a poem by Edward Lear, the pussy-cat proposes to this bird",
-      "answer": "the owl",
+      "question": "Hitman Samuel L. Jackson gets what he considers \"divine intervention\", as well as a Big Kahuna burger & a Sprite, in this movie",
+      "answer": "Pulp Fiction",
       "is_daily_double": false,
-      "id": "334510"
+      "id": "497615"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "LITERARY CANINES & FELINES",
+      "category": "TARANTINO FILMS",
       "point_value": 800,
-      "question": "After being sold, this Eric Knight collie trekked 400 miles across Scotland to get back to her young master",
-      "answer": "Lassie",
+      "question": "Ears to this 1992 drama in which Mr. Blonde dances around a rough issue",
+      "answer": "Reservoir Dogs",
       "is_daily_double": false,
-      "id": "334511"
+      "id": "497616"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "LITERARY CANINES & FELINES",
+      "category": "TARANTINO FILMS",
       "point_value": 1200,
-      "question": "In \"Macbeth\", a witch is summoned by a familiar named not purplemalkin or greenmalkin but this",
-      "answer": "greymalkin",
+      "question": "\"The D is silent\", says Jamie Foxx as the title character of this 2012 film",
+      "answer": "Django Unchained",
       "is_daily_double": false,
-      "id": "334512"
+      "id": "497617"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "LITERARY CANINES & FELINES",
+      "category": "TARANTINO FILMS",
       "point_value": 1600,
-      "question": "The \"white shaggy dog\" in \"Oliver Twist\" was as mean as his master, this brutal burglar who was brought up in Fagin's gang",
-      "answer": "(Bill) Sikes",
+      "question": "Quentin got creative with World War II history as well as the spelling of the title of this 2009 pic",
+      "answer": "Inglourious Basterds",
       "is_daily_double": false,
-      "id": "334513"
+      "id": "497618"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "LITERARY CANINES & FELINES",
+      "category": "TARANTINO FILMS",
       "point_value": 2000,
-      "question": "One Eye, a wolf, was the father of this Jack London canine; his mother was half-wolf, half-dog",
-      "answer": "White Fang",
+      "question": "Tarantino said this 1997 Pam Grier film \"only cost $12 million. You can't lose... & you don't have to compromise\"",
+      "answer": "Jackie Brown",
       "is_daily_double": false,
-      "id": "334514"
+      "id": "497619"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "MOLECULES",
+      "category": "TURTLES ALL THE WAY DOWN",
+      "point_value": 400,
+      "question": "\"Turtles all the way down\" is an apt description for how the turtle king rules Sala-ma-Sond for a time in this Dr. Seuss story",
+      "answer": "Yertle the Turtle",
+      "is_daily_double": false,
+      "id": "497620"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "TURTLES ALL THE WAY DOWN",
       "point_value": 800,
-      "question": "Molecules of this substance, from the Latin for \"wipe away\", are part water-soluble & part water-insoluble",
-      "answer": "a detergent",
+      "question": "This group of comic book superheroes got their powers from radioactive ooze",
+      "answer": "the Teenage Mutant Ninja Turtles",
       "is_daily_double": false,
-      "id": "334515"
+      "id": "497621"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "MOLECULES",
+      "category": "TURTLES ALL THE WAY DOWN",
       "point_value": 1200,
-      "question": "In 2008 scientists discovered an unusual molecule, with 2 hydrogen bonds, that may clean up this toxic precipitation",
-      "answer": "acid rain",
+      "question": "Built in 1775 by David Bushnell, the Turtle was a one-man hand-cranked one of these vessels used by the military",
+      "answer": "a submarine",
       "is_daily_double": false,
-      "id": "334516"
+      "id": "497622"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "MOLECULES",
+      "category": "TURTLES ALL THE WAY DOWN",
       "point_value": 1600,
-      "question": "Molecular geneticists practice the \"isolation\" of this, extracting it from cells in pure form",
-      "answer": "DNA",
+      "question": "In 1967 The Turtles had a No. 1 hit with this song that begins, \"Imagine me & you, I do\"",
+      "answer": "\"Happy Together\"",
       "is_daily_double": false,
-      "id": "334517"
+      "id": "497623"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
       "round": "2",
-      "category": "MOLECULES",
+      "category": "TURTLES ALL THE WAY DOWN",
       "point_value": 2000,
-      "question": "A 1988 Nobel Prize was for unraveling a key molecule in this \"most important chemical reaction in the biosphere\"",
-      "answer": "photosynthesis",
+      "question": "Greek myth says Hermes invented this harp-like instrument using a turtle shell",
+      "answer": "a lyre",
+      "is_daily_double": false,
+      "id": "497624"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "WATERFRONT PROPERTY",
+      "point_value": 400,
+      "question": "Portugal's island of Madeira sits at the top of a \"shield\" one of these, rising up from the floor of the Atlantic Ocean",
+      "answer": "a volcano",
+      "is_daily_double": false,
+      "id": "497625"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "WATERFRONT PROPERTY",
+      "point_value": 800,
+      "question": "Buffalo, New York is located where the eastern end of this lake narrows into the Niagara River",
+      "answer": "Lake Erie",
+      "is_daily_double": false,
+      "id": "497626"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "WATERFRONT PROPERTY",
+      "point_value": 1200,
+      "question": "Once used as a papal fortress & today a museum, Castel Sant'Angelo overlooks this river",
+      "answer": "the Tiber",
       "is_daily_double": true,
-      "id": "334518"
+      "id": "497627"
     },
     {
-      "air_date": "2010-12-22",
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "WATERFRONT PROPERTY",
+      "point_value": 1600,
+      "question": "The Pacific port of Prince Rupert, British Columbia is named for the first governor of this trading company",
+      "answer": "the Hudson's Bay Company",
+      "is_daily_double": false,
+      "id": "497628"
+    },
+    {
+      "air_date": "2023-04-04",
+      "round": "2",
+      "category": "WATERFRONT PROPERTY",
+      "point_value": 2000,
+      "question": "Bush dogs & tapirs make their home in this river's 275-mile-wide delta where it reaches the Atlantic Ocean in eastern Venezuela",
+      "answer": "the Orinoco",
+      "is_daily_double": false,
+      "id": "497629"
+    },
+    {
+      "air_date": "2023-04-04",
       "round": "3",
-      "category": "U.S. HISTORY",
+      "category": "NOVELISTS",
       "point_value": 0,
-      "question": "The day after the 15th Amendment took effect, Thomas Peterson became the 1st Afr. American to do this under its provisions",
-      "answer": "vote",
+      "question": "A 2012 book review noted subjects that \"sparked his ire\": capital punishment, big tobacco & \"the plight of the unjustly convicted\"",
+      "answer": "John Grisham",
       "is_daily_double": false,
-      "id": "334524"
+      "id": "497635"
     }
   ]
 }
