@@ -1,606 +1,596 @@
 {
-  "id": "d7f7ebfc0411d615",
-  "air_date": "2015-04-30",
+  "id": "d5c060c335319718",
+  "air_date": "2008-10-29",
   "questions": [
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "ADVERTISING ICONS",
+      "category": "20th CENTURY CHINA",
       "point_value": 200,
-      "question": "Ho ho ho! Named after a variety of large peas, this character first appeared in ads in 1928",
-      "answer": "the Jolly Green Giant",
+      "question": "The founding of this party on July 1, 1921 opened a pivotal period in Chinese politics & history",
+      "answer": "the Communist Party",
       "is_daily_double": false,
-      "id": "393513"
+      "id": "305433"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "ADVERTISING ICONS",
+      "category": "20th CENTURY CHINA",
       "point_value": 400,
-      "question": "Some people get a giggle out of collecting figures of this advertising icon",
-      "answer": "the Pillsbury Doughboy",
+      "question": "On April 24, 1970 China launched its first of these, an important achievement for Chinese science",
+      "answer": "a satellite",
       "is_daily_double": false,
-      "id": "393514"
+      "id": "305434"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "ADVERTISING ICONS",
+      "category": "20th CENTURY CHINA",
       "point_value": 600,
-      "question": "A schoolkid won $5 for designing this top-hatted Planter's icon",
-      "answer": "Mr. Peanut",
+      "question": "In 1976 the downfall of the Gang of Four & the end of this revolution marked a new stage for China",
+      "answer": "the Cultural Revolution",
       "is_daily_double": false,
-      "id": "393515"
+      "id": "305435"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "ADVERTISING ICONS",
+      "category": "20th CENTURY CHINA",
       "point_value": 800,
-      "question": "Appropriately, a brainstorming session produced the little girl under an umbrella for this brand",
-      "answer": "Morton's salt",
+      "question": "The return of these 2 territories to China in 1997 & 1999 put an end to centuries of humiliation",
+      "answer": "Hong Kong & Macao",
+      "is_daily_double": false,
+      "id": "305436"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "20th CENTURY CHINA",
+      "point_value": 1000,
+      "question": "The democratic revolution led by this man led to the 1911 fall of the Qing dynasty & the end of Chinese feudalism",
+      "answer": "Sun Yat-sen",
+      "is_daily_double": false,
+      "id": "305437"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "AND ON GUITAR...",
+      "point_value": 200,
+      "question": "Brian Jones, Keith Richards",
+      "answer": "The Rolling Stones",
+      "is_daily_double": false,
+      "id": "305438"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "AND ON GUITAR...",
+      "point_value": 400,
+      "question": "Bob Weir, Jerry Garcia",
+      "answer": "The Grateful Dead",
+      "is_daily_double": false,
+      "id": "305439"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "AND ON GUITAR...",
+      "point_value": 600,
+      "question": "Pete Townshend",
+      "answer": "The Who",
+      "is_daily_double": false,
+      "id": "305440"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "AND ON GUITAR...",
+      "point_value": 800,
+      "question": "The Edge",
+      "answer": "U2",
+      "is_daily_double": false,
+      "id": "305441"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "AND ON GUITAR...",
+      "point_value": 1000,
+      "question": "Izzy Stradlin, Slash",
+      "answer": "Guns N' Roses",
+      "is_daily_double": false,
+      "id": "305442"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "CROPS",
+      "point_value": 200,
+      "question": "An 1855 book was called this cash crop \"is King; or, the Economical Relations of Slavery\"",
+      "answer": "Cotton",
+      "is_daily_double": false,
+      "id": "305443"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "CROPS",
+      "point_value": 400,
+      "question": "Washington State leads the U.S. in the production of pears &, of course, this fruit (Jonagolds are big)",
+      "answer": "an apple",
+      "is_daily_double": false,
+      "id": "305444"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "CROPS",
+      "point_value": 600,
+      "question": "Georgia produces 45% of the nation's supply of this legume",
+      "answer": "peanut",
+      "is_daily_double": false,
+      "id": "305445"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "CROPS",
+      "point_value": 800,
+      "question": "This perennial forage crop is also known as lucerne; you may have its sprouts on a sandwich",
+      "answer": "alfalfa",
+      "is_daily_double": false,
+      "id": "305446"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "CROPS",
+      "point_value": 1000,
+      "question": "To the Chinese, the 5 sacred grains are rice, wheat, barley, millet & this bean",
+      "answer": "soy",
+      "is_daily_double": false,
+      "id": "305447"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "FACE TIME",
+      "point_value": 600,
+      "question": "\"Mine eyes have seen the glory\" of this woman, & now yours have, too",
+      "answer": "(Julia Ward) Howe",
+      "is_daily_double": false,
+      "id": "305448"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "FACE TIME",
+      "point_value": 800,
+      "question": "Despite flimsy evidence against them, these two Italian immigrants were convicted of murder & executed in 1927",
+      "answer": "Sacco & Vanzetti",
+      "is_daily_double": false,
+      "id": "305449"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "FACE TIME",
+      "point_value": 1000,
+      "question": "Thus spake this German philosopher who was human, all too human",
+      "answer": "Friedrich Nietzsche",
+      "is_daily_double": false,
+      "id": "305450"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "LETTERS & NUMBERS",
+      "point_value": 200,
+      "question": "This fussy protocol droid was re-assembled by young Anakin Skywalker from his scraps on Tatooine",
+      "answer": "C-3PO",
+      "is_daily_double": false,
+      "id": "305451"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "LETTERS & NUMBERS",
+      "point_value": 400,
+      "question": "Also a key on your PC, it represents the most destructive tornado class recorded",
+      "answer": "F5",
+      "is_daily_double": false,
+      "id": "305452"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "LETTERS & NUMBERS",
+      "point_value": 600,
+      "question": "In May of 2002 explorer Robert Ballard discovered the wreckage of this boat in the Solomon Islands",
+      "answer": "PT-109",
       "is_daily_double": true,
-      "id": "393516"
+      "id": "305453"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "ADVERTISING ICONS",
+      "category": "LETTERS & NUMBERS",
+      "point_value": 800,
+      "question": "In 1953 the Rocket Chemical Company developed this, first used to protect the Atlas missile from rust & corrosion",
+      "answer": "WD-40",
+      "is_daily_double": false,
+      "id": "305454"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "1",
+      "category": "LETTERS & NUMBERS",
       "point_value": 1000,
-      "question": "This StarKist spokes-tuna looks as hip as ever in his signature glasses & beret",
-      "answer": "Charlie Tuna",
+      "question": "This video gamers' TV network calls itself \"TV that's plugged in\"",
+      "answer": "G4",
       "is_daily_double": false,
-      "id": "393517"
+      "id": "305455"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "COUNTRIES BY HOTEL",
+      "category": "ROBBERS",
       "point_value": 200,
-      "question": "The Taj West End Hotel",
-      "answer": "India",
+      "question": "A noble who stole from those passing through his lands, or a U.S. capitalist who became rich unethically",
+      "answer": "a robber baron",
       "is_daily_double": false,
-      "id": "393518"
+      "id": "305456"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "COUNTRIES BY HOTEL",
+      "category": "ROBBERS",
       "point_value": 400,
-      "question": "The Victoria Falls Hotel, just south of the falls",
-      "answer": "Zimbabwe",
+      "question": "Skip to this baseball player who, from 1966 to 1974, led the NL in stolen bases in every season but one",
+      "answer": "Lou Brock",
       "is_daily_double": false,
-      "id": "393519"
+      "id": "305457"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "COUNTRIES BY HOTEL",
+      "category": "ROBBERS",
       "point_value": 600,
-      "question": "The Yak & Yeti",
-      "answer": "Nepal",
+      "question": "A relative of the hermit, the coconut type of this crustacean is also called a robber",
+      "answer": "a crab",
       "is_daily_double": false,
-      "id": "393520"
+      "id": "305458"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "COUNTRIES BY HOTEL",
+      "category": "ROBBERS",
       "point_value": 800,
-      "question": "The Fairmont Chateau Laurier",
-      "answer": "Canada",
+      "question": "In the novel \"Les Miserables\", Jean Valjean spends 19 years in prison after stealing this",
+      "answer": "a loaf of bread",
       "is_daily_double": false,
-      "id": "393521"
+      "id": "305459"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "1",
-      "category": "COUNTRIES BY HOTEL",
+      "category": "ROBBERS",
       "point_value": 1000,
-      "question": "The Westin Chosun",
-      "answer": "South Korea",
+      "question": "Members of this Kansas gang tried one raid too many; Emmett lived & was sentenced to prison",
+      "answer": "the Daltons",
       "is_daily_double": false,
-      "id": "393522"
+      "id": "305460"
     },
     {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "LONG-RUNNING MUSICALS IN SHORT",
-      "point_value": 200,
-      "question": "It's set on an island during World War II: \"S.P.\"",
-      "answer": "South Pacific",
-      "is_daily_double": false,
-      "id": "393523"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "LONG-RUNNING MUSICALS IN SHORT",
-      "point_value": 400,
-      "question": "Reba McEntire starred in one of its revivals: \"A.G.Y.G.\"",
-      "answer": "Annie Get Your Gun",
-      "is_daily_double": false,
-      "id": "393524"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "LONG-RUNNING MUSICALS IN SHORT",
-      "point_value": 600,
-      "question": "Ease on down the road with this musical: \"T.W.\"",
-      "answer": "The Wiz",
-      "is_daily_double": false,
-      "id": "393525"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "LONG-RUNNING MUSICALS IN SHORT",
-      "point_value": 800,
-      "question": "Marvin Hamlisch composed the music for it: \"A.C.L.\"",
-      "answer": "A Chorus Line",
-      "is_daily_double": false,
-      "id": "393526"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "LONG-RUNNING MUSICALS IN SHORT",
-      "point_value": 1000,
-      "question": "It's a gay old time: \"L.C.A.F.\"",
-      "answer": "La Cage aux Folles",
-      "is_daily_double": false,
-      "id": "393527"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "PRESENTED IN 2D",
-      "point_value": 200,
-      "question": "Type of graph using vertical rectangles to show the frequency of specific items in a set of data",
-      "answer": "a bar graph",
-      "is_daily_double": false,
-      "id": "393528"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "PRESENTED IN 2D",
-      "point_value": 600,
-      "question": "An architect's face-on drawing of a building is an elevation; a top-down view is this simple 4-letter word",
-      "answer": "a plan",
-      "is_daily_double": false,
-      "id": "393529"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "PRESENTED IN 2D",
-      "point_value": 800,
-      "question": "(Jimmy of the Clue Crew shows a globe and map on the monitor.) The curved surface of the Earth, represented on a flat sheet of paper, is called this; the Mercator one here is from the 19th century",
-      "answer": "a projection",
-      "is_daily_double": false,
-      "id": "393530"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "PRESENTED IN 2D",
-      "point_value": 1000,
-      "question": "Renaissance artists developed the linear type of this, using converging parallels to make 2D look like 3D",
-      "answer": "perspective",
-      "is_daily_double": false,
-      "id": "393531"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "STARTS & ENDS WITH T",
-      "point_value": 200,
-      "question": "It's a 5-letter word meaning a distinguishing characteristic",
-      "answer": "trait",
-      "is_daily_double": false,
-      "id": "393532"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "STARTS & ENDS WITH T",
-      "point_value": 400,
-      "question": "Varieties include Mead's 6\" X 9\" 100-sheet & Sony's Xperia Z2",
-      "answer": "tablet",
-      "is_daily_double": false,
-      "id": "393533"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "STARTS & ENDS WITH T",
-      "point_value": 600,
-      "question": "An area of land; you also have a digestive one",
-      "answer": "tract",
-      "is_daily_double": false,
-      "id": "393534"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "STARTS & ENDS WITH T",
-      "point_value": 800,
-      "question": "Proverbially, it's where you'll find a \"tempest\"",
-      "answer": "teapot",
-      "is_daily_double": false,
-      "id": "393535"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "STARTS & ENDS WITH T",
-      "point_value": 1000,
-      "question": "It's a person with no fixed residence",
-      "answer": "transient",
-      "is_daily_double": false,
-      "id": "393536"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "THINGS TO DO ON A RAINY DAY",
-      "point_value": 200,
-      "question": "Put together one of these; the 4,000-piece world map should take you a while",
-      "answer": "a jigsaw puzzle",
-      "is_daily_double": false,
-      "id": "393537"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "THINGS TO DO ON A RAINY DAY",
-      "point_value": 400,
-      "question": "Assume the warrior pose, mountain pose or seated twist while practicing this",
-      "answer": "yoga",
-      "is_daily_double": false,
-      "id": "393538"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "THINGS TO DO ON A RAINY DAY",
-      "point_value": 600,
-      "question": "Cook up this classic dish with ground lamb or beef & don't forget the mashed potato crust on top",
-      "answer": "shepherd's pie",
-      "is_daily_double": false,
-      "id": "393539"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "THINGS TO DO ON A RAINY DAY",
-      "point_value": 800,
-      "question": "Brush up your Shakespeare & read one of his comedies, like this one about twins Viola & Sebastian",
-      "answer": "Twelfth Night",
-      "is_daily_double": false,
-      "id": "393540"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "1",
-      "category": "THINGS TO DO ON A RAINY DAY",
-      "point_value": 1000,
-      "question": "Warm up with a cup of green tea while watching a double feature of this director's \"Ran\" & \"Seven Samurai\"",
-      "answer": "(Akira) Kurosawa",
-      "is_daily_double": false,
-      "id": "393541"
-    },
-    {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "18th CENTURY AMERICA",
+      "category": "3-LETTER WORDS",
       "point_value": 400,
-      "question": "The Annapolis Convention met in 1786 & concluded that the document called these Articles wasn't going to cut it",
-      "answer": "the Articles of Confederation",
+      "question": "It means \"a male swan\"; it's also what you eat corn on",
+      "answer": "a cob",
       "is_daily_double": false,
-      "id": "393542"
+      "id": "305461"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "18th CENTURY AMERICA",
+      "category": "3-LETTER WORDS",
       "point_value": 800,
-      "question": "In 1792 Robert Thomas first published this almanac about New England life &, of course, the weather",
-      "answer": "The Farmer's Almanac",
+      "question": "In some dictionaries, \"cheerful\" is now a secondary definition of this",
+      "answer": "gay",
       "is_daily_double": false,
-      "id": "393543"
+      "id": "305462"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "18th CENTURY AMERICA",
+      "category": "3-LETTER WORDS",
       "point_value": 1200,
-      "question": "It's Philadelphia in the 1750s & what has Ben Franklin foisted on us now? Street lamps powered by this animal product",
-      "answer": "whale oil",
+      "question": "St. Paul wrote, \"by one man\" this \"entered into the world\",—that'd be yours, Adam",
+      "answer": "sin",
       "is_daily_double": false,
-      "id": "393544"
+      "id": "305463"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "18th CENTURY AMERICA",
+      "category": "3-LETTER WORDS",
       "point_value": 1600,
-      "question": "In the 1780s this \"Gouverneur\" proposed the decimal monetary system & devised the name \"cent\" for the basic coin",
-      "answer": "Gouverneur Morris",
+      "question": "(Kelly of the Clue crew stands with a geisha at a geisha house in Kyoto, Japan.) Maiko, or apprentice geisha, traditionally use darari, 1 of over 300 ways to tie the sash called this around a kimono",
+      "answer": "an obi",
       "is_daily_double": false,
-      "id": "393545"
+      "id": "305464"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "18th CENTURY AMERICA",
+      "category": "3-LETTER WORDS",
       "point_value": 2000,
-      "question": "Built as a NYC home early in the century, it later became a tavern where Washington said farewell to his officers",
-      "answer": "Fraunces Tavern",
-      "is_daily_double": false,
-      "id": "393546"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "6-LETTER CROSSWORD CLUES",
-      "point_value": 400,
-      "question": "To this first name belong the spoils",
-      "answer": "Victor",
-      "is_daily_double": false,
-      "id": "393547"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "6-LETTER CROSSWORD CLUES",
-      "point_value": 800,
-      "question": "Croatia's capital",
-      "answer": "Zagreb",
-      "is_daily_double": false,
-      "id": "393548"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "6-LETTER CROSSWORD CLUES",
-      "point_value": 1200,
-      "question": "Where to harbor your yacht",
-      "answer": "marina",
-      "is_daily_double": false,
-      "id": "393549"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "6-LETTER CROSSWORD CLUES",
-      "point_value": 1600,
-      "question": "Tom Canty, at the start of a Twain novel",
-      "answer": "pauper",
+      "question": "Of the chemical elements, it has the shortest name",
+      "answer": "tin",
       "is_daily_double": true,
-      "id": "393550"
+      "id": "305465"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "6-LETTER CROSSWORD CLUES",
-      "point_value": 2000,
-      "question": "Destiny, Turkish style",
-      "answer": "kismet",
-      "is_daily_double": false,
-      "id": "393551"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "MILITARY TV",
+      "category": "FROM STAGE TO SCREEN",
       "point_value": 400,
-      "question": "This 1990 11-hour Ken Burns documentary made good use of photos & writings of soldiers",
-      "answer": "The Civil War",
+      "question": "Johnny Depp gave a bloody good performance as this little shaver whom Len Cariou had played on Broadway",
+      "answer": "Sweeney Todd",
       "is_daily_double": false,
-      "id": "393552"
+      "id": "305466"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "MILITARY TV",
+      "category": "FROM STAGE TO SCREEN",
       "point_value": 800,
-      "question": "Sort of \"Top Gun\" meets \"Law & Order\", this 1995-2005 show mixed legal, military & personal stories",
-      "answer": "J.A.G.",
+      "question": "The Dreamettes are the \"supreme\"ly talented trio in this musical that sashayed from stage to screen",
+      "answer": "Dreamgirls",
       "is_daily_double": false,
-      "id": "393553"
+      "id": "305467"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "MILITARY TV",
+      "category": "FROM STAGE TO SCREEN",
       "point_value": 1200,
-      "question": "4 women & 1 man share the common bond of loving someone in the military on this Lifetime series",
-      "answer": "Army Wives",
+      "question": "This big bouffant Broadway show became a 2007 film starring a big bouffant John Travolta",
+      "answer": "Hairspray",
       "is_daily_double": false,
-      "id": "393554"
+      "id": "305468"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "MILITARY TV",
+      "category": "FROM STAGE TO SCREEN",
       "point_value": 1600,
-      "question": "The Vietnam War was seen through the eyes of nurses near the front lines on this Dana Delany show",
-      "answer": "China Beach",
+      "question": "We have \"evidence\" that Anthony Hopkins played Gwyneth Paltrow's dad in this film of a Pulitzer prize-winning play",
+      "answer": "Proof",
       "is_daily_double": false,
-      "id": "393555"
+      "id": "305469"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "MILITARY TV",
+      "category": "FROM STAGE TO SCREEN",
       "point_value": 2000,
-      "question": "Surprise! surprise! surprise! \"Opie Joins the Marine Corps\" was an episode of this classic sitcom",
-      "answer": "Gomer Pyle",
+      "question": "Michael Douglas won an Oscar for producing a film based on this play that his dad Kirk had starred in on Broadway",
+      "answer": "One Flew Over the Cuckoo's Nest",
       "is_daily_double": false,
-      "id": "393556"
+      "id": "305470"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "RANKS",
+      "category": "GEOLOGIC TIME",
       "point_value": 400,
-      "question": "Yudansha is a term used to describe students who have acquired this rank in karate",
-      "answer": "a black belt",
+      "question": "During the Tertiary Period, India plowed into Eurasia & this highest mountain range was formed",
+      "answer": "the Himalayas",
       "is_daily_double": false,
-      "id": "393557"
+      "id": "305471"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "RANKS",
+      "category": "GEOLOGIC TIME",
       "point_value": 800,
-      "question": "This rank in British peerage below a marquis & above a viscount is also a first name",
-      "answer": "earl",
+      "question": "The Triassic saw the first of this lactating type of animal, evolving from creatures called synapsids",
+      "answer": "mammals",
       "is_daily_double": false,
-      "id": "393558"
+      "id": "305472"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "RANKS",
+      "category": "GEOLOGIC TIME",
       "point_value": 1200,
-      "question": "It was the highest military rank held by both Erwin Rommel & Bernard Montgomery",
-      "answer": "field marshal",
+      "question": "It's why you couldn't have lived in most of the present-day U.S. during Ordovician times",
+      "answer": "it was submerged (or underwater)",
       "is_daily_double": false,
-      "id": "393559"
+      "id": "305473"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "RANKS",
+      "category": "GEOLOGIC TIME",
       "point_value": 1600,
-      "question": "In Eastern Orthodoxy an exarch, ranked below a patriarch, is the equivalent of this Catholic rank",
-      "answer": "bishop",
-      "is_daily_double": false,
-      "id": "393560"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "RANKS",
-      "point_value": 2000,
-      "question": "Not sure if they were nattering, but one of these was a provincial governor in the old Mogul Empire",
-      "answer": "a nabob",
-      "is_daily_double": false,
-      "id": "393561"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "THE HUMAN BODY",
-      "point_value": 400,
-      "question": "Tiny blood vessels; also, tiny channels that carry bile",
-      "answer": "capillaries",
-      "is_daily_double": false,
-      "id": "393562"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "THE HUMAN BODY",
-      "point_value": 800,
-      "question": "Orbicularis oculi palpebral muscles close this piece of tissue, palpebra in medical speak",
-      "answer": "an eyelid",
-      "is_daily_double": false,
-      "id": "393563"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "THE HUMAN BODY",
-      "point_value": 1200,
-      "question": "The name of these heart valves mean \"half moon\"",
-      "answer": "semilunar",
-      "is_daily_double": false,
-      "id": "393564"
-    },
-    {
-      "air_date": "2015-04-30",
-      "round": "2",
-      "category": "THE HUMAN BODY",
-      "point_value": 1600,
-      "question": "The endometrium is the tissue that lines this organ",
-      "answer": "the uterus",
+      "question": "The 1st claw of the Utahraptor was thought to be a rib—they grew 'em big in this period, from Latin for \"chalk\"",
+      "answer": "the Cretaceous",
       "is_daily_double": true,
-      "id": "393565"
+      "id": "305474"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "THE HUMAN BODY",
+      "category": "GEOLOGIC TIME",
       "point_value": 2000,
-      "question": "This gland's main duct, the duct of Wirsung, collects its juices & empties into the duodenum",
-      "answer": "the pancreas",
+      "question": "The supercontinent called this land was the southern part of the Paleozoic landmass Pangaea",
+      "answer": "Gondwanaland",
       "is_daily_double": false,
-      "id": "393566"
+      "id": "305475"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "TITLES",
+      "category": "NEWBERY MEDAL WINNERS",
       "point_value": 400,
-      "question": "One of the first books in English, this chivalric work by Thomas Malory has a French title",
-      "answer": "Le Morte d'Arthur",
+      "question": "1923: Lofting's lofty \"Voyages of\" this talkative physician",
+      "answer": "Doctor Dolittle",
       "is_daily_double": false,
-      "id": "393567"
+      "id": "305476"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "TITLES",
+      "category": "NEWBERY MEDAL WINNERS",
       "point_value": 800,
-      "question": "The socially alienated Meursault is the title character of this Camus novel",
-      "answer": "The Stranger",
+      "question": "1940: Daugherty's tale of this 18th century frontiersman",
+      "answer": "Daniel Boone",
       "is_daily_double": false,
-      "id": "393568"
+      "id": "305477"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "TITLES",
+      "category": "NEWBERY MEDAL WINNERS",
       "point_value": 1200,
-      "question": "In 2014 a friend said, I found your lost-since-the-50s novel \"Go Set the Watchman\"; age 88, she said, \"It's Go Set a Watchman\"",
-      "answer": "Harper Lee",
+      "question": "1961: O'Dell's \"Island of\" these colorful creatures",
+      "answer": "the Blue Dolphins",
       "is_daily_double": false,
-      "id": "393569"
+      "id": "305478"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "TITLES",
+      "category": "NEWBERY MEDAL WINNERS",
       "point_value": 1600,
-      "question": "Liam O'Flaherty wrote this novel whose title refers to one who tells the authorities about a comrade",
-      "answer": "The Informer",
+      "question": "1944: Esther Forbes' patriotic story of this young member of the Sons of Liberty",
+      "answer": "Johnny Tremain",
       "is_daily_double": false,
-      "id": "393570"
+      "id": "305479"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
       "round": "2",
-      "category": "TITLES",
+      "category": "NEWBERY MEDAL WINNERS",
       "point_value": 2000,
-      "question": "This 1934 F. Scott Fitzgerald novel gets its nocturnal title from John Keats' \"Ode to a Nightingale\"",
-      "answer": "Tender is the Night",
+      "question": "1970: This William Armstrong doggie tale of the Deep South",
+      "answer": "Sounder",
       "is_daily_double": false,
-      "id": "393571"
+      "id": "305480"
     },
     {
-      "air_date": "2015-04-30",
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "THE MAINE THING",
+      "point_value": 400,
+      "question": "In 1797 it was incorporated as the town of Harrington; it became the capital in 1831",
+      "answer": "Augusta",
+      "is_daily_double": false,
+      "id": "305481"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "THE MAINE THING",
+      "point_value": 800,
+      "question": "Notable spots in this coastal town are the seashore trolley museum & George H.W. Bush's summer home",
+      "answer": "Kennebunkport",
+      "is_daily_double": false,
+      "id": "305482"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "THE MAINE THING",
+      "point_value": 1200,
+      "question": "This seaport on Casco Bay is the seat of Cumberland County",
+      "answer": "Portland",
+      "is_daily_double": false,
+      "id": "305483"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "THE MAINE THING",
+      "point_value": 1600,
+      "question": "This city's name came from the title of a hymn—how does that strike you?",
+      "answer": "Bangor",
+      "is_daily_double": false,
+      "id": "305484"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "THE MAINE THING",
+      "point_value": 2000,
+      "question": "L.L. Bean's company headquarters are in this city, just down the road from the original store",
+      "answer": "Freeport",
+      "is_daily_double": false,
+      "id": "305485"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "WHAT'S FOR LUNCH?",
+      "point_value": 400,
+      "question": "The sockeye type of this fish with saffron sauce",
+      "answer": "salmon",
+      "is_daily_double": false,
+      "id": "305486"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "WHAT'S FOR LUNCH?",
+      "point_value": 800,
+      "question": "How about this Mexican dish whose name means toasted? We'll top it with guacamole",
+      "answer": "tostada",
+      "is_daily_double": false,
+      "id": "305487"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "WHAT'S FOR LUNCH?",
+      "point_value": 1200,
+      "question": "This tasty sausage with an internal organ in its name; it's served on a plate or spread onto sandwiches",
+      "answer": "liverwurst",
+      "is_daily_double": false,
+      "id": "305488"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "WHAT'S FOR LUNCH?",
+      "point_value": 1600,
+      "question": "Turkey & these, the first Canadian-bred potatoes marketed by name; their skin & flesh are buttery yellow",
+      "answer": "Yukon Gold",
+      "is_daily_double": false,
+      "id": "305489"
+    },
+    {
+      "air_date": "2008-10-29",
+      "round": "2",
+      "category": "WHAT'S FOR LUNCH?",
+      "point_value": 2000,
+      "question": "This specialty from Philly, sorta like a calzone but rolled instead of folded",
+      "answer": "stromboli",
+      "is_daily_double": false,
+      "id": "305490"
+    },
+    {
+      "air_date": "2008-10-29",
       "round": "3",
-      "category": "WORLD CITIES",
+      "category": "2008",
       "point_value": 0,
-      "question": "According to U.N. statistics, it's the most populous city in the Americas not attached to the mainland",
-      "answer": "Havana, Cuba",
+      "question": "Though not elected to the position, a man from this state became the 1st blind governor & the 4th black governor in the U.S.",
+      "answer": "New York",
       "is_daily_double": false,
-      "id": "393572"
+      "id": "305491"
     }
   ]
 }
