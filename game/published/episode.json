@@ -1,576 +1,586 @@
 {
-  "id": "e9f3e32ae16be063",
-  "air_date": "1996-12-27",
+  "id": "ced217aa5c3c4500",
+  "air_date": "1995-09-18",
   "questions": [
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "\"E\"ASY DOES IT",
+      "category": "\"A\" IN HISTORY",
       "point_value": 100,
-      "question": "This flightless bird of Australia is a nuisance because it knocks down sheep fences",
-      "answer": "Emu",
+      "question": "This king of the Huns was described as a short, squat man with a large head & a scraggly beard",
+      "answer": "Attila (the Hun)",
       "is_daily_double": false,
-      "id": "149172"
+      "id": "131728"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "\"E\"ASY DOES IT",
+      "category": "\"A\" IN HISTORY",
       "point_value": 200,
-      "question": "Chinese-American dish that's essentially a pancake-shaped omelet",
-      "answer": "Egg Foo Young",
+      "question": "The initial section of this road, begun in 312 B.C., ran 132 miles from Rome to Capua",
+      "answer": "the Appian Way",
       "is_daily_double": false,
-      "id": "149173"
+      "id": "131729"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "\"E\"ASY DOES IT",
+      "category": "\"A\" IN HISTORY",
       "point_value": 300,
-      "question": "This Baltic republic's coat of arms features 3 blue lions on a gold shield",
-      "answer": "Estonia",
+      "question": "While passing through Phrygia in 333 B.C., he's said to have cut the Gordian Knot",
+      "answer": "Alexander the Great",
       "is_daily_double": false,
-      "id": "149174"
+      "id": "131730"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "\"E\"ASY DOES IT",
+      "category": "\"A\" IN HISTORY",
       "point_value": 400,
-      "question": "The escarole variety of this vegetable has broad, smooth leaves; the curly type has fringed leaves",
-      "answer": "endive",
+      "question": "It's the former name of Ethiopia",
+      "answer": "Abyssinia",
       "is_daily_double": false,
-      "id": "149175"
+      "id": "131731"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "\"E\"ASY DOES IT",
+      "category": "\"A\" IN HISTORY",
       "point_value": 500,
-      "question": "1 of the first 5 kings of England",
-      "answer": "Egbert (or Ethelbald. Ethelbert, Ethelred, or Ethelwolf)",
+      "question": "During the French occupation of Spain, some of the towers of this Moorish palace were blown up",
+      "answer": "the Alhanbra",
       "is_daily_double": false,
-      "id": "149176"
+      "id": "131732"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "CORPORATE AMERICA",
+      "category": "COLORS",
       "point_value": 100,
-      "question": "This duplication company's New York Stock Exchange symbol is XRX",
-      "answer": "Xerox",
+      "question": "It's the top level of alert",
+      "answer": "red",
       "is_daily_double": false,
-      "id": "149149"
+      "id": "131703"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "CORPORATE AMERICA",
+      "category": "COLORS",
       "point_value": 200,
-      "question": "In 1994 this company launched Winterfresh, its first sugar-based chewing gum in almost 20 years",
-      "answer": "Wrigley",
+      "question": "This color is very \"putt upon\"",
+      "answer": "green",
       "is_daily_double": false,
-      "id": "149150"
+      "id": "131704"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "CORPORATE AMERICA",
+      "category": "COLORS",
       "point_value": 300,
-      "question": "In 1995 it became the only U.S.-based express service with direct flights to China",
-      "answer": "Federal Express",
+      "question": "When Elizabeth Barrett put some meat under the broiler to darken it, she was doing this",
+      "answer": "browning",
       "is_daily_double": false,
-      "id": "149151"
+      "id": "131705"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "CORPORATE AMERICA",
+      "category": "COLORS",
       "point_value": 400,
-      "question": "This toy retailer opened its first franchise store in Dubai, United Arab Emirates in 1995",
-      "answer": "Toys R Us",
+      "question": "This name for a color & a fruit goes back to the Sanskrit word naranga",
+      "answer": "orange",
       "is_daily_double": false,
-      "id": "149152"
+      "id": "131706"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "CORPORATE AMERICA",
+      "category": "COLORS",
       "point_value": 500,
-      "question": "Hoover's Handbook says this South Dakota mail-order computer firm is the USA's fastest-growing company",
-      "answer": "Gateway 2000",
+      "question": "It's the color of the streak left by the mineral chalcanthite or by a fast talker",
+      "answer": "blue",
       "is_daily_double": false,
-      "id": "149153"
+      "id": "131707"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "GODDESSES",
+      "category": "FAMOUS FIRSTS",
       "point_value": 100,
-      "question": "The Norse goddess Freya was sometimes identified with Frigg, this supreme god's wife",
-      "answer": "Odin",
+      "question": "Last name of the first set of quintuplets to survive infancy",
+      "answer": "the Dionne",
       "is_daily_double": false,
-      "id": "149154"
+      "id": "131708"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "GODDESSES",
+      "category": "FAMOUS FIRSTS",
       "point_value": 200,
-      "question": "Selane, the goddess of this heavenly body, was the daughter of 2 Titans: Hyperion & Theia",
-      "answer": "the Moon",
+      "question": "The first stockings made of this fiber went on sale in the U.S. in 1940",
+      "answer": "nylon",
       "is_daily_double": false,
-      "id": "149155"
+      "id": "131709"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "GODDESSES",
+      "category": "FAMOUS FIRSTS",
       "point_value": 300,
-      "question": "In Egyptian myth Hathor, daughter of this sun god, is the wife of Horus",
-      "answer": "Ra",
+      "question": "James Naismith not only invented this game, he also wrote its first rule book",
+      "answer": "basketball",
       "is_daily_double": false,
-      "id": "149156"
+      "id": "131710"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "GODDESSES",
+      "category": "FAMOUS FIRSTS",
       "point_value": 400,
-      "question": "Etymologically, the name of this Greek goddess may mean \"foam-risen\"",
-      "answer": "Aphrodite",
+      "question": "This language was first laid out in an 1887 book called \"Lingvo Internacia\"",
+      "answer": "Esperanto",
       "is_daily_double": false,
-      "id": "149157"
+      "id": "131711"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "GODDESSES",
+      "category": "FAMOUS FIRSTS",
       "point_value": 500,
-      "question": "This goddess was called Parthenos, meaning \"The Maiden\"",
-      "answer": "Athena",
+      "question": "In 1939 he became the first British monarch to visit the U.S.",
+      "answer": "George VI",
       "is_daily_double": false,
-      "id": "149158"
+      "id": "131712"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "MILITARY ACADEMIES",
+      "category": "SHAKESPEAREAN CHARACTERS",
       "point_value": 100,
-      "question": "Established in 1845 at Fort Severn, this United States military academy's campus is referred to as The Yard",
-      "answer": "the U.S. Naval Academy",
+      "question": "Salerio is a messenger from this city & Antonio is \"The Merchant of\" it",
+      "answer": "Venice",
       "is_daily_double": false,
-      "id": "149159"
+      "id": "131713"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "MILITARY ACADEMIES",
+      "category": "SHAKESPEAREAN CHARACTERS",
       "point_value": 200,
-      "question": "Abbreviated VMI, it held its first co-ed open house in October 1996",
-      "answer": "Virginia Military Institute",
+      "question": "After this queen dies, her attendant Charmian also kills herself with an asp",
+      "answer": "Cleopatra",
       "is_daily_double": false,
-      "id": "149160"
+      "id": "131714"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "MILITARY ACADEMIES",
-      "point_value": 500,
-      "question": "Britain's Royal Military Academy is also known as this from its location",
-      "answer": "Sandhurst",
-      "is_daily_double": false,
-      "id": "149161"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "1",
-      "category": "POP MUSIC",
-      "point_value": 100,
-      "question": "Little Richard has a street named for him in Macon in this state",
-      "answer": "Georgia",
-      "is_daily_double": false,
-      "id": "149162"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "1",
-      "category": "POP MUSIC",
-      "point_value": 200,
-      "question": "His 1961 hit \"Let's Twist Again\" received a Grammy for best rock & roll recording",
-      "answer": "Chubby Checker",
-      "is_daily_double": false,
-      "id": "149163"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "1",
-      "category": "POP MUSIC",
+      "category": "SHAKESPEAREAN CHARACTERS",
       "point_value": 300,
-      "question": "This group's \"Hotel California\" album spawned 2 No. 1 hits, \"New Kid In Town\" & the title tune",
-      "answer": "The Eagles",
+      "question": "Among the characters in \"Richard III\" are the Sheriff of Wiltshire & the Lord Mayor of this city",
+      "answer": "London",
       "is_daily_double": false,
-      "id": "149164"
+      "id": "131715"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "POP MUSIC",
+      "category": "SHAKESPEAREAN CHARACTERS",
       "point_value": 400,
-      "question": "In 1978 this group earned Motown its first million seller in the U.K. with the following: \"You're once, twice, three times a lady, and I love you...\"",
-      "answer": "The Commodores",
-      "is_daily_double": true,
-      "id": "149165"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "1",
-      "category": "POP MUSIC",
-      "point_value": 500,
-      "question": "This \"American Pie\" singer was the subject of \"Killing Me Softly With His Song\"",
-      "answer": "Don McLean",
+      "question": "In this play Malcolm & Donalbain are the sons of King Duncan",
+      "answer": "Macbeth",
       "is_daily_double": false,
-      "id": "149166"
+      "id": "131716"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "THE 1980s",
+      "category": "SHAKESPEAREAN CHARACTERS",
+      "point_value": 500,
+      "question": "Phrynia & Timandra are mistresses to Alcibiades in the play about this title Athenian",
+      "answer": "Timon of Athens",
+      "is_daily_double": false,
+      "id": "131717"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "1",
+      "category": "SONGS",
       "point_value": 100,
-      "question": "To help locate missing children, their photos were put on the sides of these containers",
-      "answer": "milk cartons",
+      "question": "He's told to \"mind the music and the step, and with the girls be handy\"",
+      "answer": "Yankee Doodle Dandy",
       "is_daily_double": false,
-      "id": "149167"
+      "id": "131718"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "THE 1980s",
+      "category": "SONGS",
       "point_value": 200,
-      "question": "Surgeon General for most of the '80s, he helped stop the x-raying of children's feet in shoe stores in the '50s",
-      "answer": "C. Everett Koop",
+      "question": "This ex-Supreme's 1985 hit \"Missing You\" was a tribute to Marvin Gaye",
+      "answer": "Diana Ross",
       "is_daily_double": false,
-      "id": "149168"
+      "id": "131719"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "THE 1980s",
+      "category": "SONGS",
       "point_value": 300,
-      "question": "British troops stormed these islands May 21, 1982",
-      "answer": "Falkland (or Malvinas) Islands",
+      "question": "This singer was nominated for a 1980 Oscar for writing \"On The Road Again\", but lost to the song \"Fame\"",
+      "answer": "Willie Nelson",
       "is_daily_double": false,
-      "id": "149169"
+      "id": "131720"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "THE 1980s",
+      "category": "SONGS",
       "point_value": 400,
-      "question": "These 2 cities hosted Live Aid July 13, 1985",
-      "answer": "London & Philadelphia",
+      "question": "Peggy Lee recorded her first big hit, \"Why Don't You Do Right?\", with this \"King of Swing\"",
+      "answer": "Benny Goodman",
       "is_daily_double": false,
-      "id": "149170"
+      "id": "131721"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
       "round": "1",
-      "category": "THE 1980s",
+      "category": "SONGS",
       "point_value": 500,
-      "question": "In 1986 Dick Rutan & Jeana Yeager flew this plane nonstop around the world without refueling",
-      "answer": "Voyager",
+      "question": "In 1983 he sang \"We've Got Tonight\" with Sheena Easton & \"Islands In The Stream\" with Dolly Parton",
+      "answer": "Kenny Rogers",
       "is_daily_double": false,
-      "id": "149171"
+      "id": "131722"
     },
     {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "HISTORY",
+      "air_date": "1995-09-18",
+      "round": "1",
+      "category": "WORLD FACTS",
+      "point_value": 100,
+      "question": "The greatest concentration of islands in this ocean is in the Caribbean region",
+      "answer": "the Atlantic",
+      "is_daily_double": false,
+      "id": "131723"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "1",
+      "category": "WORLD FACTS",
       "point_value": 200,
-      "question": "Membership in this organization reached its height in 1934 with 58 countries",
-      "answer": "the League of Nations",
-      "is_daily_double": false,
-      "id": "149177"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "HISTORY",
-      "point_value": 400,
-      "question": "In 1969 Georges Pompidou succeeded this man as president of France",
-      "answer": "Charles De Gaulle",
-      "is_daily_double": false,
-      "id": "149178"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "HISTORY",
-      "point_value": 600,
-      "question": "It's the battle at which Lord Nelson sent the message \"England expects that every man will do his duty\"",
-      "answer": "Trafalgar",
-      "is_daily_double": false,
-      "id": "149179"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "HISTORY",
-      "point_value": 800,
-      "question": "As leader of the People's Temple, he was responsible for the deaths of more than 900 followers in 1978",
-      "answer": "Jim Jones",
-      "is_daily_double": false,
-      "id": "149180"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "HISTORY",
-      "point_value": 1000,
-      "question": "In 1612 this French explorer claimed & named the Louisiana region for Louis XIV",
-      "answer": "La Salle",
-      "is_daily_double": false,
-      "id": "149181"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "IN THE DICTIONARY",
-      "point_value": 400,
-      "question": "Zoolatry is defined as the worship of these",
-      "answer": "animals",
-      "is_daily_double": false,
-      "id": "149182"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "IN THE DICTIONARY",
-      "point_value": 600,
-      "question": "Sneesh is a British term for this tobacco product — gesundheit",
-      "answer": "snuff",
-      "is_daily_double": false,
-      "id": "149183"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "IN THE DICTIONARY",
-      "point_value": 800,
-      "question": "It's a 4-letter synonym for a culinarian",
-      "answer": "chef (or cook)",
-      "is_daily_double": false,
-      "id": "149184"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "MONEY",
-      "point_value": 200,
-      "question": "A June 1996 U.S. government report said this trust fund that pays the elderly's hospital bills may go bust in 2001",
-      "answer": "Medicare",
-      "is_daily_double": false,
-      "id": "149185"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "MONEY",
-      "point_value": 400,
-      "question": "This pair introduced the Excelente in 1497",
-      "answer": "Ferdinand & Isabella",
-      "is_daily_double": false,
-      "id": "149186"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "MONEY",
-      "point_value": 600,
-      "question": "In 1909, the centennial of his birth, he was put on a U.S. coin",
-      "answer": "Abraham Lincoln",
-      "is_daily_double": true,
-      "id": "149187"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "MONEY",
-      "point_value": 800,
-      "question": "Buying a ticket on this country's Varig Airlines will cost you real money; the real is its currency",
+      "question": "It's the only Portuguese- speaking nation in the Western Hemisphere",
       "answer": "Brazil",
       "is_daily_double": false,
-      "id": "149188"
+      "id": "131724"
     },
     {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "MONEY",
-      "point_value": 1000,
-      "question": "A Latin term for government-based paper money, or an Italian car that will cost you a lot of it",
-      "answer": "Fiat",
+      "air_date": "1995-09-18",
+      "round": "1",
+      "category": "WORLD FACTS",
+      "point_value": 300,
+      "question": "At 500,000 square miles, this desert covers most of Mongolia",
+      "answer": "the Gobi",
       "is_daily_double": false,
-      "id": "149189"
+      "id": "131725"
     },
     {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "SINCLAIR LEWIS",
-      "point_value": 200,
-      "question": "This \"Call of the Wild\" author bought story plots from Lewis",
-      "answer": "Jack London",
-      "is_daily_double": false,
-      "id": "149190"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "SINCLAIR LEWIS",
+      "air_date": "1995-09-18",
+      "round": "1",
+      "category": "WORLD FACTS",
       "point_value": 400,
-      "question": "Lewis was the 1st American to win this award; he received it 4 years after turning down a Pulitzer",
-      "answer": "the Nobel Prize for Literature",
-      "is_daily_double": false,
-      "id": "149191"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "SINCLAIR LEWIS",
-      "point_value": 600,
-      "question": "Lewis' 5 major novels, from \"Main Street\" to \"Dodsworth\", were published during this decade",
-      "answer": "The 1920s",
-      "is_daily_double": false,
-      "id": "149192"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "SINCLAIR LEWIS",
-      "point_value": 800,
-      "question": "Often confused with this author on our show, Lewis worked as a janitor at his Utopian colony Helicon Hall",
-      "answer": "Upton Sinclair",
-      "is_daily_double": false,
-      "id": "149193"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "SINCLAIR LEWIS",
-      "point_value": 1000,
-      "question": "In this, his hometown, he was known as Harry Lewis; Sinclair is his middle name",
-      "answer": "Sauk Centre, Minnesota",
-      "is_daily_double": false,
-      "id": "149194"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "THE OSCARS",
-      "point_value": 200,
-      "question": "Jose Ferrer & Gerard Depardieu were nominated for this title role 40 years apart; Ferrer won",
-      "answer": "Cyrano de Bergerac",
-      "is_daily_double": false,
-      "id": "149195"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "THE OSCARS",
-      "point_value": 400,
-      "question": "This series of films earned nominations for Pat Morita & the song \"Glory Of Love\"",
-      "answer": "The Karate Kid",
-      "is_daily_double": false,
-      "id": "149196"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "THE OSCARS",
-      "point_value": 600,
-      "question": "This 1949 movie featuring Terry Moore & a gorilla earned a special-effects award",
-      "answer": "Mighty Joe Young",
-      "is_daily_double": false,
-      "id": "149197"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "THE OSCARS",
-      "point_value": 800,
-      "question": "This French actress won for \"Room At The Top\" & was nominated for \"Ship Of Fools\"",
-      "answer": "Simone Signoret",
-      "is_daily_double": false,
-      "id": "149198"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "THE OSCARS",
-      "point_value": 1000,
-      "question": "Rick Baker has won Oscars in this category for \"An American Werewolf In London\" & \"Ed Wood\"",
-      "answer": "Makeup",
-      "is_daily_double": false,
-      "id": "149199"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "WORLD CAPITALS",
-      "point_value": 200,
-      "question": "The viceroy of India lived in the Rashtrapati Bhavan in this city; now the president does",
-      "answer": "New Delhi",
-      "is_daily_double": false,
-      "id": "149200"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "WORLD CAPITALS",
-      "point_value": 400,
-      "question": "This Kenyan capital is the starting point for many safaris",
-      "answer": "Nairobi",
-      "is_daily_double": false,
-      "id": "149201"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "WORLD CAPITALS",
-      "point_value": 600,
-      "question": "Built for the Asian Games in 1962, the Hotel Indonesia was this city's first high-rise",
-      "answer": "Jakarta",
-      "is_daily_double": false,
-      "id": "149202"
-    },
-    {
-      "air_date": "1996-12-27",
-      "round": "2",
-      "category": "WORLD CAPITALS",
-      "point_value": 800,
-      "question": "In 1988 Bela Bartok's remains were moved from the U.S. & reburied in this capital city",
-      "answer": "Budapest, Hungary",
+      "question": "The 4 largest countries in population are China, India, the U.S. & this island nation",
+      "answer": "Indonesia",
       "is_daily_double": true,
-      "id": "149203"
+      "id": "131726"
     },
     {
-      "air_date": "1996-12-27",
+      "air_date": "1995-09-18",
+      "round": "1",
+      "category": "WORLD FACTS",
+      "point_value": 500,
+      "question": "Bluefields, Nicaragua is the principal town on this coast named for Indians, not for insects",
+      "answer": "the Mosquito Coast",
+      "is_daily_double": false,
+      "id": "131727"
+    },
+    {
+      "air_date": "1995-09-18",
       "round": "2",
-      "category": "WORLD CAPITALS",
-      "point_value": 1000,
-      "question": "From 1920 to 1939, this Lithuanian capital was controlled by Poland",
-      "answer": "Vilnius",
+      "category": "1994 OBITS",
+      "point_value": 200,
+      "question": "This former president's funeral cost the U.S. military $311,039",
+      "answer": "Nixon",
       "is_daily_double": false,
-      "id": "149204"
+      "id": "131733"
     },
     {
-      "air_date": "1996-12-27",
-      "round": "3",
-      "category": "BENJAMIN FRANKLIN",
-      "point_value": 0,
-      "question": "Benjamin Franklin was born in this city in 1706",
-      "answer": "Boston",
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "1994 OBITS",
+      "point_value": 400,
+      "question": "Sadly, this \"Birdman of Alcatraz\" star went \"From Here to Eternity\"",
+      "answer": "Burt Lancaster",
       "is_daily_double": false,
-      "id": "149205"
+      "id": "131734"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "1994 OBITS",
+      "point_value": 600,
+      "question": "She was the mother of the 42nd U.S. president",
+      "answer": "Virginia Kelley",
+      "is_daily_double": false,
+      "id": "131735"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "1994 OBITS",
+      "point_value": 800,
+      "question": "In 1960 she won a record 3 track & field gold medals at the Rome Olympics",
+      "answer": "Wilma Rudolph",
+      "is_daily_double": true,
+      "id": "131736"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "1994 OBITS",
+      "point_value": 1000,
+      "question": "When this \"Invisible Man\" author died in 1994 at age 80, his 2nd novel was still unfinished",
+      "answer": "Ralph Ellison",
+      "is_daily_double": false,
+      "id": "131737"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "ART",
+      "point_value": 200,
+      "question": "American artist Benjamin West painted \"Death on a Pale\" one of these animals",
+      "answer": "a horse",
+      "is_daily_double": false,
+      "id": "131738"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "ART",
+      "point_value": 400,
+      "question": "The title of his \"Les Demoiselles d'Avignon\" refers to a Spanish street known for its brothels",
+      "answer": "Picasso",
+      "is_daily_double": false,
+      "id": "131739"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "ART",
+      "point_value": 600,
+      "question": "Durer's \"Four Apostles\" shows his Protestant leanings; John holds this man's translation of the Bible",
+      "answer": "Luther",
+      "is_daily_double": false,
+      "id": "131740"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "ART",
+      "point_value": 800,
+      "question": "Van Eyck was one of many to paint this event, Gabriel telling Mary she would be the mother of the son of God",
+      "answer": "the Annunciation",
+      "is_daily_double": false,
+      "id": "131741"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "ART",
+      "point_value": 1000,
+      "question": "The drawings for Vesalius's famous book on this subject may have been done in Titian's studio",
+      "answer": "anatomy",
+      "is_daily_double": false,
+      "id": "131742"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "PRIME MINISTERS",
+      "point_value": 200,
+      "question": "Morarji Desai, imprisoned under her \"emergency rule\" of India, succeeded her as P.M. in 1977",
+      "answer": "Indira Gandhi",
+      "is_daily_double": false,
+      "id": "131743"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "PRIME MINISTERS",
+      "point_value": 400,
+      "question": "This man who became Canada's P.M. in 1968 earned a master's degree from Harvard in 1945",
+      "answer": "Pierre Trudeau",
+      "is_daily_double": false,
+      "id": "131744"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "PRIME MINISTERS",
+      "point_value": 600,
+      "question": "Under David Lange, this country was suspended from the ANZUS Pact",
+      "answer": "New Zealand",
+      "is_daily_double": false,
+      "id": "131745"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "PRIME MINISTERS",
+      "point_value": 800,
+      "question": "Lee Kuan Yew was its P.M. both before & after it was part of the Federation of Malaysia",
+      "answer": "Singapore",
+      "is_daily_double": false,
+      "id": "131746"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "PRIME MINISTERS",
+      "point_value": 1000,
+      "question": "This assassinated Swedish prime minister was a protege of previous P.M. Tage Erlander",
+      "answer": "Olof Palme",
+      "is_daily_double": false,
+      "id": "131747"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "SCIENCE & NATURE",
+      "point_value": 200,
+      "question": "A 1919 solar eclipse confirmed this theory of Albert Einstein's",
+      "answer": "relativity",
+      "is_daily_double": false,
+      "id": "131748"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "SCIENCE & NATURE",
+      "point_value": 400,
+      "question": "Around 1660 Marcello Malpighi became the first to see blood flow in these small vessels",
+      "answer": "capillaries",
+      "is_daily_double": false,
+      "id": "131749"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "SCIENCE & NATURE",
+      "point_value": 600,
+      "question": "This Australian tree produces a resin called Botany Bay kino that protects wood against worms",
+      "answer": "the eucalyptus",
+      "is_daily_double": false,
+      "id": "131750"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "SCIENCE & NATURE",
+      "point_value": 800,
+      "question": "This dainty insect that lives for a few hours or a few days is also called a dayfly",
+      "answer": "a mayfly",
+      "is_daily_double": false,
+      "id": "131751"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "SCIENCE & NATURE",
+      "point_value": 1000,
+      "question": "For discovering Uranus, he was awarded the Copley Medal from the Royal Society of London",
+      "answer": "Herschel",
+      "is_daily_double": false,
+      "id": "131752"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "THEATRE",
+      "point_value": 200,
+      "question": "The only characters in this Alfred Uhry play are Daisy Werthan, her chauffeur & her son",
+      "answer": "Driving Miss Daisy",
+      "is_daily_double": false,
+      "id": "131753"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "THEATRE",
+      "point_value": 400,
+      "question": "Much of Stephen Sondheim's 1976 musical \"Pacific Overtures\" was modeled on this form of Japanese theatre",
+      "answer": "kabuki",
+      "is_daily_double": false,
+      "id": "131754"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "THEATRE",
+      "point_value": 600,
+      "question": "William Ball founded the ACT in Pittsburgh in 1965 but moved it to this Northern California city in 1967",
+      "answer": "San Francisco",
+      "is_daily_double": false,
+      "id": "131755"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "THEATRE",
+      "point_value": 800,
+      "question": "This Southerner's play \"Tiger Tail\" is a reworking of his screenplay for the Carroll Baker film \"Baby Doll\"",
+      "answer": "Tennessee Williams",
+      "is_daily_double": true,
+      "id": "131756"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "THEATRE",
+      "point_value": 1000,
+      "question": "Edith Evans played the serpent in the 1923 cast of this playwright's \"Back to Methuselah\"",
+      "answer": "(George Bernard) Shaw",
+      "is_daily_double": false,
+      "id": "131757"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "WINE & CHEESE",
+      "point_value": 800,
+      "question": "The tawny type of this fortified Iberian wine may be aged in wood for many years",
+      "answer": "port",
+      "is_daily_double": false,
+      "id": "131758"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "2",
+      "category": "WINE & CHEESE",
+      "point_value": 1000,
+      "question": "It's best to drink this country's Moselle wines when they are about 4 years old",
+      "answer": "Germany",
+      "is_daily_double": false,
+      "id": "131759"
+    },
+    {
+      "air_date": "1995-09-18",
+      "round": "3",
+      "category": "WORLD WAR II",
+      "point_value": 0,
+      "question": "On Jan. 29, 1944 Margaret Truman, accompanied by her senator father, christened this battleship",
+      "answer": "USS Missouri",
+      "is_daily_double": false,
+      "id": "131760"
     }
   ]
 }
