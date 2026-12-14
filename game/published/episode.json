@@ -1,616 +1,596 @@
 {
-  "id": "cf67fa62409712f8",
-  "air_date": "1996-05-13",
+  "id": "8c9520cd58e6b762",
+  "air_date": "2005-06-13",
   "questions": [
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "1",
-      "category": "BOOKS & AUTHORS",
-      "point_value": 100,
-      "question": "Soon after arriving in Key West in 1928, he completed \"A Farewell to Arms\"",
-      "answer": "Hemingway",
-      "is_daily_double": false,
-      "id": "141878"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "BOOKS & AUTHORS",
+      "category": "\"HAY\"ES",
       "point_value": 200,
-      "question": "Lucy Westenra becomes a vampire in this 1897 Bram Stoker novel",
-      "answer": "Dracula",
+      "question": "A type of allergic rhinitis affecting the mucous membranes of the eyes",
+      "answer": "hay fever",
       "is_daily_double": false,
-      "id": "141879"
+      "id": "261114"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "1",
-      "category": "BOOKS & AUTHORS",
-      "point_value": 300,
-      "question": "Her mysteries include \"Murder in Mesopotamia\", \"Murder at Hazelmoor\" & \"Murder on the Orient Express\"",
-      "answer": "Agatha Christie",
-      "is_daily_double": false,
-      "id": "141880"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "BOOKS & AUTHORS",
+      "category": "\"HAY\"ES",
       "point_value": 400,
-      "question": "His son Christopher edited his \"The Silmarillion\", a history of Middle-earth before Hobbits",
-      "answer": "Tolkien",
+      "question": "A huge punch that usually results in a knockout",
+      "answer": "a haymaker",
+      "is_daily_double": false,
+      "id": "261115"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "\"HAY\"ES",
+      "point_value": 600,
+      "question": "Out of control, disordered, crazy",
+      "answer": "haywire",
+      "is_daily_double": false,
+      "id": "261116"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "\"HAY\"ES",
+      "point_value": 800,
+      "question": "To glide or move nonchalantly across the floor",
+      "answer": "sashay",
+      "is_daily_double": false,
+      "id": "261117"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "\"HAY\"ES",
+      "point_value": 1000,
+      "question": "This revolt, chiefly by farmers, took place in Massachusetts in 1786",
+      "answer": "Shays' Rebellion",
+      "is_daily_double": false,
+      "id": "261118"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "A BAD MOTHER",
+      "point_value": 200,
+      "question": "In the movie \"Gone with the Wind\", Rhett Butler tells her, \"A cat's a better mother than you\"",
+      "answer": "Scarlett O'Hara",
+      "is_daily_double": false,
+      "id": "261090"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "A BAD MOTHER",
+      "point_value": 400,
+      "question": "She fed her children \"some broth without... bread\" then \"whipped them all soundly and put them to bed\"",
+      "answer": "the old woman who lived in a shoe",
+      "is_daily_double": false,
+      "id": "261091"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "A BAD MOTHER",
+      "point_value": 600,
+      "question": "She not only condoned the crimes committed by sons Herman, Lloyd, Arthur & Fred, she may have participated",
+      "answer": "Ma Barker",
+      "is_daily_double": false,
+      "id": "261092"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "A BAD MOTHER",
+      "point_value": 800,
+      "question": "In the 8th century Irene ruled alone over this empire after she had her son Constantine VI deposed & blinded",
+      "answer": "the Byzantine Empire",
+      "is_daily_double": false,
+      "id": "261093"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "A BAD MOTHER",
+      "point_value": 1000,
+      "question": "In mythology, after Jason walked out on her, she murdered their children",
+      "answer": "Medea",
+      "is_daily_double": false,
+      "id": "261094"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "BUT I'M TALKIN' ABOUT SHAQ",
+      "point_value": 200,
+      "question": "In 2004 Shaq was fined $295,000 for using some salty language in a TV interview; it was this many games' pay",
+      "answer": "1",
+      "is_daily_double": false,
+      "id": "261095"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "BUT I'M TALKIN' ABOUT SHAQ",
+      "point_value": 400,
+      "question": "In his first 12 years in the NBA, Shaq made only one of these \"behind the arc\" shots, on Feb. 16, 1996",
+      "answer": "a three-pointer",
+      "is_daily_double": false,
+      "id": "261096"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "BUT I'M TALKIN' ABOUT SHAQ",
+      "point_value": 600,
+      "question": "Appropriately, Mr. O'Neal did ads for this co. whose slogan works for us—\"You've got questions, we've got answers\"",
+      "answer": "RadioShack",
+      "is_daily_double": false,
+      "id": "261097"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "BUT I'M TALKIN' ABOUT SHAQ",
+      "point_value": 800,
+      "question": "On March 6, 2000 Shaq dropped a career-high 61 points on this team that calls Staples Center home",
+      "answer": "the Clippers",
+      "is_daily_double": false,
+      "id": "261098"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "ISAAC",
+      "point_value": 200,
+      "question": "In the Bible Isaac was the first to have this procedure done at the age of 8 days, still a Jewish custom",
+      "answer": "circumcision",
+      "is_daily_double": false,
+      "id": "261099"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "ISAAC",
+      "point_value": 400,
+      "question": "Despite a famine, God told Isaac to \"go not down unto\" this land of the Pharaohs but to stay put in Gerar",
+      "answer": "Egypt",
+      "is_daily_double": false,
+      "id": "261100"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "ISAAC",
+      "point_value": 600,
+      "question": "Abraham was ready to sacrifice Isaac as commanded, but God provided this adult animal caught in a thicket",
+      "answer": "a ram",
+      "is_daily_double": false,
+      "id": "261101"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "ISAAC",
+      "point_value": 800,
+      "question": "God said this elderly mother of Isaac \"shall be a mother of nations; kings of people shall be of her\"",
+      "answer": "Sarah",
+      "is_daily_double": false,
+      "id": "261102"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "ISAAC",
+      "point_value": 1000,
+      "question": "Isaac & his wife Rebekah had twin sons: Jacob & this one who sold his birthright to Jacob",
+      "answer": "Esau",
+      "is_daily_double": false,
+      "id": "261103"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "SHUT YOUR MOUTH!",
+      "point_value": 200,
+      "question": "\"I will remain silent. Neither I, nor my wife, will leave Krypton\", says Marlon Brando in this 1978 film",
+      "answer": "Superman",
+      "is_daily_double": false,
+      "id": "261104"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "SHUT YOUR MOUTH!",
+      "point_value": 400,
+      "question": "\"Factor\" in the idea that this Fox commentator has been known to tell guests in his \"No Spin Zone\" to \"Shut up!\"",
+      "answer": "Bill O'Reilly",
+      "is_daily_double": false,
+      "id": "261105"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "SHUT YOUR MOUTH!",
+      "point_value": 600,
+      "question": "This comic was silenced by obscenity charges in the '60s; in 2003 Gov. Pataki gave him a posthumous pardon",
+      "answer": "Lenny Bruce",
+      "is_daily_double": false,
+      "id": "261106"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "SHUT YOUR MOUTH!",
+      "point_value": 800,
+      "question": "If you're arrested, you have the right to remain silent thanks to this arrestee's 1966 case",
+      "answer": "Miranda",
+      "is_daily_double": false,
+      "id": "261107"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "SHUT YOUR MOUTH!",
+      "point_value": 1000,
+      "question": "\"'Are you lost, Daddy?' I arsked... 'Shut up,' he explained\" is from this \"circular\" sportswriter's \"Young Immigrunts\"",
+      "answer": "Ring Lardner",
+      "is_daily_double": false,
+      "id": "261108"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "THEN WE CAN DIG IT",
+      "point_value": 200,
+      "question": "The neolithic folk of Catal Huyuk, Turkey exposed their dead to the vultures, then put these remains under their beds",
+      "answer": "their bones",
+      "is_daily_double": false,
+      "id": "261109"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "THEN WE CAN DIG IT",
+      "point_value": 400,
+      "question": "Ironically, an \"aquatic civilization\" has been unearthed in this area that covers much of North Africa",
+      "answer": "the Sahara Desert",
+      "is_daily_double": false,
+      "id": "261110"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "THEN WE CAN DIG IT",
+      "point_value": 600,
+      "question": "Some skulls from colonial America show wear on a tooth from sucking on the stem of this artifact",
+      "answer": "a pipe",
+      "is_daily_double": false,
+      "id": "261111"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "1",
+      "category": "THEN WE CAN DIG IT",
+      "point_value": 800,
+      "question": "Finds at Whitehall Villa in Britain reveal that this ancient people ate dormice & really loved oysters",
+      "answer": "the Romans",
       "is_daily_double": true,
-      "id": "141881"
+      "id": "261112"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "1",
-      "category": "BOOKS & AUTHORS",
-      "point_value": 500,
-      "question": "The 1st American Book Award for General Nonfiction Hardcover went to him for \"The Right Stuff\"",
-      "answer": "Tom Wolfe",
-      "is_daily_double": false,
-      "id": "141882"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "PEOPLE & PLACES",
-      "point_value": 100,
-      "question": "This country is named for the Polanie, a Slavic people who lived in the area centuries ago",
-      "answer": "Poland",
-      "is_daily_double": false,
-      "id": "141883"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "PEOPLE & PLACES",
-      "point_value": 200,
-      "question": "The people of this state call residents of the continental U.S. Mainlanders",
-      "answer": "Hawaii",
-      "is_daily_double": false,
-      "id": "141884"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "PEOPLE & PLACES",
-      "point_value": 300,
-      "question": "The Greeks once called this Italian city Neapolis, & its people are still called Neapolitans",
-      "answer": "Naples",
-      "is_daily_double": false,
-      "id": "141885"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "PEOPLE & PLACES",
-      "point_value": 400,
-      "question": "These Londoners are known for their rhyming slang, such as calling a word a \"dickey-bird\"",
-      "answer": "Cockneys",
-      "is_daily_double": false,
-      "id": "141886"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "PEOPLE & PLACES",
-      "point_value": 500,
-      "question": "The name of these Indian people of Mexico was derived from their capital, Tollan",
-      "answer": "Toltecs",
-      "is_daily_double": false,
-      "id": "141887"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THE AMERICAN FLAG",
-      "point_value": 100,
-      "question": "This pledge to the flag first appeared in print in 1892, but the words \"under God\" weren't added until 1954",
-      "answer": "Pledge of Allegiance",
-      "is_daily_double": false,
-      "id": "141888"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THE AMERICAN FLAG",
-      "point_value": 200,
-      "question": "The flag made its first crossing of the continent during this pair's 1804-06 expedition",
-      "answer": "Lewis & Clark",
-      "is_daily_double": false,
-      "id": "141889"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THE AMERICAN FLAG",
-      "point_value": 300,
-      "question": "By law, each of the stripes must be this fraction of the flag's total height",
-      "answer": "1/13th",
-      "is_daily_double": false,
-      "id": "141890"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THE AMERICAN FLAG",
-      "point_value": 400,
-      "question": "Within a fan of flags, the U.S. flag should be here",
-      "answer": "center",
-      "is_daily_double": false,
-      "id": "141891"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THE AMERICAN FLAG",
-      "point_value": 500,
-      "question": "This 2-word nickname for the flag is credited to Captain William Driver",
-      "answer": "Old Glory",
-      "is_daily_double": false,
-      "id": "141892"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THINGS",
-      "point_value": 100,
-      "question": "You throw down a gauntlet to issue a challenge & throw this in to concede defeat",
-      "answer": "towel",
-      "is_daily_double": false,
-      "id": "141893"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THINGS",
-      "point_value": 200,
-      "question": "After Eddie George won this football trophy in 1995, one of its fingers broke in an airport x-ray machine",
-      "answer": "Heisman Trophy",
-      "is_daily_double": false,
-      "id": "141894"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THINGS",
-      "point_value": 300,
-      "question": "The Omega Speedmaster Professional, a type of this, was the preferred choice by men to wear on the moon",
-      "answer": "wristwatch",
-      "is_daily_double": false,
-      "id": "141895"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THINGS",
-      "point_value": 400,
-      "question": "This company's ThinkPad features a \"butterfly\" keyboard",
-      "answer": "IBM",
-      "is_daily_double": false,
-      "id": "141896"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "THINGS",
-      "point_value": 500,
-      "question": "A.T. Cross makes these & they come with a lifetime mechanical guarantee",
-      "answer": "pens",
-      "is_daily_double": false,
-      "id": "141897"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "TRANSPORTATION",
-      "point_value": 100,
-      "question": "These Scandinavian seafarers adorned the prows of their ships with dragon heads",
-      "answer": "Vikings",
-      "is_daily_double": false,
-      "id": "141898"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "TRANSPORTATION",
-      "point_value": 200,
-      "question": "The most popular types of these used on the road are pickups, panels & tractor-semitrailers",
-      "answer": "trucks",
-      "is_daily_double": false,
-      "id": "141899"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "TRANSPORTATION",
-      "point_value": 300,
-      "question": "Clipper ships had as many as 6 tiers of these to a mast",
-      "answer": "sails",
-      "is_daily_double": false,
-      "id": "141900"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "TRANSPORTATION",
-      "point_value": 400,
-      "question": "This vehicle was once officially called the Space Transportation System or STS",
-      "answer": "Space Shuttle",
-      "is_daily_double": false,
-      "id": "141901"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "TRANSPORTATION",
-      "point_value": 500,
-      "question": "Older examples of these have a ripping panel to deflate the bag for landing",
-      "answer": "balloons",
-      "is_daily_double": false,
-      "id": "141902"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "VIDEO GAMES",
-      "point_value": 100,
-      "question": "A secret character in the Genesis version of NBA Jam is this current Prince of Wales",
-      "answer": "Charles",
-      "is_daily_double": false,
-      "id": "141903"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "VIDEO GAMES",
-      "point_value": 200,
-      "question": "\"Harbinger\" features Sisko, Dax, Kira & other characters from this TV series",
-      "answer": "Star Trek: Deep Space Nine",
-      "is_daily_double": false,
-      "id": "141904"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "VIDEO GAMES",
-      "point_value": 300,
-      "question": "It's commonly referred to as just MK3",
-      "answer": "Mortal Kombat 3",
-      "is_daily_double": false,
-      "id": "141905"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "VIDEO GAMES",
-      "point_value": 400,
-      "question": "Sega's Ecco is this type of animal",
-      "answer": "dolphin",
-      "is_daily_double": false,
-      "id": "141906"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "1",
-      "category": "VIDEO GAMES",
-      "point_value": 500,
-      "question": "\"The 11th Hour\" is the sequel to this interactive classic",
-      "answer": "The 7th Guest",
-      "is_daily_double": false,
-      "id": "141907"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "ACTORS & ACTRESSES",
-      "point_value": 200,
-      "question": "This star of \"Nell\" & \"The Silence of the Lambs\" has a degree in literature from Yale",
-      "answer": "Jodie Foster",
-      "is_daily_double": false,
-      "id": "141908"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "ACTORS & ACTRESSES",
-      "point_value": 400,
-      "question": "In 1995 this actress formerly of \"Beverly Hills 90210\", became a movie \"Mallrat\"",
-      "answer": "Shannen Doherty",
-      "is_daily_double": false,
-      "id": "141909"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "ACTORS & ACTRESSES",
-      "point_value": 600,
-      "question": "He had a role on TV's \"Dallas\" before starring in films like \"Seven\" & \"A River Runs Through It\"",
-      "answer": "Brad Pitt",
-      "is_daily_double": false,
-      "id": "141910"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "ACTORS & ACTRESSES",
-      "point_value": 800,
-      "question": "He parodied his own role as \"The Godfather\" in the movie \"The Freshman\" with Matthew Broderick",
-      "answer": "Marlon Brando",
-      "is_daily_double": false,
-      "id": "141911"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "ACTORS & ACTRESSES",
+      "category": "THEN WE CAN DIG IT",
       "point_value": 1000,
-      "question": "This British star of the 1995 film \"Sense and Sensibility\" also wrote the screenplay",
-      "answer": "Emma Thompson",
+      "question": "Homeric Troy was found to date from this age, the metal of the Trojans' weapons in the \"Iliad\"",
+      "answer": "the Bronze Age",
       "is_daily_double": false,
-      "id": "141912"
+      "id": "261113"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "DESERTS",
-      "point_value": 200,
-      "question": "Dakhla is one of these fertile spots within the Libyan Desert",
-      "answer": "oasis",
-      "is_daily_double": false,
-      "id": "141913"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "DESERTS",
+      "category": "\"VE\" DAY",
       "point_value": 400,
-      "question": "Only 5% of this Mongolian desert consists of sand dunes",
-      "answer": "Gobi",
+      "question": "It was once known as New Connecticut",
+      "answer": "Vermont",
       "is_daily_double": false,
-      "id": "141914"
+      "id": "261144"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "DESERTS",
-      "point_value": 600,
-      "question": "These salt flats cover about 100 square miles of the Great Salt Lake Desert",
-      "answer": "Bonneville",
-      "is_daily_double": false,
-      "id": "141915"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "DESERTS",
+      "category": "\"VE\" DAY",
       "point_value": 800,
-      "question": "Today only a small number of San or Bushmen, follow their traditional ways in this southern African desert",
-      "answer": "Kalahari",
+      "question": "November 11th",
+      "answer": "Veterans Day",
       "is_daily_double": false,
-      "id": "141916"
+      "id": "261145"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "DESERTS",
-      "point_value": 1000,
-      "question": "Much of this desert that occupies the southern half of Israel is covered with fertile soil",
-      "answer": "Negev",
+      "category": "\"VE\" DAY",
+      "point_value": 1200,
+      "question": "Any dummy could tell you it's from the Latin for \"speaking from the stomach\"",
+      "answer": "ventriloquism",
       "is_daily_double": false,
-      "id": "141917"
+      "id": "261146"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "HEALTH & MEDICINE",
-      "point_value": 200,
-      "question": "Dentists recommend that you use this thread to clean between your teeth at least once a day",
-      "answer": "floss",
+      "category": "\"VE\" DAY",
+      "point_value": 1600,
+      "question": "Traditional adjective for saintly 8th century historian Bede",
+      "answer": "the Venerable",
       "is_daily_double": false,
-      "id": "141918"
+      "id": "261147"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "HEALTH & MEDICINE",
+      "category": "CLASSICAL MUSIC",
       "point_value": 400,
-      "question": "Regular exercise may lower the \"bad\" type of this fatty substance in the blood",
-      "answer": "cholesterol",
+      "question": "Schubert wrote one of these in C for the unusual grouping of 2 violins, 1 viola & 2 cellos",
+      "answer": "a quintet",
       "is_daily_double": false,
-      "id": "141919"
+      "id": "261119"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "HEALTH & MEDICINE",
-      "point_value": 600,
-      "question": "This ancient Chinese practice that employs needles is sometimes used a method of anesthesia",
-      "answer": "acupuncture",
-      "is_daily_double": false,
-      "id": "141920"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "HEALTH & MEDICINE",
+      "category": "CLASSICAL MUSIC",
       "point_value": 800,
-      "question": "James Herrick was the first to identify this blood disorder that afflicts many black Americans",
-      "answer": "sickle cell anemia",
+      "question": "Piano sonatas were a specialty of Johann Christian, youngest surviving son of this man",
+      "answer": "Johann Sebastian Bach",
       "is_daily_double": false,
-      "id": "141921"
+      "id": "261120"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "HEALTH & MEDICINE",
-      "point_value": 1000,
-      "question": "It's the medical term for German measles",
-      "answer": "rubella",
+      "category": "CLASSICAL MUSIC",
+      "point_value": 1200,
+      "question": "He was working on his 3rd symphony when he died in England in 1934; it premiered in 1998 amid much \"pomp\"",
+      "answer": "(Sir Edward) Elgar",
+      "is_daily_double": false,
+      "id": "261121"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "CLASSICAL MUSIC",
+      "point_value": 1600,
+      "question": "The composition Carl Orff titled this has been heard on many movie soundtracks",
+      "answer": "\"Carmina Burana\"",
+      "is_daily_double": false,
+      "id": "261122"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "CLASSICAL MUSIC",
+      "point_value": 2000,
+      "question": "A swan and tortoises are among the creatures depicted in this Saint-Saens suite",
+      "answer": "Carnival of the Animals",
       "is_daily_double": true,
-      "id": "141922"
+      "id": "261123"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE 17th CENTURY",
-      "point_value": 200,
-      "question": "In 1637 hundreds of businessmen were ruined when the market for these Dutch flowers collapsed",
-      "answer": "tulips",
-      "is_daily_double": false,
-      "id": "141923"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "THE 17th CENTURY",
+      "category": "HENCE THE TITLE",
       "point_value": 400,
-      "question": "James I thought this practice brought from the New World \"harmful to the brain, dangerous to the lungs\"",
-      "answer": "smoking",
+      "question": "The first paragraph of this Ralph Ellison novel says, \"People refuse to see me\"",
+      "answer": "Invisible Man",
       "is_daily_double": false,
-      "id": "141924"
+      "id": "261124"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE 17th CENTURY",
-      "point_value": 600,
-      "question": "Reportedly, in an English orchard in Woolsthorpe in 1666, he saw an apple fall & got ideas",
-      "answer": "Newton",
-      "is_daily_double": false,
-      "id": "141925"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "THE 17th CENTURY",
+      "category": "HENCE THE TITLE",
       "point_value": 800,
-      "question": "In 1648 Shah Jahan completed this mosque & mausoleum for his wife, who had died some 17 years earlier",
-      "answer": "Taj Mahal",
+      "question": "The title of this 1994 John Grisham novel refers to the gas one",
+      "answer": "The Chamber",
       "is_daily_double": false,
-      "id": "141926"
+      "id": "261125"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE 17th CENTURY",
-      "point_value": 1000,
-      "question": "In 1623 this empire's Mad Sultan Mustafa I was forced to abdicate & was confined in the Seraglio",
-      "answer": "Ottoman",
+      "category": "HENCE THE TITLE",
+      "point_value": 1200,
+      "question": "(Sarah of the Clue Crew reports from the brightly-lit nighttime streets of New York.) John Rechy wrote, \"I would think of America as one vast city of\" this \"stretching gaudily from Times Square\"",
+      "answer": "night",
+      "is_daily_double": false,
+      "id": "261126"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "HENCE THE TITLE",
+      "point_value": 1600,
+      "question": "A character in this 1933 Erskine Caldwell novel sets aside land for the church—the poorest piece at a given time",
+      "answer": "God's Little Acre",
+      "is_daily_double": false,
+      "id": "261127"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "HENCE THE TITLE",
+      "point_value": 2000,
+      "question": "The title of this Tennyson poem refers to passing over a sandbar into open water, heading for the unknown",
+      "answer": "\"Crossing the Bar\"",
+      "is_daily_double": false,
+      "id": "261128"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "POTENT POTABLES",
+      "point_value": 400,
+      "question": "In Amsterdam a Bruine Kroeg or \"brown cafe\", specializes in this potent potable",
+      "answer": "beer",
+      "is_daily_double": false,
+      "id": "261129"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "POTENT POTABLES",
+      "point_value": 800,
+      "question": "(Cheryl of the Clue Crew holds up a drink in a tall glass.) A whiskey & soda is one example of this type of cocktail, also the relatively tall glass in which it is served",
+      "answer": "a highball",
+      "is_daily_double": false,
+      "id": "261130"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "POTENT POTABLES",
+      "point_value": 1200,
+      "question": "Asking for a \"perfect martini\" isn't an impossible demand; it means to use both the dry & sweet types of this",
+      "answer": "vermouth",
+      "is_daily_double": false,
+      "id": "261131"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "POTENT POTABLES",
+      "point_value": 1600,
+      "question": "In the 1850s Manet painted the drinker of this dangerous liqueur",
+      "answer": "absinthe",
       "is_daily_double": true,
-      "id": "141927"
+      "id": "261132"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE NEW TESTAMENT",
-      "point_value": 200,
-      "question": "Jesus told the parable of the fig tree while on this mount",
-      "answer": "Mount of Olives",
+      "category": "POTENT POTABLES",
+      "point_value": 2000,
+      "question": "New Orleanians know the Peychaud's brand of this liquid adds a necessary taste to a Sazerac cocktail",
+      "answer": "bitters",
       "is_daily_double": false,
-      "id": "141928"
+      "id": "261133"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE NEW TESTAMENT",
+      "category": "SEASONAL MOVIES",
       "point_value": 400,
-      "question": "\"O thou of little faith\" was said to him after he tried to walk across the water & failed",
-      "answer": "Peter",
+      "question": "\"The Lion in ___\"",
+      "answer": "winter",
       "is_daily_double": false,
-      "id": "141929"
+      "id": "261134"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE NEW TESTAMENT",
-      "point_value": 600,
-      "question": "When Elizabeth head this cousin's salutation, her baby leaped in her womb",
-      "answer": "Mary",
-      "is_daily_double": false,
-      "id": "141930"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "THE NEW TESTAMENT",
+      "category": "SEASONAL MOVIES",
       "point_value": 800,
-      "question": "Jesus said, \"We have\" this group \"with you always, and whensoever ye will ye may do them good\"",
-      "answer": "the poor",
+      "question": "\"Corvette ____\"",
+      "answer": "Summer",
       "is_daily_double": false,
-      "id": "141931"
+      "id": "261135"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE NEW TESTAMENT",
-      "point_value": 1000,
-      "question": "Jesus' last words in the New Testament are in this last book",
-      "answer": "Revelation",
+      "category": "SEASONAL MOVIES",
+      "point_value": 1200,
+      "question": "\"The Roman ____ of Mrs. Stone\"",
+      "answer": "Spring",
       "is_daily_double": false,
-      "id": "141932"
+      "id": "261136"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE SUPREME COURT",
-      "point_value": 200,
-      "question": "Justices might take 2 of these on joining the court, a \"judicial\" one & a \"constitutional\" one",
-      "answer": "oath",
+      "category": "SEASONAL MOVIES",
+      "point_value": 1600,
+      "question": "\"____ of Sam\"",
+      "answer": "Summer",
       "is_daily_double": false,
-      "id": "141933"
+      "id": "261137"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE SUPREME COURT",
+      "category": "SEASONAL MOVIES",
+      "point_value": 2000,
+      "question": "\"____ Sonata\"",
+      "answer": "Autumn",
+      "is_daily_double": false,
+      "id": "261138"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "THE INDIAN OCEAN",
       "point_value": 400,
-      "question": "In 1995 the court upheld a board interpretation of this 1973 act used to protect the northern spotted owl",
-      "answer": "Endangered Species Act",
+      "question": "The Indian Ocean's longest north-south distance measures about 6,100 miles from Pakistan to this continent",
+      "answer": "Antarctica",
       "is_daily_double": false,
-      "id": "141934"
+      "id": "261139"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE SUPREME COURT",
-      "point_value": 600,
-      "question": "This Bush appointee was once Assistant Secretary for Civil Rights in the Department of Education",
-      "answer": "Clarence Thomas",
-      "is_daily_double": false,
-      "id": "141935"
-    },
-    {
-      "air_date": "1996-05-13",
-      "round": "2",
-      "category": "THE SUPREME COURT",
+      "category": "THE INDIAN OCEAN",
       "point_value": 800,
-      "question": "He was appointed Chief Justice in 1801, 2 months before the end of Federalist rule",
-      "answer": "John Marshall",
+      "question": "On May 20, 1498, he arrived at India's Malabar Coast, completing the first voyage from Western Europe to India",
+      "answer": "Vasco da Gama",
       "is_daily_double": false,
-      "id": "141936"
+      "id": "261140"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
       "round": "2",
-      "category": "THE SUPREME COURT",
-      "point_value": 1000,
-      "question": "This 1994 appointee served as a Justice Department assistant special prosecutor during Watergate",
-      "answer": "(Stephen) Breyer",
+      "category": "THE INDIAN OCEAN",
+      "point_value": 1200,
+      "question": "To practice your Sinhala, a language of Indo-European extraction, your best bet is to go to this island",
+      "answer": "Sri Lanka",
       "is_daily_double": false,
-      "id": "141937"
+      "id": "261141"
     },
     {
-      "air_date": "1996-05-13",
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "THE INDIAN OCEAN",
+      "point_value": 1600,
+      "question": "This Tanzanian port on the Indian Ocean was founded by the Sultan of Zanzibar in 1862 as a trading post",
+      "answer": "Dar es Salaam",
+      "is_daily_double": false,
+      "id": "261142"
+    },
+    {
+      "air_date": "2005-06-13",
+      "round": "2",
+      "category": "THE INDIAN OCEAN",
+      "point_value": 2000,
+      "question": "This gulf, an extension of the Indian Ocean, separates Africa's Somalia from Asia's Yemen",
+      "answer": "the Gulf of Aden",
+      "is_daily_double": false,
+      "id": "261143"
+    },
+    {
+      "air_date": "2005-06-13",
       "round": "3",
-      "category": "CEREMONIES",
+      "category": "AMERICANA",
       "point_value": 0,
-      "question": "At the coronation of a British monarch, this person presides over the ceremony",
-      "answer": "Archbishop of Canterbury",
+      "question": "This type of roadside establishment got its name & original design from a Pullman product",
+      "answer": "a diner",
       "is_daily_double": false,
-      "id": "141938"
+      "id": "261148"
     }
   ]
 }
