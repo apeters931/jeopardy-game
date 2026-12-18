@@ -1,616 +1,606 @@
 {
-  "id": "54476b89a218cdbb",
-  "air_date": "1991-07-04",
+  "id": "79851285480cb322",
+  "air_date": "1999-01-21",
   "questions": [
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "HODGEPODGE",
+      "category": "DON KNOTTS",
       "point_value": 100,
-      "question": "In Italy he's known as Topolino; in Spain, Raton Mickey",
-      "answer": "Mickey Mouse",
+      "question": "Don won 5 Emmys in the '60s for playing this jittery comic sidekick",
+      "answer": "Barney Fife",
       "is_daily_double": false,
-      "id": "78265"
+      "id": "176060"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "HODGEPODGE",
+      "category": "DON KNOTTS",
       "point_value": 200,
-      "question": "Modern composer Philip Glass earned relative success with a 1976 opera about this scientist",
-      "answer": "Einstein",
+      "question": "Jack & Chrissy could tell you Don slayed 'em as new landlord Ralph Furley on this sitcom",
+      "answer": "Three's Company",
       "is_daily_double": false,
-      "id": "78266"
+      "id": "176061"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "HODGEPODGE",
+      "category": "DON KNOTTS",
       "point_value": 300,
-      "question": "Known as the \"Gamecock of the Revolution\", a fort in Charleston was named in his honor",
-      "answer": "(Thomas) Sumter",
+      "question": "Don played a magical TV repairman in this 1998 fantasy in black & white — & color",
+      "answer": "Pleasantville",
       "is_daily_double": false,
-      "id": "78267"
+      "id": "176062"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "HODGEPODGE",
+      "category": "DON KNOTTS",
       "point_value": 400,
-      "question": "Thomas P. Gore, a blind senator from Oklahoma, was this author's grandfather",
-      "answer": "Gore Vidal",
+      "question": "In the classic \"The Ghost And Mr. Chicken\", Don sought a news scoop by spending the night in one of these",
+      "answer": "Haunted house",
       "is_daily_double": false,
-      "id": "78268"
+      "id": "176063"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "HODGEPODGE",
+      "category": "DON KNOTTS",
       "point_value": 500,
-      "question": "We got \"grog\" from \"Old Grog\", a nickname of this admiral after whom a presidential estate was named",
-      "answer": "Edward Vernon",
+      "question": "Don remarked \"I am cursed with an abnormal sexual magnetism\" as bird watcher Abner Peacock in this epic",
+      "answer": "The Love God?",
       "is_daily_double": false,
-      "id": "78269"
+      "id": "176064"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "ROCK LYRICS",
+      "category": "EXTRACURRICULAR ACTIVITIES",
       "point_value": 100,
-      "question": "\"It's been a hard day's night and I've been working\" like one of these",
-      "answer": "a dog",
+      "question": "Students put together this, also called an annual, with photos of class members & school activities",
+      "answer": "Yearbook",
       "is_daily_double": false,
-      "id": "78270"
+      "id": "176065"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "ROCK LYRICS",
+      "category": "EXTRACURRICULAR ACTIVITIES",
       "point_value": 200,
-      "question": "\"While the other kids were rockin' 'round the clock, we were hoppin' & boppin' to\" this Elton John tune",
-      "answer": "the \"Crocodile Rock\"",
+      "question": "Psi Chi is an honor society in psychology; Chi Psi is one of these Greek letter societies",
+      "answer": "Fraternity",
       "is_daily_double": false,
-      "id": "78271"
+      "id": "176066"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "ROCK LYRICS",
+      "category": "EXTRACURRICULAR ACTIVITIES",
       "point_value": 300,
-      "question": "\"Ooh! Who's that I see walkin' in these woods? Why it's\" this fairy tale heroine",
-      "answer": "Little Red Riding Hood",
+      "question": "Teams engage in the Lincoln-Douglas & Parliamentary types of these",
+      "answer": "Debates",
       "is_daily_double": false,
-      "id": "78272"
+      "id": "176067"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "ROCK LYRICS",
+      "category": "EXTRACURRICULAR ACTIVITIES",
       "point_value": 400,
-      "question": "1962 song which asks \"Is it Mary or Sue\"",
-      "answer": "\"What's Your Name?\"",
+      "question": "Free room & board are perks of being a dorm's R.A., which stands for this",
+      "answer": "Resident assistant/advisor",
       "is_daily_double": false,
-      "id": "78273"
+      "id": "176068"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "ROCK LYRICS",
+      "category": "EXTRACURRICULAR ACTIVITIES",
       "point_value": 500,
-      "question": "\"You look like an angel, Walk like an angel, Talk like an angel, but I got wise; You're\" this",
-      "answer": "\"The Devil In Disguise\"",
+      "question": "Write letters on behalf of prisoners of conscience when you join a chapter of AI, this organization",
+      "answer": "Amnesty International",
       "is_daily_double": false,
-      "id": "78274"
+      "id": "176069"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "SICKNESS & HEALTH",
+      "category": "NAME THE ROCKERS",
       "point_value": 100,
-      "question": "Gastroenteritis is an inflammation of the lining of this organ & the intestines",
-      "answer": "the stomach",
+      "question": "\"Monday, Monday\"",
+      "answer": "The Mamas & The Papas",
       "is_daily_double": false,
-      "id": "78275"
+      "id": "176070"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "SICKNESS & HEALTH",
+      "category": "NAME THE ROCKERS",
       "point_value": 200,
-      "question": "Sometimes occurring in newborn babies, atelectasis is the collapse of one of these",
-      "answer": "a lung",
+      "question": "\"Another Brick In The Wall\"",
+      "answer": "Pink Floyd",
       "is_daily_double": false,
-      "id": "78276"
+      "id": "176071"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "SICKNESS & HEALTH",
+      "category": "NAME THE ROCKERS",
       "point_value": 300,
-      "question": "A birth this reading is about 80/46; in a normal adult, 120/80",
-      "answer": "blood pressure",
+      "question": "\"Walk Like An Egyptian\"",
+      "answer": "The Bangles",
       "is_daily_double": false,
-      "id": "78277"
+      "id": "176072"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "SICKNESS & HEALTH",
+      "category": "NAME THE ROCKERS",
       "point_value": 400,
-      "question": "Excessive bile pigment in the blood causes this yellowish discoloration of the skin",
-      "answer": "jaundice",
+      "question": "\"U Can't Touch This\"",
+      "answer": "MC Hammer",
       "is_daily_double": false,
-      "id": "78278"
+      "id": "176073"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "SICKNESS & HEALTH",
+      "category": "NAME THE ROCKERS",
       "point_value": 500,
-      "question": "Medical specialty named for the glands it treats such as the adrenals",
-      "answer": "endocrinology",
+      "question": "\"Kashmir\"",
+      "answer": "Led Zeppelin",
+      "is_daily_double": false,
+      "id": "176074"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "1",
+      "category": "ON THE \"TOWN\"",
+      "point_value": 100,
+      "question": "The National Baseball Hall of Fame was founded there in 1939",
+      "answer": "Cooperstown, New York",
+      "is_daily_double": false,
+      "id": "176075"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "1",
+      "category": "ON THE \"TOWN\"",
+      "point_value": 200,
+      "question": "Founded in 1652, it's South Africa's oldest city established by Europeans",
+      "answer": "Cape Town",
+      "is_daily_double": false,
+      "id": "176076"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "1",
+      "category": "ON THE \"TOWN\"",
+      "point_value": 300,
+      "question": "Guyana's capital, or a historic section of our own capital",
+      "answer": "Georgetown",
+      "is_daily_double": false,
+      "id": "176077"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "1",
+      "category": "ON THE \"TOWN\"",
+      "point_value": 400,
+      "question": "A theatrical group from this Mass. seaport community helped launch the career of Eugene O'Neill",
+      "answer": "Provincetown",
       "is_daily_double": true,
-      "id": "78279"
+      "id": "176078"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "THE ROYAL FAMILY",
-      "point_value": 100,
-      "question": "This former king of England did not attend Elizabeth II's coronation; he watched it on TV instead",
-      "answer": "The Duke of Windsor",
-      "is_daily_double": false,
-      "id": "78280"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "1",
-      "category": "THE ROYAL FAMILY",
-      "point_value": 200,
-      "question": "She was married in 1986 in a gown decorated with anchors & waves in honor of her husband's naval career",
-      "answer": "The Duchess of York",
-      "is_daily_double": false,
-      "id": "78281"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "1",
-      "category": "THE ROYAL FAMILY",
-      "point_value": 300,
-      "question": "Prince Michael of Kent lost his claim to the throne when he married a woman of this religion",
-      "answer": "Catholicism",
-      "is_daily_double": false,
-      "id": "78282"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "1",
-      "category": "THE ROYAL FAMILY",
-      "point_value": 400,
-      "question": "In 1990 he left his job with Andrew Lloyd Webber to form a theatrical production co.",
-      "answer": "Prince Edward",
-      "is_daily_double": false,
-      "id": "78283"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "1",
-      "category": "THE ROYAL FAMILY",
+      "category": "ON THE \"TOWN\"",
       "point_value": 500,
-      "question": "In the line of succession to the throne, this little girl is no. 5, the female highest on the list",
-      "answer": "Princess Beatrice",
+      "question": "This industrial city & surrounding area in eastern Pennsylvania provided the title of a 1982 Billy Joel hit",
+      "answer": "Allentown",
       "is_daily_double": false,
-      "id": "78284"
+      "id": "176079"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "TRANSPORTATION",
+      "category": "ONLINE LINGO",
       "point_value": 100,
-      "question": "With or without the \"jin\", it's still a small 2-wheeled Oriental carriage",
-      "answer": "a rickshaw",
+      "question": "Be careful who you talk to in these online \"rooms\" — people may not be who they say they are",
+      "answer": "Chat rooms",
       "is_daily_double": false,
-      "id": "78285"
+      "id": "176080"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "TRANSPORTATION",
+      "category": "ONLINE LINGO",
       "point_value": 200,
-      "question": "On Nov. 1, 1990 it was the only means of transport available in St. Mark's Square",
-      "answer": "a gondola",
+      "question": "Like a doomed plane, it describes system failure due to software or hardware malfunction",
+      "answer": "Crash",
       "is_daily_double": false,
-      "id": "78286"
+      "id": "176081"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "TRANSPORTATION",
+      "category": "ONLINE LINGO",
       "point_value": 300,
-      "question": "A region in central France gave its name to a long flowing coat & then to this long car",
-      "answer": "a limousine",
+      "question": "It doesn't mean \"to continue with wood\", it means to type in your I.D. & password in order to get started",
+      "answer": "Log on",
       "is_daily_double": false,
-      "id": "78287"
+      "id": "176082"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "TRANSPORTATION",
+      "category": "ONLINE LINGO",
       "point_value": 400,
-      "question": "Jules Verne's first novel was titled \"5 Weeks in\" one of these",
-      "answer": "a balloon",
+      "question": "When you find those wacky 1970s photos of me online, it's time to do this, meaning transfer them to your computer",
+      "answer": "Download",
       "is_daily_double": false,
-      "id": "78288"
+      "id": "176083"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "TRANSPORTATION",
+      "category": "ONLINE LINGO",
       "point_value": 500,
-      "question": "Number of times John Glenn's Friendship 7 capsule orbited the earth",
-      "answer": "3",
+      "question": "Inputting cyberheads take note: G.I.G.O. stands for this",
+      "answer": "\"Garbage in, garbage out\"",
       "is_daily_double": false,
-      "id": "78289"
+      "id": "176084"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "WORLD GEOGRAPHY",
+      "category": "SUSHI",
       "point_value": 100,
-      "question": "Though Ontario has the most people, this neighboring province is Canada's largest",
-      "answer": "Quebec",
+      "question": "Used to wrap pieces of sushi, this substance is called nori",
+      "answer": "Seaweed",
       "is_daily_double": false,
-      "id": "78290"
+      "id": "176085"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "WORLD GEOGRAPHY",
+      "category": "SUSHI",
       "point_value": 200,
-      "question": "1969 discoveries in the Queen Alexandra Range prove land vertebrates once lived on this continent",
-      "answer": "Antarctica",
+      "question": "Named for a U.S. state, this item is also popular in Japan",
+      "answer": "California roll",
       "is_daily_double": false,
-      "id": "78291"
+      "id": "176086"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "WORLD GEOGRAPHY",
+      "category": "SUSHI",
       "point_value": 300,
-      "question": "Created by the Aswan Dam, Egypt's Lake Nasser spilled over into this country to the south",
-      "answer": "the Sudan",
+      "question": "Sushi connoisseur Shigo Ito refreshes her palate with pickled strips of this root",
+      "answer": "Ginger",
       "is_daily_double": false,
-      "id": "78292"
+      "id": "176087"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "1",
-      "category": "WORLD GEOGRAPHY",
-      "point_value": 400,
-      "question": "Buchanan, a seaport in this African country, is named for its first American governor",
-      "answer": "Liberia",
-      "is_daily_double": false,
-      "id": "78293"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "1",
-      "category": "WORLD GEOGRAPHY",
+      "category": "SUSHI",
       "point_value": 500,
-      "question": "Quezon City was the official capital of this country from 1948-1976",
-      "answer": "The Philippines",
+      "question": "As an appetizer, you may serve this fish dish that's been called \"sushi without the rice\"",
+      "answer": "Sashimi",
       "is_daily_double": false,
-      "id": "78294"
+      "id": "176088"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "FAMOUS QUOTES",
+      "category": "DOUBLE TALK NAMES",
       "point_value": 200,
-      "question": "Reagan said, \"A recession is when your neighbor loses his job,\" this \"is when you lose yours\"",
-      "answer": "a depression",
+      "question": "Nickname of the female fashion designer born in France's Loire Valley region in 1883",
+      "answer": "Coco (Chanel)",
       "is_daily_double": false,
-      "id": "78295"
+      "id": "176089"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "FAMOUS QUOTES",
+      "category": "DOUBLE TALK NAMES",
       "point_value": 400,
-      "question": "He once said on the game of baseball, \"It ain't over till it's over\"",
-      "answer": "Yogi Berra",
+      "question": "\"La boheme\", \"Rent\" & \"The Drew Carey Show\" all have a character with this name",
+      "answer": "Mimi",
       "is_daily_double": false,
-      "id": "78296"
+      "id": "176090"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "FAMOUS QUOTES",
+      "category": "DOUBLE TALK NAMES",
       "point_value": 600,
-      "question": "She's quoted as saying, \"I used to be Snow White — but I drifted\"",
-      "answer": "Mae West",
+      "question": "1976's \"Don't Go Breaking My Heart\" was a No. 1 duet by Elton John & this woman",
+      "answer": "Kiki Dee",
       "is_daily_double": false,
-      "id": "78297"
+      "id": "176091"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "FAMOUS QUOTES",
+      "category": "DOUBLE TALK NAMES",
       "point_value": 800,
-      "question": "Broadway composer who said, \"Many a bum show has been saved by the flag\"",
-      "answer": "George M. Cohan",
+      "question": "A nickname for Josephine, this name is stereotypically used for French poodles",
+      "answer": "Fifi",
       "is_daily_double": false,
-      "id": "78298"
+      "id": "176092"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "FAMOUS QUOTES",
+      "category": "DOUBLE TALK NAMES",
       "point_value": 1000,
-      "question": "Emerson wrote, \"nothing astonishes men so much as common sense and\" this kind of \"dealing\"",
-      "answer": "plain dealing",
+      "question": "Richard Pryor played this title character in a 1986 film; his life was calling",
+      "answer": "Jo Jo Dancer",
       "is_daily_double": false,
-      "id": "78299"
+      "id": "176093"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "INSECTS",
+      "category": "EDISON & THE PHONOGRAPH",
       "point_value": 200,
-      "question": "A queen of these wood eaters may live more than 50 years & lay over 30,000 eggs a day",
-      "answer": "a termite",
+      "question": "The 1st phonograph, a hand-cranked model, was devised by the Wizard in 1877 at this lab site",
+      "answer": "Menlo Park",
       "is_daily_double": false,
-      "id": "78300"
+      "id": "176094"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "INSECTS",
+      "category": "EDISON & THE PHONOGRAPH",
       "point_value": 400,
-      "question": "One way to tell a moth from a butterfly is these on a butterfly end in a knob",
-      "answer": "the antennae",
+      "question": "Edison marveled at the machine's ability to do this, perhaps making him the first to hear \"Paul is dead\"",
+      "answer": "play backwards",
       "is_daily_double": false,
-      "id": "78301"
+      "id": "176095"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "INSECTS",
+      "category": "EDISON & THE PHONOGRAPH",
       "point_value": 600,
-      "question": "One scientific name for insects is hexapoda which means this",
-      "answer": "six feet",
+      "question": "In 1878 Edison gave up working on his \"favorite invention\" to develop a practical one of these",
+      "answer": "Light bulb",
       "is_daily_double": false,
-      "id": "78302"
+      "id": "176096"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "INSECTS",
+      "category": "EDISON & THE PHONOGRAPH",
       "point_value": 800,
-      "question": "This beetle's name is from the resemblance of its jaws to a deer's antlers, not going to dances alone",
-      "answer": "a stag beetle",
+      "question": "Edison thought the phonograph should be used for this in an office, not for music & entertainment",
+      "answer": "Dictation",
       "is_daily_double": false,
-      "id": "78303"
+      "id": "176097"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "INSECTS",
+      "category": "EDISON & THE PHONOGRAPH",
       "point_value": 1000,
-      "question": "After queen ants mate, these either drop off or they pull them off",
-      "answer": "wings",
+      "question": "On December 7, 1877 Edison demonstrated the phonograph to the editors of this journal",
+      "answer": "Scientific American",
       "is_daily_double": false,
-      "id": "78304"
+      "id": "176098"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "LITERARY SUBTITLES",
+      "category": "JERRY SPRINGER'S BIBLE SHOW",
       "point_value": 200,
-      "question": "\"A Tale of the Christ\" is the subtitle of this Lew Wallace novel",
-      "answer": "Ben-Hur",
+      "question": "He crowded onto the stage with his 11 brothers for the \"Dad Likes You Best\" show",
+      "answer": "Joseph",
       "is_daily_double": false,
-      "id": "78305"
+      "id": "176099"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "LITERARY SUBTITLES",
+      "category": "JERRY SPRINGER'S BIBLE SHOW",
       "point_value": 400,
-      "question": "Horror classic subtitled \"The Modern Prometheus\"",
-      "answer": "Frankenstein",
+      "question": "These 2 were rather circumspect when Seth's letter got them on \"Fig Leaf Makeovers\"",
+      "answer": "Adam & Eve",
       "is_daily_double": false,
-      "id": "78306"
+      "id": "176100"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "LITERARY SUBTITLES",
+      "category": "JERRY SPRINGER'S BIBLE SHOW",
       "point_value": 600,
-      "question": "This future British P.M. subtitled his 1844 novel \"Coningsby\" \"A New Generation\"",
-      "answer": "Disraeli",
+      "question": "Samson brought the house down when she tricked him into appearing on the \"No More Secrets!\" show",
+      "answer": "Delilah",
       "is_daily_double": false,
-      "id": "78307"
+      "id": "176101"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "LITERARY SUBTITLES",
+      "category": "JERRY SPRINGER'S BIBLE SHOW",
       "point_value": 800,
-      "question": "Thackeray's most famous novel, it's subtitled \"A Novel without a Hero\"",
-      "answer": "Vanity Fair",
-      "is_daily_double": false,
-      "id": "78308"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "2",
-      "category": "LITERARY SUBTITLES",
-      "point_value": 1000,
-      "question": "\"A Tale of the Seaboard\" is the subtitle of this author's South American tale \"Nostromo\"",
-      "answer": "Joseph Conrad",
-      "is_daily_double": false,
-      "id": "78309"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "2",
-      "category": "MYTHOLOGY",
-      "point_value": 200,
-      "question": "Slaying a cattle thief named Cacus & rescuing Hesione from a monster were among his lesser labors",
-      "answer": "Hercules",
-      "is_daily_double": false,
-      "id": "78310"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "2",
-      "category": "MYTHOLOGY",
-      "point_value": 400,
-      "question": "Syrinx, a nymph loved by this god, was turned into a reed from which he fashioned his musical pipe",
-      "answer": "Pan",
-      "is_daily_double": false,
-      "id": "78311"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "2",
-      "category": "MYTHOLOGY",
-      "point_value": 600,
-      "question": "After Paris gave her the Apple of Discord, she helped him win Helen",
-      "answer": "Aphrodite",
+      "question": "Miriam & Aaron answered this man's questions on the \"Who's My Real Mother?\" episode",
+      "answer": "Moses",
       "is_daily_double": true,
-      "id": "78312"
+      "id": "176102"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "MYTHOLOGY",
-      "point_value": 800,
-      "question": "When Odysseus was awarded Achilles' armor, this hero went mad & killed himself",
-      "answer": "Ajax",
-      "is_daily_double": false,
-      "id": "78313"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "2",
-      "category": "MYTHOLOGY",
+      "category": "JERRY SPRINGER'S BIBLE SHOW",
       "point_value": 1000,
-      "question": "This earth goddess united with her son Uranus to produce the twelve Titans",
-      "answer": "Gaia (Gaea)",
+      "question": "David was hidden offstage when Jonathan told this man \"Dad, Leave My Friends Alone!\"",
+      "answer": "Saul",
       "is_daily_double": false,
-      "id": "78314"
+      "id": "176103"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "THE CALENDAR",
+      "category": "OF THE ROMAN EMPIRE",
       "point_value": 200,
-      "question": "The Hebrew calendar is based on both of these heavenly bodies",
-      "answer": "the sun and the moon",
+      "question": "In 73 B.C., Spartacus & other gladiators escaped training school & fled to this volcano near Pompeii",
+      "answer": "Mount Vesuvius",
       "is_daily_double": false,
-      "id": "78315"
+      "id": "176104"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "THE CALENDAR",
+      "category": "OF THE ROMAN EMPIRE",
       "point_value": 400,
-      "question": "It's impossible to have a month of Sundays; the most a month can have is this many",
-      "answer": "5",
+      "question": "For walls & vaults, the Romans invented a superior type of this material made of cement, water & gravel",
+      "answer": "Concrete",
       "is_daily_double": false,
-      "id": "78316"
+      "id": "176105"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "THE CALENDAR",
+      "category": "OF THE ROMAN EMPIRE",
       "point_value": 600,
-      "question": "The calendar of this religion dates from 622 A.D.",
-      "answer": "Islam",
+      "question": "Nearing death, he asked that his \"Aeneid\" be burned, but Augustus refused to have it destroyed",
+      "answer": "Virgil",
       "is_daily_double": false,
-      "id": "78317"
+      "id": "176106"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "THE CALENDAR",
+      "category": "OF THE ROMAN EMPIRE",
       "point_value": 800,
-      "question": "The name of this month comes from either the Latin word for \"youth\" or a Roman goddess",
-      "answer": "June",
+      "question": "Latin name for the period of stability & peace that began in 27 B.C. & lasted about 2 centuries",
+      "answer": "Pax Romana",
       "is_daily_double": false,
-      "id": "78318"
+      "id": "176107"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "THE CALENDAR",
+      "category": "OF THE ROMAN EMPIRE",
       "point_value": 1000,
-      "question": "The need to keep this observance in its season led Pope Gregory XIII to fix the calendar",
-      "answer": "Easter",
+      "question": "After Caligula's assassination, this stammerer was found hiding behind a curtain & made emperor",
+      "answer": "Claudius",
+      "is_daily_double": false,
+      "id": "176108"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "2",
+      "category": "THE FALL",
+      "point_value": 200,
+      "question": "During this fall celebration in Germany, drinkers consume some 10 million pints of beer!",
+      "answer": "Oktoberfest",
+      "is_daily_double": false,
+      "id": "176109"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "2",
+      "category": "THE FALL",
+      "point_value": 400,
+      "question": "By an act of Congress, it falls on the first Tuesday after the first Monday in November",
+      "answer": "Election Day",
+      "is_daily_double": false,
+      "id": "176110"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "2",
+      "category": "THE FALL",
+      "point_value": 600,
+      "question": "Can't wait for Christmas? In Europe, this saint \"visits\" on Dec. 6, his feast day, with gifts in hand",
+      "answer": "Saint Nicholas",
+      "is_daily_double": false,
+      "id": "176111"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "2",
+      "category": "THE FALL",
+      "point_value": 800,
+      "question": "Every fall this Arizona town raises hell with Helldorado Days, an Old West gunslinging celebration",
+      "answer": "Tombstone",
+      "is_daily_double": false,
+      "id": "176112"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "2",
+      "category": "THE FALL",
+      "point_value": 1000,
+      "question": "During this Jewish harvest festival, many families take meals in homemade huts",
+      "answer": "Sukkot",
+      "is_daily_double": false,
+      "id": "176113"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "2",
+      "category": "THE WAR OF 1812",
+      "point_value": 200,
+      "question": "This hard-sided U.S. frigate destroyed the Java off South America on December 29, 1812",
+      "answer": "U.S.S. Constitution",
+      "is_daily_double": false,
+      "id": "176114"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "2",
+      "category": "THE WAR OF 1812",
+      "point_value": 400,
+      "question": "This engagement of January 8, 1815 has been called \"the needless battle\"",
+      "answer": "Battle of New Orleans",
+      "is_daily_double": false,
+      "id": "176115"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "2",
+      "category": "THE WAR OF 1812",
+      "point_value": 600,
+      "question": "On June 1, 1812 he asked Congress to declare war on Great Britain; Congress did so on June 18",
+      "answer": "James Madison",
+      "is_daily_double": false,
+      "id": "176116"
+    },
+    {
+      "air_date": "1999-01-21",
+      "round": "2",
+      "category": "THE WAR OF 1812",
+      "point_value": 800,
+      "question": "On the night of Sept. 13-14, 1814, this Washington attorney was detained aboard a British ship",
+      "answer": "Francis Scott Key",
       "is_daily_double": true,
-      "id": "78319"
+      "id": "176117"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "2",
-      "category": "U.S. HISTORY",
-      "point_value": 200,
-      "question": "While minister to France, Robt. Livingston formed a partnership with him to build a steamboat",
-      "answer": "(Robert) Fulton",
-      "is_daily_double": false,
-      "id": "78320"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "2",
-      "category": "U.S. HISTORY",
-      "point_value": 400,
-      "question": "It was established in 1917; the gold depository wasn't built until 1936",
-      "answer": "Fort Knox",
-      "is_daily_double": false,
-      "id": "78321"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "2",
-      "category": "U.S. HISTORY",
-      "point_value": 600,
-      "question": "Passed in 1890, it didn't work too well as some 50 new trusts were formed by 1897",
-      "answer": "the Sherman Anti-Trust Act",
-      "is_daily_double": false,
-      "id": "78322"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "2",
-      "category": "U.S. HISTORY",
-      "point_value": 800,
-      "question": "He followed Theodore Roosevelt's \"Gunboat Diplomacy\" with \"Dollar Diplomacy\"",
-      "answer": "Taft",
-      "is_daily_double": false,
-      "id": "78323"
-    },
-    {
-      "air_date": "1991-07-04",
-      "round": "2",
-      "category": "U.S. HISTORY",
+      "category": "THE WAR OF 1812",
       "point_value": 1000,
-      "question": "In 1944 plans for the UN were laid down at a conference at this Washington, D.C. estate",
-      "answer": "Dumbarton Oaks",
+      "question": "After his flagship the Lawrence was disabled in Lake Erie, he transferred via small boat to the Niagara",
+      "answer": "Oliver Hazard Perry",
       "is_daily_double": false,
-      "id": "78324"
+      "id": "176118"
     },
     {
-      "air_date": "1991-07-04",
+      "air_date": "1999-01-21",
       "round": "3",
-      "category": "THE SILENT SCREEN",
+      "category": "NAMES IN THE NEWS",
       "point_value": 0,
-      "question": "1-word title of the blockbuster 1927 film that catapulted Clara Bow to stardom",
-      "answer": "It",
+      "question": "In 1998 America's second-largest federal building was named in his honor",
+      "answer": "Ronald Reagan",
       "is_daily_double": false,
-      "id": "78325"
+      "id": "176119"
     }
   ]
 }
