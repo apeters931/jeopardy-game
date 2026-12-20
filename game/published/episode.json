@@ -1,596 +1,596 @@
 {
-  "id": "4168cff8c94df8ce",
-  "air_date": "2011-05-04",
+  "id": "32515cf7c722a891",
+  "air_date": "2024-09-18",
   "questions": [
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "\"Y\"s UP",
+      "category": "7-UP",
       "point_value": 200,
-      "question": "It's 3-letter slang for mouth, as in \"shut your...\"",
-      "answer": "yap",
+      "question": "A Big Mac consists of 7 items between the sesame seed buns: 2 beef patties, cheese, lettuce, onions, sauce & these",
+      "answer": "pickles",
       "is_daily_double": false,
-      "id": "340010"
+      "id": "516767"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "\"Y\"s UP",
+      "category": "7-UP",
       "point_value": 400,
-      "question": "In 2005 co-founder Jawed Karim's \"Me at the Zoo\" was the first video to play on this website",
-      "answer": "YouTube",
+      "question": "There are 7 players on each team in this wizarding sport: 3 chasers, 2 beaters, one keeper & one seeker",
+      "answer": "Quidditch",
       "is_daily_double": false,
-      "id": "340011"
+      "id": "516768"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "\"Y\"s UP",
+      "category": "7-UP",
       "point_value": 600,
-      "question": "Yes, deer, it's an animal between 365 & 730 days old",
-      "answer": "a yearling",
+      "question": "In 1972 this comedian debuted his routine \"Seven Words You Can Never Say on Television\", prompting a lawsuit by the FCC",
+      "answer": "Carlin",
       "is_daily_double": false,
-      "id": "340012"
+      "id": "516769"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "\"Y\"s UP",
+      "category": "7-UP",
       "point_value": 800,
-      "question": "If I'm kibbitzing or kvetching & saying things that are just plain schmaltzy, I'm using words from this language",
-      "answer": "Yiddish",
+      "question": "In the 6th century pope Gregory I enumerated the 7 Deadly Sins, including this one also called vanity",
+      "answer": "pride",
       "is_daily_double": false,
-      "id": "340013"
+      "id": "516770"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "\"Y\"s UP",
+      "category": "7-UP",
       "point_value": 1000,
-      "question": "It's right below Saudi Arabia",
-      "answer": "Yemen",
-      "is_daily_double": true,
-      "id": "340014"
+      "question": "Merope, one of these 7 sisters & daughters of Atlas, was the only sister to marry a mortal",
+      "answer": "the Pleiades",
+      "is_daily_double": false,
+      "id": "516771"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "AN APPLE FOR TEACHER",
+      "category": "COMPLETES THE SONG TITLES",
       "point_value": 200,
-      "question": "Most apple flowers require \"cross-\" this for fertilization",
-      "answer": "pollination",
+      "question": "\"Rainy Night In ____\" & \"Midnight Train To ____\"",
+      "answer": "Georgia",
       "is_daily_double": false,
-      "id": "339987"
+      "id": "516772"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "AN APPLE FOR TEACHER",
+      "category": "COMPLETES THE SONG TITLES",
       "point_value": 400,
-      "question": "Apples are an excellent source of dietary this, which Brits spell with an \"-re\" at the end",
-      "answer": "fiber",
+      "question": "\"Used To Be ___\" & \"Live While We're ____\"",
+      "answer": "Young",
       "is_daily_double": false,
-      "id": "339988"
+      "id": "516773"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "AN APPLE FOR TEACHER",
+      "category": "COMPLETES THE SONG TITLES",
       "point_value": 600,
-      "question": "You can bob for apples because they're 25% this, which allows them to float",
-      "answer": "air",
+      "question": "\"Bad ____\", \"Jealous ____\" & \"Ordinary Average ____\"",
+      "answer": "Guy",
       "is_daily_double": false,
-      "id": "339989"
+      "id": "516774"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "AN APPLE FOR TEACHER",
+      "category": "COMPLETES THE SONG TITLES",
       "point_value": 800,
-      "question": "Apples fall into 3 broad categories: dessert, cooking & the kind named for this juice of the apple",
-      "answer": "cider",
+      "question": "\"I Gotta ____\" & \"Hooked On A ____\"",
+      "answer": "Feeling",
       "is_daily_double": false,
-      "id": "339990"
+      "id": "516775"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "AN APPLE FOR TEACHER",
+      "category": "COMPLETES THE SONG TITLES",
       "point_value": 1000,
-      "question": "This apple with a crustacean in its name is the only type native to North America",
-      "answer": "a crabapple",
+      "question": "\"Jungle ____\" & \"Boot Scootin' ____\"",
+      "answer": "Boogie",
       "is_daily_double": false,
-      "id": "339991"
+      "id": "516776"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "BILLIONS & BILLIONS",
+      "category": "PRINCES & PRINCESSES",
       "point_value": 200,
-      "question": "In 1994 it began boasting of \"billions and billions served\"",
-      "answer": "McDonald's",
-      "is_daily_double": false,
-      "id": "339992"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "BILLIONS & BILLIONS",
-      "point_value": 400,
-      "question": "To the nearest billion, the world's population",
-      "answer": "7 billion",
-      "is_daily_double": false,
-      "id": "339993"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "BILLIONS & BILLIONS",
-      "point_value": 600,
-      "question": "A PBS \"American Experience\" film about his family describes him as \"history's first billionaire\"",
-      "answer": "(John D.) Rockefeller",
-      "is_daily_double": false,
-      "id": "339994"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "BILLIONS & BILLIONS",
-      "point_value": 800,
-      "question": "A gamma ray burst that was briefly visible to the naked eye in 2008 took place at a distance of 7.5 billion these",
-      "answer": "light years",
-      "is_daily_double": false,
-      "id": "339995"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "BILLIONS & BILLIONS",
-      "point_value": 1000,
-      "question": "A Kraft foods \"healthy living\" primer notes that billions of these \"live naturally in everyone's digestive system\"",
-      "answer": "bacteria",
-      "is_daily_double": false,
-      "id": "339996"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "JOB DESCRIPTION",
-      "point_value": 200,
-      "question": "This doctor ministers to the health of your Maltese",
-      "answer": "a veterinarian",
-      "is_daily_double": false,
-      "id": "339997"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "JOB DESCRIPTION",
-      "point_value": 400,
-      "question": "A 6-letter waitress who brings burgers to your vehicle",
-      "answer": "a carhop",
-      "is_daily_double": false,
-      "id": "339998"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "JOB DESCRIPTION",
-      "point_value": 600,
-      "question": "Wal-Mart welcomer",
-      "answer": "a greeter",
-      "is_daily_double": false,
-      "id": "339999"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "JOB DESCRIPTION",
-      "point_value": 800,
-      "question": "The biblical Habakkuk was a \"minor\" one",
-      "answer": "a prophet",
-      "is_daily_double": false,
-      "id": "340000"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "JOB DESCRIPTION",
-      "point_value": 1000,
-      "question": "3-letter para-paramedic",
-      "answer": "an EMT",
-      "is_daily_double": false,
-      "id": "340001"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "SHOW & TELL",
-      "point_value": 600,
-      "question": "Prince Llewellyn's livery colors are used on the flag of this UK country",
+      "question": "Upon marriage, Diana received the title princess of this place that Charles was already prince of",
       "answer": "Wales",
       "is_daily_double": false,
-      "id": "340002"
+      "id": "516777"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "SHOW & TELL",
-      "point_value": 800,
-      "question": "This dog's coat protects it from frigid temperatures",
-      "answer": "Afghan",
-      "is_daily_double": false,
-      "id": "340003"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "SHOW & TELL",
-      "point_value": 1000,
-      "question": "The name of this wedge-shaped piece in an arch signifies its place of importance",
-      "answer": "keystone",
-      "is_daily_double": false,
-      "id": "340004"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "THE NEW YORK TIMES MOVIES",
-      "point_value": 200,
-      "question": "Manohla Dargis reviewed this 2009 Pixar film under the headline \"The House that Soared\"",
-      "answer": "Up",
-      "is_daily_double": false,
-      "id": "340005"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "1",
-      "category": "THE NEW YORK TIMES MOVIES",
+      "category": "PRINCES & PRINCESSES",
       "point_value": 400,
-      "question": "A.O. Scott said this film about Aron Ralston \"pins you down, shakes you up, and leaves you glad to be alive\"",
-      "answer": "127 Hours",
+      "question": "Rembrandt did some work for Frederick Henry, Count of Nassau, prince of this house & leader of the Young Dutch Republic",
+      "answer": "the House of Orange",
       "is_daily_double": false,
-      "id": "340006"
+      "id": "516778"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "THE NEW YORK TIMES MOVIES",
+      "category": "PRINCES & PRINCESSES",
       "point_value": 600,
-      "question": "Reviews at nytimes. com include Renata Adler's look at this 1968 Kubrick film: the special F/X \"are the best I have ever seen\"",
-      "answer": "2001: A Space Odyssey",
+      "question": "Edward the Black Prince was one of the noted commanders during this lengthy war pitting the English vs. the French",
+      "answer": "the Hundred Years' War",
       "is_daily_double": false,
-      "id": "340007"
+      "id": "516779"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "THE NEW YORK TIMES MOVIES",
+      "category": "PRINCES & PRINCESSES",
       "point_value": 800,
-      "question": "In 1991 Vincent Canby said this character, \"grandly played by Mr. Hopkins, is a most seductive psychopath\"",
-      "answer": "Hannibal Lecter",
+      "question": "Prince Albrecht, pretender to the title king of here, was a grandson of Ludwig III, its last holder",
+      "answer": "Bavaria",
       "is_daily_double": false,
-      "id": "340008"
+      "id": "516780"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "1",
-      "category": "THE NEW YORK TIMES MOVIES",
+      "category": "PRINCES & PRINCESSES",
       "point_value": 1000,
-      "question": "The 1st rule of this film is, you do not talk about it, but Janet Maslin said \"Mr. Pitt struts through (it) with rekindled brio\"",
-      "answer": "Fight Club",
+      "question": "This prince of Monaco never remarried after the death of his beloved Princess Grace in a 1982 car accident",
+      "answer": "Rainier",
       "is_daily_double": false,
-      "id": "340009"
+      "id": "516781"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "\"RITE\"-ING",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "RAIN CHECK",
+      "point_value": 200,
+      "question": "It's the Spanish term for warm ocean surface waters that bring extra rain to the Gulf Coast & Southeast every 2 to 7 years",
+      "answer": "El Niño",
+      "is_daily_double": false,
+      "id": "516782"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "RAIN CHECK",
       "point_value": 400,
-      "question": "Hackneyed or boring from overuse",
-      "answer": "trite",
+      "question": "In his most famous painting, Gustave Caillebotte captured this city on a rainy day",
+      "answer": "Paris",
       "is_daily_double": false,
-      "id": "340040"
+      "id": "516783"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "\"RITE\"-ING",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "RAIN CHECK",
+      "point_value": 600,
+      "question": "One of the world's wettest places, Mount Waialeale on this \"Garden Isle\" of Hawaii averages some 450 inches of rain per year",
+      "answer": "Kauai",
+      "is_daily_double": false,
+      "id": "516784"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "RAIN CHECK",
       "point_value": 800,
-      "question": "One of these may have led to the extinction of the dinosaurs",
-      "answer": "a meteorite",
+      "question": "On Venus this corrosive stuff, H2SO4, would burn right through your umbrella, but it evaporates before it hits the ground",
+      "answer": "sulfuric acid",
       "is_daily_double": false,
-      "id": "340041"
+      "id": "516785"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "\"RITE\"-ING",
-      "point_value": 1200,
-      "question": "From the Greek for \"decision\", this plural means standards used for comparison",
-      "answer": "criteria",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "RAIN CHECK",
+      "point_value": 1000,
+      "question": "In summer 2022 this type of heavy, seasonal rain poured into casinos & flooded streets in Las Vegas",
+      "answer": "a monsoon",
       "is_daily_double": false,
-      "id": "340042"
+      "id": "516786"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "\"RITE\"-ING",
-      "point_value": 1600,
-      "question": "Iron disulfide",
-      "answer": "pyrite",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "SAY IT \"AINT\" SO",
+      "point_value": 200,
+      "question": "\"Dignity\" comes from the same Latin word as this synonym for delicate",
+      "answer": "dainty",
       "is_daily_double": false,
-      "id": "340043"
+      "id": "516787"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "\"RITE\"-ING",
-      "point_value": 2000,
-      "question": "A typical neuron is made up of an axon, a nucleus & one or more of these",
-      "answer": "a dendrite",
-      "is_daily_double": false,
-      "id": "340044"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "DO ASK",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "SAY IT \"AINT\" SO",
       "point_value": 400,
-      "question": "This title character thought, \"I must stop this Christmas from coming!...but how?\"",
-      "answer": "The Grinch",
+      "question": "In 1857's Dred Scott v. Sanford before the U.S. Supreme Court, Dred Scott was this litigant",
+      "answer": "the plaintiff",
       "is_daily_double": false,
-      "id": "340015"
+      "id": "516788"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "DO ASK",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "SAY IT \"AINT\" SO",
+      "point_value": 600,
+      "question": "It's what the \"M\" stands for in HMO",
+      "answer": "maintenance",
+      "is_daily_double": false,
+      "id": "516789"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "SAY IT \"AINT\" SO",
       "point_value": 800,
-      "question": "The muses taught this creature the riddle that it asked passers-by: Oedipus answered correctly",
-      "answer": "the Sphinx",
+      "question": "Aka corposant, it's a visible electrical discharge on a ship's mast or a plane's wing during a storm",
+      "answer": "Saint Elmo's fire",
       "is_daily_double": false,
-      "id": "340016"
+      "id": "516790"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "DO ASK",
-      "point_value": 1200,
-      "question": "This 1858 poem asks, \"Why don't you speak for yourself, John?\"",
-      "answer": "The Courtship of Miles Standish",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "SAY IT \"AINT\" SO",
+      "point_value": 1000,
+      "question": "Handcuffs & zip ties, for example",
+      "answer": "restraints",
       "is_daily_double": false,
-      "id": "340017"
+      "id": "516791"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "DO ASK",
-      "point_value": 1600,
-      "question": "The answer to this poetic question: \"To the depth and breadth and height my soul can reach\"",
-      "answer": "How do I love thee?",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "VANCOUVER, B.C.",
+      "point_value": 200,
+      "question": "Vancouver's Rogers Arena is the home ice of this team that joined the NHL in 1970",
+      "answer": "the Canucks",
+      "is_daily_double": false,
+      "id": "516792"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "VANCOUVER, B.C.",
+      "point_value": 400,
+      "question": "The first sea voyage by this group set sail from Vancouver in 1971 in protest of nuclear testing in Alaska",
+      "answer": "Greenpeace",
       "is_daily_double": true,
-      "id": "340018"
+      "id": "516793"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "DO ASK",
-      "point_value": 2000,
-      "question": "Byron asked, \"think you, if Laura had been\" his \"wife, he would have written sonnets all his life?\"",
-      "answer": "Petrarch",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "VANCOUVER, B.C.",
+      "point_value": 600,
+      "question": "George Vancouver was immortalized after exploring the area in this ship, also the name of the longest-service space shuttle",
+      "answer": "the Discovery",
       "is_daily_double": false,
-      "id": "340019"
+      "id": "516794"
     },
     {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "REED-ING",
-      "point_value": 400,
-      "question": "The reed warbler is this type of creature",
-      "answer": "a bird",
-      "is_daily_double": false,
-      "id": "340020"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "REED-ING",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "VANCOUVER, B.C.",
       "point_value": 800,
-      "question": "Sir Carol Reed directed this 1968 movie musical based on a Dickens tale",
-      "answer": "Oliver!",
+      "question": "In the 1880s Vancouver was fortuitously chosen as the western terminal of this transportation system, the CPR",
+      "answer": "the Canadian Pacific Railway",
       "is_daily_double": false,
-      "id": "340021"
+      "id": "516795"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
+      "round": "1",
+      "category": "VANCOUVER, B.C.",
+      "point_value": 1000,
+      "question": "The city hosted a famous race in the then British Empire & these Games; John Landy looked back as Roger Bannister passed him",
+      "answer": "the Commonwealth Games",
+      "is_daily_double": false,
+      "id": "516796"
+    },
+    {
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "REED-ING",
+      "category": "CONSTELLATIONS",
+      "point_value": 400,
+      "question": "Designated in 1754, the constellation Horologium in the southern sky is said to represent a pendulum type of this",
+      "answer": "a clock",
+      "is_daily_double": false,
+      "id": "516797"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "CONSTELLATIONS",
+      "point_value": 800,
+      "question": "The constellation Chamaeleon is fittingly found next to the constellation Musca, Latin for this",
+      "answer": "a fly",
+      "is_daily_double": false,
+      "id": "516798"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "CONSTELLATIONS",
       "point_value": 1200,
-      "question": "In 1920 American communist & author John Reed died of typhus in this foreign capital",
-      "answer": "Moscow",
+      "question": "This constellation appears on the flag of Australia & on a few other national flags in the region",
+      "answer": "the Southern Cross",
       "is_daily_double": true,
-      "id": "340022"
+      "id": "516799"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "REED-ING",
+      "category": "CONSTELLATIONS",
       "point_value": 1600,
-      "question": "During the Spanish-American War, he led a committee to investigate the spread of disease in U.S. Army camps",
-      "answer": "Walter Reed",
+      "question": "A group of 5 bright stars making a \"W\" helps you recognize this constellation bearing the name of an Ethiopian queen",
+      "answer": "Cassiopeia",
       "is_daily_double": false,
-      "id": "340023"
+      "id": "516800"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "REED-ING",
+      "category": "CONSTELLATIONS",
       "point_value": 2000,
-      "question": "In this post in the late 19th c., Thomas Reed introduced the \"Reed Rules\" ensuring majority party control of Congress' agenda",
-      "answer": "Speaker of the House",
+      "question": "The Greeks saw Ophiuchus as this god of medicine & he was thought to hold a serpent in his hands",
+      "answer": "Asclepius",
       "is_daily_double": false,
-      "id": "340024"
+      "id": "516801"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SCHOOL OF ROCK",
+      "category": "GIVE US YOUR INITIAL THOUGHTS",
       "point_value": 400,
-      "question": "Michael Jackson in this alphabet song: \"Reading & writing, arithmetic are the branches of the learning tree\"",
-      "answer": "\"ABC\"",
+      "question": "It's a venerable initialism for the Republican Party",
+      "answer": "the GOP",
       "is_daily_double": false,
-      "id": "340025"
+      "id": "516802"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SCHOOL OF ROCK",
+      "category": "GIVE US YOUR INITIAL THOUGHTS",
       "point_value": 800,
-      "question": "Nabokov is namechecked in this Police song about a nervous teacher",
-      "answer": "\"Don't Stand So Close To Me\"",
+      "question": "Dissolved by executive order in 1945, it would be reconstituted into the CIA",
+      "answer": "the OSS",
       "is_daily_double": false,
-      "id": "340026"
+      "id": "516803"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SCHOOL OF ROCK",
+      "category": "GIVE US YOUR INITIAL THOUGHTS",
       "point_value": 1200,
-      "question": "The title tutor in this Swedish group's \"When I Kissed The Teacher\" was just trying to help with geometry",
-      "answer": "ABBA",
+      "question": "This group that consisted of two relatives of Berry Gordy is known for its \"Party Rock Anthem\"",
+      "answer": "LMFAO",
       "is_daily_double": false,
-      "id": "340027"
+      "id": "516804"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SCHOOL OF ROCK",
+      "category": "GIVE US YOUR INITIAL THOUGHTS",
       "point_value": 1600,
-      "question": "The Ramones, about this title institute of learning: \"Well, I don't care about history\"",
-      "answer": "\"Rock 'n' Roll High School\"",
-      "is_daily_double": false,
-      "id": "340028"
+      "question": "Ozone-depleting chemicals made up of atomic numbers 17, 9 & 6",
+      "answer": "CFCs",
+      "is_daily_double": true,
+      "id": "516805"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SCHOOL OF ROCK",
+      "category": "GIVE US YOUR INITIAL THOUGHTS",
       "point_value": 2000,
-      "question": "Sam Cooke didn't \"know much trigonometry\", nor \"what\" this non-electronic calculating device \"is for\"",
-      "answer": "a slide rule",
+      "question": "Founded in 1883 by scholars of language & literature, it has \"style\" & an annual convention",
+      "answer": "MLA",
       "is_daily_double": false,
-      "id": "340029"
+      "id": "516806"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SISTER CITIES",
+      "category": "LITTLE BLACK BOOKS",
       "point_value": 400,
-      "question": "Nashville's sisters include Caen, France & this capital of Northern Ireland",
-      "answer": "Belfast",
+      "question": "The title receptacle from this Lloyd Alexander kids' book is used by the evil Lord Arawn to stir up all kinds of trouble",
+      "answer": "The Black Cauldron",
       "is_daily_double": false,
-      "id": "340030"
+      "id": "516807"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SISTER CITIES",
+      "category": "LITTLE BLACK BOOKS",
       "point_value": 800,
-      "question": "Most of New York's sisters are world capitals—but not this largest South African city",
-      "answer": "Johannesburg",
+      "question": "A Balzac tale of 2 brothers is titled after this animal, a term for one who brings embarrassment on the family",
+      "answer": "a black sheep",
       "is_daily_double": false,
-      "id": "340031"
+      "id": "516808"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SISTER CITIES",
+      "category": "LITTLE BLACK BOOKS",
       "point_value": 1200,
-      "question": "(Kelly of the Clue Crew stands in front of the Sydney Opera House and Harbour Bridge in Sydney, Australia.) In less than 13 1/2 hours, Qantas flies direct from Sydney, the home of the Harbour Bridge, to this U.S. sister city that also has a famous bridge",
-      "answer": "San Francisco",
+      "question": "L.A. newspapers gave this nickname to 1947 murder victim Elizabeth Short, giving James Ellroy a 1987 novel title",
+      "answer": "the Black Dahlia",
       "is_daily_double": false,
-      "id": "340032"
+      "id": "516809"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SISTER CITIES",
+      "category": "LITTLE BLACK BOOKS",
       "point_value": 1600,
-      "question": "Albuquerque, New Mexico is sister to this capital of Jalisco, old Mexico",
-      "answer": "Guadalajara",
+      "question": "Subtitled \"A Story of Modern War\", this Mark Bowden nonfiction book depicts the 1993 Battle of Mogadishu",
+      "answer": "Black Hawk Down",
       "is_daily_double": false,
-      "id": "340033"
+      "id": "516810"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "SISTER CITIES",
+      "category": "LITTLE BLACK BOOKS",
       "point_value": 2000,
-      "question": "Charlotte, North Carolina's sisters include Baoding, China & this French town known for its porcelain",
-      "answer": "Limoges",
+      "question": "In \"Black Boy\", published in 1945, this author wrote about growing up in the segregated South",
+      "answer": "Richard Wright",
       "is_daily_double": false,
-      "id": "340034"
+      "id": "516811"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "THE EARLY 20th CENTURY",
+      "category": "NFTs & IPOs",
       "point_value": 400,
-      "question": "The modern racing of these dogs began in 1907 when a stuffed rabbit skin was attached to a motorcycle",
-      "answer": "greyhounds",
+      "question": "A 2001 IPO by this company was seriously cookin', bringing in $8.7 billion; now that's a lot of Cheez Whiz",
+      "answer": "Kraft Foods",
       "is_daily_double": false,
-      "id": "340035"
+      "id": "516812"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "THE EARLY 20th CENTURY",
+      "category": "NFTs & IPOs",
       "point_value": 800,
-      "question": "On May 19, 1910 a headline read, this \"brushes earth with its tail\"",
-      "answer": "Halley's Comet",
+      "question": "A group paid $95,000 for \"Morons\" by this one-named graffiti artist, filmed the burning of the piece & sold an NFT of the work for $380,000",
+      "answer": "Banksy",
       "is_daily_double": false,
-      "id": "340036"
+      "id": "516813"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "THE EARLY 20th CENTURY",
-      "point_value": 1200,
-      "question": "The 1913 Owen-Glass Act established this central banking system forcing all national banks to join",
-      "answer": "the Federal Reserve",
-      "is_daily_double": false,
-      "id": "340037"
-    },
-    {
-      "air_date": "2011-05-04",
-      "round": "2",
-      "category": "THE EARLY 20th CENTURY",
+      "category": "NFTs & IPOs",
       "point_value": 1600,
-      "question": "On Nov. 16, 1907 this 46th state was admitted to the Union",
-      "answer": "Oklahoma",
+      "question": "A 2021 NFT of the first tweet by this Twitter co-founder went for $2.9 million but by 2023, it was said to be worth less than $4",
+      "answer": "Jack Dorsey",
       "is_daily_double": false,
-      "id": "340038"
+      "id": "516814"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
       "round": "2",
-      "category": "THE EARLY 20th CENTURY",
+      "category": "NFTs & IPOs",
       "point_value": 2000,
-      "question": "In 1915 this birth control advocate was arrested for obscenity for her pamphlet \"Family Limitation\"",
-      "answer": "(Margaret) Sanger",
+      "question": "At Sotheby's in 2021, a set of 100+ of this blase creature's NFTs went for 24.4 million simians... I mean, simoleons",
+      "answer": "Bored Apes",
       "is_daily_double": false,
-      "id": "340039"
+      "id": "516815"
     },
     {
-      "air_date": "2011-05-04",
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "PRESIDENTIAL LAST NAMES",
+      "point_value": 400,
+      "question": "Of boy bander Nick & his late brother Aaron",
+      "answer": "Carter",
+      "is_daily_double": false,
+      "id": "516816"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "PRESIDENTIAL LAST NAMES",
+      "point_value": 800,
+      "question": "Of actresses Lili & Holland",
+      "answer": "Taylor",
+      "is_daily_double": false,
+      "id": "516817"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "PRESIDENTIAL LAST NAMES",
+      "point_value": 1600,
+      "question": "Of Rita, who says she deserved a songwriting credit on \"Layla\"",
+      "answer": "Coolidge",
+      "is_daily_double": false,
+      "id": "516818"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "PRESIDENTIAL LAST NAMES",
+      "point_value": 2000,
+      "question": "Of the First Lady of the American Theatre Helen",
+      "answer": "Hayes",
+      "is_daily_double": false,
+      "id": "516819"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "THE HISTORICAL HOOSEGOW",
+      "point_value": 400,
+      "question": "A stone tablet at the Mamertine Prison in Rome says Saint Paul & this other apostle were imprisoned there",
+      "answer": "Peter",
+      "is_daily_double": false,
+      "id": "516820"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "THE HISTORICAL HOOSEGOW",
+      "point_value": 800,
+      "question": "An old prison in the Argentinian city Ushuaia, \"the city at the end of the world\", overlooks this channel named for Darwin's ship",
+      "answer": "the Beagle Channel",
+      "is_daily_double": false,
+      "id": "516821"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "THE HISTORICAL HOOSEGOW",
+      "point_value": 1200,
+      "question": "After being arrested, this OG player used a Bible & a bowl of pasta in his 1756 escape from the Leads, a Venetian hoosegow",
+      "answer": "Casanova",
+      "is_daily_double": false,
+      "id": "516822"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "THE HISTORICAL HOOSEGOW",
+      "point_value": 1600,
+      "question": "The political prisoner known by this name was sent to many prisons, but died at the Bastille on November 19, 1703",
+      "answer": "the Man in the Iron Mask",
+      "is_daily_double": false,
+      "id": "516823"
+    },
+    {
+      "air_date": "2024-09-18",
+      "round": "2",
+      "category": "THE HISTORICAL HOOSEGOW",
+      "point_value": 2000,
+      "question": "In 1969, Henri Charrière published his experience in a penal colony in French Guiana as this work",
+      "answer": "Papillon",
+      "is_daily_double": false,
+      "id": "516824"
+    },
+    {
+      "air_date": "2024-09-18",
       "round": "3",
-      "category": "FAMOUS SPEECHES",
+      "category": "THE MOVIES",
       "point_value": 0,
-      "question": "Just 10 sentences, this speech is wrong on one point: it is long remembered",
-      "answer": "the Gettysburg Address",
+      "question": "Hewlett-Packard's first big customer was Walt Disney, who purchased special sound equipment for the making & showing of this film",
+      "answer": "Fantasia",
       "is_daily_double": false,
-      "id": "340045"
+      "id": "516825"
     }
   ]
 }
