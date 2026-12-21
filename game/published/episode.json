@@ -1,596 +1,406 @@
 {
-  "id": "32515cf7c722a891",
-  "air_date": "2024-09-18",
+  "id": "2f11b21029265bbb",
+  "air_date": "1984-10-05",
   "questions": [
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "7-UP",
+      "category": "\"SHELLS\"",
+      "point_value": 100,
+      "question": "Tongue twister about lady who peddles pukas on the beach",
+      "answer": "\"She Sells Sea Shells by the Seashore\"",
+      "is_daily_double": false,
+      "id": "985"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "1",
+      "category": "\"SHELLS\"",
       "point_value": 200,
-      "question": "A Big Mac consists of 7 items between the sesame seed buns: 2 beef patties, cheese, lettuce, onions, sauce & these",
-      "answer": "pickles",
+      "question": "Where Peter, Peter kept his wife",
+      "answer": "in a pumpkin shell",
       "is_daily_double": false,
-      "id": "516767"
+      "id": "986"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "7-UP",
+      "category": "\"SHELLS\"",
       "point_value": 400,
-      "question": "There are 7 players on each team in this wizarding sport: 3 chasers, 2 beaters, one keeper & one seeker",
-      "answer": "Quidditch",
+      "question": "Condition akin to combat fatigue",
+      "answer": "shell-shocked",
       "is_daily_double": false,
-      "id": "516768"
+      "id": "987"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "7-UP",
-      "point_value": 600,
-      "question": "In 1972 this comedian debuted his routine \"Seven Words You Can Never Say on Television\", prompting a lawsuit by the FCC",
-      "answer": "Carlin",
+      "category": "\"SHELLS\"",
+      "point_value": 500,
+      "question": "Drinking it would give you a terrible end but a lovely finish",
+      "answer": "shellac",
       "is_daily_double": false,
-      "id": "516769"
+      "id": "988"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "7-UP",
-      "point_value": 800,
-      "question": "In the 6th century pope Gregory I enumerated the 7 Deadly Sins, including this one also called vanity",
-      "answer": "pride",
+      "category": "FORMER OCCUPATION",
+      "point_value": 100,
+      "question": "Former N.Y. lawyer who stated his case on Monday Night Football for 13 years",
+      "answer": "Howard Cosell",
       "is_daily_double": false,
-      "id": "516770"
+      "id": "968"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "7-UP",
-      "point_value": 1000,
-      "question": "Merope, one of these 7 sisters & daughters of Atlas, was the only sister to marry a mortal",
-      "answer": "the Pleiades",
-      "is_daily_double": false,
-      "id": "516771"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "COMPLETES THE SONG TITLES",
+      "category": "FORMER OCCUPATION",
       "point_value": 200,
-      "question": "\"Rainy Night In ____\" & \"Midnight Train To ____\"",
-      "answer": "Georgia",
+      "question": "Our last president without a bachelor's degree, once a Kansas City haberdasher",
+      "answer": "Harry Truman",
       "is_daily_double": false,
-      "id": "516772"
+      "id": "969"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "COMPLETES THE SONG TITLES",
+      "category": "FORMER OCCUPATION",
+      "point_value": 300,
+      "question": "Altar boy & seminarian who became infamous Soviet dictator",
+      "answer": "Stalin",
+      "is_daily_double": false,
+      "id": "970"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "1",
+      "category": "FORMER OCCUPATION",
       "point_value": 400,
-      "question": "\"Used To Be ___\" & \"Live While We're ____\"",
-      "answer": "Young",
+      "question": "Former Washington Senators' pitching prospect, now long-time Caribbean dictator",
+      "answer": "Fidel Castro",
       "is_daily_double": false,
-      "id": "516773"
+      "id": "971"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "COMPLETES THE SONG TITLES",
-      "point_value": 600,
-      "question": "\"Bad ____\", \"Jealous ____\" & \"Ordinary Average ____\"",
-      "answer": "Guy",
+      "category": "FORMER OCCUPATION",
+      "point_value": 500,
+      "question": "While observing \"God & Man at Yale\", this conservative spokesman taught Spanish there",
+      "answer": "(William F.) Buckley (Jr.)",
       "is_daily_double": false,
-      "id": "516774"
+      "id": "972"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "COMPLETES THE SONG TITLES",
-      "point_value": 800,
-      "question": "\"I Gotta ____\" & \"Hooked On A ____\"",
-      "answer": "Feeling",
+      "category": "STATE CAPITALS",
+      "point_value": 100,
+      "question": "Located 15 miles from its namesake, it was founded by Brigham Young",
+      "answer": "Salt Lake City",
       "is_daily_double": false,
-      "id": "516775"
+      "id": "973"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "COMPLETES THE SONG TITLES",
-      "point_value": 1000,
-      "question": "\"Jungle ____\" & \"Boot Scootin' ____\"",
-      "answer": "Boogie",
-      "is_daily_double": false,
-      "id": "516776"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "PRINCES & PRINCESSES",
+      "category": "STATE CAPITALS",
       "point_value": 200,
-      "question": "Upon marriage, Diana received the title princess of this place that Charles was already prince of",
-      "answer": "Wales",
+      "question": "Freddie Cannon's \"Tallahassee Lassie\" would be from this state",
+      "answer": "Florida",
       "is_daily_double": false,
-      "id": "516777"
+      "id": "974"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "PRINCES & PRINCESSES",
+      "category": "STATE CAPITALS",
+      "point_value": 300,
+      "question": "Southwest capital named for mythological self-immolating bird",
+      "answer": "Phoenix",
+      "is_daily_double": false,
+      "id": "975"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "1",
+      "category": "STATE CAPITALS",
       "point_value": 400,
-      "question": "Rembrandt did some work for Frederick Henry, Count of Nassau, prince of this house & leader of the Young Dutch Republic",
-      "answer": "the House of Orange",
+      "question": "It was also capital of the Confederacy",
+      "answer": "Montgomery (or Richmond, Virginia)",
       "is_daily_double": false,
-      "id": "516778"
+      "id": "976"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "PRINCES & PRINCESSES",
-      "point_value": 600,
-      "question": "Edward the Black Prince was one of the noted commanders during this lengthy war pitting the English vs. the French",
-      "answer": "the Hundred Years' War",
-      "is_daily_double": false,
-      "id": "516779"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "PRINCES & PRINCESSES",
-      "point_value": 800,
-      "question": "Prince Albrecht, pretender to the title king of here, was a grandson of Ludwig III, its last holder",
-      "answer": "Bavaria",
-      "is_daily_double": false,
-      "id": "516780"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "PRINCES & PRINCESSES",
-      "point_value": 1000,
-      "question": "This prince of Monaco never remarried after the death of his beloved Princess Grace in a 1982 car accident",
-      "answer": "Rainier",
-      "is_daily_double": false,
-      "id": "516781"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "RAIN CHECK",
-      "point_value": 200,
-      "question": "It's the Spanish term for warm ocean surface waters that bring extra rain to the Gulf Coast & Southeast every 2 to 7 years",
-      "answer": "El Niño",
-      "is_daily_double": false,
-      "id": "516782"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "RAIN CHECK",
-      "point_value": 400,
-      "question": "In his most famous painting, Gustave Caillebotte captured this city on a rainy day",
-      "answer": "Paris",
-      "is_daily_double": false,
-      "id": "516783"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "RAIN CHECK",
-      "point_value": 600,
-      "question": "One of the world's wettest places, Mount Waialeale on this \"Garden Isle\" of Hawaii averages some 450 inches of rain per year",
-      "answer": "Kauai",
-      "is_daily_double": false,
-      "id": "516784"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "RAIN CHECK",
-      "point_value": 800,
-      "question": "On Venus this corrosive stuff, H2SO4, would burn right through your umbrella, but it evaporates before it hits the ground",
-      "answer": "sulfuric acid",
-      "is_daily_double": false,
-      "id": "516785"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "RAIN CHECK",
-      "point_value": 1000,
-      "question": "In summer 2022 this type of heavy, seasonal rain poured into casinos & flooded streets in Las Vegas",
-      "answer": "a monsoon",
-      "is_daily_double": false,
-      "id": "516786"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "SAY IT \"AINT\" SO",
-      "point_value": 200,
-      "question": "\"Dignity\" comes from the same Latin word as this synonym for delicate",
-      "answer": "dainty",
-      "is_daily_double": false,
-      "id": "516787"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "SAY IT \"AINT\" SO",
-      "point_value": 400,
-      "question": "In 1857's Dred Scott v. Sanford before the U.S. Supreme Court, Dred Scott was this litigant",
-      "answer": "the plaintiff",
-      "is_daily_double": false,
-      "id": "516788"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "SAY IT \"AINT\" SO",
-      "point_value": 600,
-      "question": "It's what the \"M\" stands for in HMO",
-      "answer": "maintenance",
-      "is_daily_double": false,
-      "id": "516789"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "SAY IT \"AINT\" SO",
-      "point_value": 800,
-      "question": "Aka corposant, it's a visible electrical discharge on a ship's mast or a plane's wing during a storm",
-      "answer": "Saint Elmo's fire",
-      "is_daily_double": false,
-      "id": "516790"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "SAY IT \"AINT\" SO",
-      "point_value": 1000,
-      "question": "Handcuffs & zip ties, for example",
-      "answer": "restraints",
-      "is_daily_double": false,
-      "id": "516791"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "VANCOUVER, B.C.",
-      "point_value": 200,
-      "question": "Vancouver's Rogers Arena is the home ice of this team that joined the NHL in 1970",
-      "answer": "the Canucks",
-      "is_daily_double": false,
-      "id": "516792"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "VANCOUVER, B.C.",
-      "point_value": 400,
-      "question": "The first sea voyage by this group set sail from Vancouver in 1971 in protest of nuclear testing in Alaska",
-      "answer": "Greenpeace",
+      "category": "STATE CAPITALS",
+      "point_value": 500,
+      "question": "Only state capital named for a biblical figure",
+      "answer": "St. Paul, Minnesota",
       "is_daily_double": true,
-      "id": "516793"
+      "id": "977"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "1",
-      "category": "VANCOUVER, B.C.",
+      "category": "TELEVISION",
+      "point_value": 100,
+      "question": "ABC telecast 180 hours of this summer '84 event",
+      "answer": "the Olympics",
+      "is_daily_double": false,
+      "id": "978"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "1",
+      "category": "TELEVISION",
+      "point_value": 200,
+      "question": "Game show that would fall between the dating & anniversary games",
+      "answer": "The Newlywed Game",
+      "is_daily_double": false,
+      "id": "979"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "1",
+      "category": "TELEVISION",
+      "point_value": 300,
+      "question": "Dan Tana's turf",
+      "answer": "Vegas",
+      "is_daily_double": false,
+      "id": "980"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "1",
+      "category": "TELEVISION",
+      "point_value": 400,
+      "question": "The girls on this series graduated from Eastland School to Langley College",
+      "answer": "The Facts of Life",
+      "is_daily_double": false,
+      "id": "981"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "1",
+      "category": "TELEVISION",
+      "point_value": 500,
+      "question": "Bilko's private Harry Speakup or Daktari's Judy",
+      "answer": "a chimp",
+      "is_daily_double": false,
+      "id": "982"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "1",
+      "category": "TWINS",
+      "point_value": 400,
+      "question": "Astrological name for starry twins Castor & Pollux",
+      "answer": "Gemini",
+      "is_daily_double": false,
+      "id": "983"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "1",
+      "category": "TWINS",
+      "point_value": 500,
+      "question": "Twin brothers who brought precious metal to America's Olympic ski team",
+      "answer": "(Phil & Steve) Mahre",
+      "is_daily_double": false,
+      "id": "984"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "2",
+      "category": "CLASSICAL MUSIC",
+      "point_value": 200,
+      "question": "Designers of this instrument were Cristofori & Steinway",
+      "answer": "piano",
+      "is_daily_double": false,
+      "id": "989"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "2",
+      "category": "CLASSICAL MUSIC",
+      "point_value": 400,
+      "question": "\"Timely\" name of Chopin's D-flat major waltz of Opus 64",
+      "answer": "the \"Minute Waltz\"",
+      "is_daily_double": false,
+      "id": "990"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "2",
+      "category": "CLASSICAL MUSIC",
       "point_value": 600,
-      "question": "George Vancouver was immortalized after exploring the area in this ship, also the name of the longest-service space shuttle",
-      "answer": "the Discovery",
+      "question": "A string quartet is usually made up of 2 violins, a viola & this",
+      "answer": "cello",
       "is_daily_double": false,
-      "id": "516794"
+      "id": "991"
     },
     {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "VANCOUVER, B.C.",
+      "air_date": "1984-10-05",
+      "round": "2",
+      "category": "CLASSICAL MUSIC",
       "point_value": 800,
-      "question": "In the 1880s Vancouver was fortuitously chosen as the western terminal of this transportation system, the CPR",
-      "answer": "the Canadian Pacific Railway",
+      "question": "When he first heard this wind instrument, Handel said, \"Thank heavens it hath no smell\"",
+      "answer": "bassoon",
       "is_daily_double": false,
-      "id": "516795"
+      "id": "992"
     },
     {
-      "air_date": "2024-09-18",
-      "round": "1",
-      "category": "VANCOUVER, B.C.",
+      "air_date": "1984-10-05",
+      "round": "2",
+      "category": "CLASSICAL MUSIC",
       "point_value": 1000,
-      "question": "The city hosted a famous race in the then British Empire & these Games; John Landy looked back as Roger Bannister passed him",
-      "answer": "the Commonwealth Games",
+      "question": "On radio he was the \"maestro\" of the NBC Symphony Orchestra",
+      "answer": "Arturo Toscanini",
       "is_daily_double": false,
-      "id": "516796"
+      "id": "993"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "CONSTELLATIONS",
-      "point_value": 400,
-      "question": "Designated in 1754, the constellation Horologium in the southern sky is said to represent a pendulum type of this",
-      "answer": "a clock",
+      "category": "FAMOUS QUOTES",
+      "point_value": 200,
+      "question": "Aesop advised not to \"count your chickens\" then",
+      "answer": "not to count your chickens before they're hatched",
       "is_daily_double": false,
-      "id": "516797"
+      "id": "994"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "CONSTELLATIONS",
-      "point_value": 800,
-      "question": "The constellation Chamaeleon is fittingly found next to the constellation Musca, Latin for this",
-      "answer": "a fly",
-      "is_daily_double": false,
-      "id": "516798"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "CONSTELLATIONS",
-      "point_value": 1200,
-      "question": "This constellation appears on the flag of Australia & on a few other national flags in the region",
-      "answer": "the Southern Cross",
+      "category": "FAMOUS QUOTES",
+      "point_value": 1000,
+      "question": "Whittier wrote, \"For all sad words of tongue or pen, the saddest are these\"",
+      "answer": "it might have been",
       "is_daily_double": true,
-      "id": "516799"
+      "id": "995"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "CONSTELLATIONS",
-      "point_value": 1600,
-      "question": "A group of 5 bright stars making a \"W\" helps you recognize this constellation bearing the name of an Ethiopian queen",
-      "answer": "Cassiopeia",
+      "category": "LANGUAGE",
+      "point_value": 200,
+      "question": "Predominant language in Canada's Quebec province",
+      "answer": "French",
       "is_daily_double": false,
-      "id": "516800"
+      "id": "996"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "CONSTELLATIONS",
-      "point_value": 2000,
-      "question": "The Greeks saw Ophiuchus as this god of medicine & he was thought to hold a serpent in his hands",
-      "answer": "Asclepius",
-      "is_daily_double": false,
-      "id": "516801"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "GIVE US YOUR INITIAL THOUGHTS",
+      "category": "LANGUAGE",
       "point_value": 400,
-      "question": "It's a venerable initialism for the Republican Party",
-      "answer": "the GOP",
+      "question": "The New Testament was originally written in Koine, a common dialect of this language",
+      "answer": "Greek",
       "is_daily_double": false,
-      "id": "516802"
+      "id": "997"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "GIVE US YOUR INITIAL THOUGHTS",
-      "point_value": 800,
-      "question": "Dissolved by executive order in 1945, it would be reconstituted into the CIA",
-      "answer": "the OSS",
-      "is_daily_double": false,
-      "id": "516803"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "GIVE US YOUR INITIAL THOUGHTS",
-      "point_value": 1200,
-      "question": "This group that consisted of two relatives of Berry Gordy is known for its \"Party Rock Anthem\"",
-      "answer": "LMFAO",
-      "is_daily_double": false,
-      "id": "516804"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "GIVE US YOUR INITIAL THOUGHTS",
-      "point_value": 1600,
-      "question": "Ozone-depleting chemicals made up of atomic numbers 17, 9 & 6",
-      "answer": "CFCs",
+      "category": "LANGUAGE",
+      "point_value": 600,
+      "question": "Language in which this #1 song of 1958 was sung",
+      "answer": "Italian",
       "is_daily_double": true,
-      "id": "516805"
+      "id": "998"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "GIVE US YOUR INITIAL THOUGHTS",
-      "point_value": 2000,
-      "question": "Founded in 1883 by scholars of language & literature, it has \"style\" & an annual convention",
-      "answer": "MLA",
-      "is_daily_double": false,
-      "id": "516806"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "LITTLE BLACK BOOKS",
-      "point_value": 400,
-      "question": "The title receptacle from this Lloyd Alexander kids' book is used by the evil Lord Arawn to stir up all kinds of trouble",
-      "answer": "The Black Cauldron",
-      "is_daily_double": false,
-      "id": "516807"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "LITTLE BLACK BOOKS",
+      "category": "LANGUAGE",
       "point_value": 800,
-      "question": "A Balzac tale of 2 brothers is titled after this animal, a term for one who brings embarrassment on the family",
-      "answer": "a black sheep",
+      "question": "Due to regional disputes, India has retained this as an official language",
+      "answer": "English",
       "is_daily_double": false,
-      "id": "516808"
+      "id": "999"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "LITTLE BLACK BOOKS",
-      "point_value": 1200,
-      "question": "L.A. newspapers gave this nickname to 1947 murder victim Elizabeth Short, giving James Ellroy a 1987 novel title",
-      "answer": "the Black Dahlia",
+      "category": "LANGUAGE",
+      "point_value": 1000,
+      "question": "The only Romance language from an East Bloc country",
+      "answer": "Romanian",
       "is_daily_double": false,
-      "id": "516809"
+      "id": "1000"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "LITTLE BLACK BOOKS",
-      "point_value": 1600,
-      "question": "Subtitled \"A Story of Modern War\", this Mark Bowden nonfiction book depicts the 1993 Battle of Mogadishu",
-      "answer": "Black Hawk Down",
+      "category": "POLITICS",
+      "point_value": 1000,
+      "question": "3rd party, its presidential candidates included Eugene Debs & Norman Thomas",
+      "answer": "Socialist",
       "is_daily_double": false,
-      "id": "516810"
+      "id": "1001"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "LITTLE BLACK BOOKS",
-      "point_value": 2000,
-      "question": "In \"Black Boy\", published in 1945, this author wrote about growing up in the segregated South",
-      "answer": "Richard Wright",
+      "category": "SPORTS SHIFTS",
+      "point_value": 200,
+      "question": "Oakland is still fighting to get this team back",
+      "answer": "the L.A. Raiders",
       "is_daily_double": false,
-      "id": "516811"
+      "id": "1002"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "NFTs & IPOs",
+      "category": "SPORTS SHIFTS",
       "point_value": 400,
-      "question": "A 2001 IPO by this company was seriously cookin', bringing in $8.7 billion; now that's a lot of Cheez Whiz",
-      "answer": "Kraft Foods",
+      "question": "When Aaron signed they were in Boston, but he played in Milwaukee & Atlanta",
+      "answer": "the Braves",
       "is_daily_double": false,
-      "id": "516812"
+      "id": "1003"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "NFTs & IPOs",
+      "category": "SPORTS SHIFTS",
+      "point_value": 600,
+      "question": "Minnesota's, not L.A.'s terrain gave this basketball team its aquatic name",
+      "answer": "the Lakers",
+      "is_daily_double": false,
+      "id": "1004"
+    },
+    {
+      "air_date": "1984-10-05",
+      "round": "2",
+      "category": "SPORTS SHIFTS",
       "point_value": 800,
-      "question": "A group paid $95,000 for \"Morons\" by this one-named graffiti artist, filmed the burning of the piece & sold an NFT of the work for $380,000",
-      "answer": "Banksy",
+      "question": "To maintain their baseball rivalry, both left New York in 1957",
+      "answer": "the Dodgers & the Giants",
       "is_daily_double": false,
-      "id": "516813"
+      "id": "1005"
     },
     {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "2",
-      "category": "NFTs & IPOs",
-      "point_value": 1600,
-      "question": "A 2021 NFT of the first tweet by this Twitter co-founder went for $2.9 million but by 2023, it was said to be worth less than $4",
-      "answer": "Jack Dorsey",
+      "category": "SPORTS SHIFTS",
+      "point_value": 1000,
+      "question": "Under cover of darkness, they left Baltimore for Indianapolis",
+      "answer": "the Colts",
       "is_daily_double": false,
-      "id": "516814"
+      "id": "1006"
     },
     {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "NFTs & IPOs",
-      "point_value": 2000,
-      "question": "At Sotheby's in 2021, a set of 100+ of this blase creature's NFTs went for 24.4 million simians... I mean, simoleons",
-      "answer": "Bored Apes",
-      "is_daily_double": false,
-      "id": "516815"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "PRESIDENTIAL LAST NAMES",
-      "point_value": 400,
-      "question": "Of boy bander Nick & his late brother Aaron",
-      "answer": "Carter",
-      "is_daily_double": false,
-      "id": "516816"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "PRESIDENTIAL LAST NAMES",
-      "point_value": 800,
-      "question": "Of actresses Lili & Holland",
-      "answer": "Taylor",
-      "is_daily_double": false,
-      "id": "516817"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "PRESIDENTIAL LAST NAMES",
-      "point_value": 1600,
-      "question": "Of Rita, who says she deserved a songwriting credit on \"Layla\"",
-      "answer": "Coolidge",
-      "is_daily_double": false,
-      "id": "516818"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "PRESIDENTIAL LAST NAMES",
-      "point_value": 2000,
-      "question": "Of the First Lady of the American Theatre Helen",
-      "answer": "Hayes",
-      "is_daily_double": false,
-      "id": "516819"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "THE HISTORICAL HOOSEGOW",
-      "point_value": 400,
-      "question": "A stone tablet at the Mamertine Prison in Rome says Saint Paul & this other apostle were imprisoned there",
-      "answer": "Peter",
-      "is_daily_double": false,
-      "id": "516820"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "THE HISTORICAL HOOSEGOW",
-      "point_value": 800,
-      "question": "An old prison in the Argentinian city Ushuaia, \"the city at the end of the world\", overlooks this channel named for Darwin's ship",
-      "answer": "the Beagle Channel",
-      "is_daily_double": false,
-      "id": "516821"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "THE HISTORICAL HOOSEGOW",
-      "point_value": 1200,
-      "question": "After being arrested, this OG player used a Bible & a bowl of pasta in his 1756 escape from the Leads, a Venetian hoosegow",
-      "answer": "Casanova",
-      "is_daily_double": false,
-      "id": "516822"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "THE HISTORICAL HOOSEGOW",
-      "point_value": 1600,
-      "question": "The political prisoner known by this name was sent to many prisons, but died at the Bastille on November 19, 1703",
-      "answer": "the Man in the Iron Mask",
-      "is_daily_double": false,
-      "id": "516823"
-    },
-    {
-      "air_date": "2024-09-18",
-      "round": "2",
-      "category": "THE HISTORICAL HOOSEGOW",
-      "point_value": 2000,
-      "question": "In 1969, Henri Charrière published his experience in a penal colony in French Guiana as this work",
-      "answer": "Papillon",
-      "is_daily_double": false,
-      "id": "516824"
-    },
-    {
-      "air_date": "2024-09-18",
+      "air_date": "1984-10-05",
       "round": "3",
-      "category": "THE MOVIES",
+      "category": "WORLD GEOGRAPHY",
       "point_value": 0,
-      "question": "Hewlett-Packard's first big customer was Walt Disney, who purchased special sound equipment for the making & showing of this film",
-      "answer": "Fantasia",
+      "question": "It has more people than all the other South American countries combined",
+      "answer": "Brazil",
       "is_daily_double": false,
-      "id": "516825"
+      "id": "1007"
     }
   ]
 }
