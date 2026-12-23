@@ -1,616 +1,596 @@
 {
-  "id": "6750ce93e995bcc9",
-  "air_date": "2007-07-20",
+  "id": "69025df3e7d8544c",
+  "air_date": "2002-02-06",
   "questions": [
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "COLORS",
+      "category": "EXPLORERS",
       "point_value": 200,
-      "question": "Here's a hint from Heloise: celebrate St. Patrick's Day by dyeing your mashed potatoes this color",
-      "answer": "green",
+      "question": "He was employed by the Dutch East India Co. when he sailed the Half Moon up the N.Y. river now named for him",
+      "answer": "Henry Hudson",
       "is_daily_double": false,
-      "id": "289280"
+      "id": "215916"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "COLORS",
+      "category": "EXPLORERS",
       "point_value": 400,
-      "question": "It's the color named for the fatty part of milk that rises to the top",
-      "answer": "cream",
+      "question": "This Spaniard entered Tenochtitlan on November 8, 1519 & later set up his headquarters there",
+      "answer": "Hernán Cortés",
       "is_daily_double": false,
-      "id": "289281"
+      "id": "215917"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "COLORS",
+      "category": "EXPLORERS",
       "point_value": 600,
-      "question": "On the flag of El Salvador, the stripe of this color represents peace",
-      "answer": "white",
+      "question": "After his death in the Philippines Juan Sebastian de Elcano took over & became the first to circumnavigate the Earth in 1522",
+      "answer": "Magellan",
       "is_daily_double": false,
-      "id": "289282"
+      "id": "215918"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "COLORS",
+      "category": "EXPLORERS",
       "point_value": 800,
-      "question": "In names of Crayola colors, this color has preceded \"heart\", \"pizzazz\" & \"mountain majesty\"",
-      "answer": "purple",
+      "question": "In 1004 his brother Thorvald fought with Indians who killed him with an arrow, possibly in Labrador",
+      "answer": "Leif Erikson",
       "is_daily_double": false,
-      "id": "289283"
+      "id": "215919"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "COLORS",
+      "category": "EXPLORERS",
       "point_value": 1000,
-      "question": "Jewelers know that a tourmaline of this color is sometimes called a Brazilian sapphire",
-      "answer": "blue",
+      "question": "In 1958 this Everest conqueror became the first to reach the South Pole via gas-powered vehicles",
+      "answer": "Sir Edmund Hillary",
       "is_daily_double": false,
-      "id": "289284"
+      "id": "215920"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "FOREIGN WORDS & PHRASES",
+      "category": "MMMM!",
       "point_value": 200,
-      "question": "Before a trip, it's proper to wish someone \"bon\" this, whether they're traveling by ship or not",
-      "answer": "voyage",
+      "question": "According to legend, this holiday cookie with a \"manly\" shape was created by Queen Elizabeth I",
+      "answer": "a gingerbread man",
       "is_daily_double": false,
-      "id": "289285"
+      "id": "215921"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "FOREIGN WORDS & PHRASES",
+      "category": "MMMM!",
       "point_value": 400,
-      "question": "In many places of business, \"no zapatos, no service\", \"zapatos\" being Spanish for these",
-      "answer": "shoes",
+      "question": "(Cheryl of the Clue Crew presents from in front of a fireplace holding a roasted marshmallow.) Now that I've roasted my marshmallow, I'll combine it with other ingredients to make this treat",
+      "answer": "a s'more",
       "is_daily_double": false,
-      "id": "289286"
+      "id": "215922"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "FOREIGN WORDS & PHRASES",
+      "category": "MMMM!",
       "point_value": 600,
-      "question": "Italian for \"to the tooth\", it's how to order your pasta if you want it a little firm",
-      "answer": "al dente",
+      "question": "Sir Isaac could tell you there are apple, strawberry & fig varieties of these chewy cookies from Nabisco",
+      "answer": "Newtons",
       "is_daily_double": false,
-      "id": "289287"
+      "id": "215923"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "FOREIGN WORDS & PHRASES",
+      "category": "MMMM!",
       "point_value": 800,
-      "question": "Germany's superhighway, it's the equivalent of our expressways",
-      "answer": "the Autobahn",
+      "question": "It's the large American cookie company whose cookies are \"made by elves\"",
+      "answer": "Keebler",
       "is_daily_double": false,
-      "id": "289288"
+      "id": "215924"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "FOREIGN WORDS & PHRASES",
+      "category": "MMMM!",
       "point_value": 1000,
-      "question": "\"Seize the day\", I tell you, but do it with this Latin phrase",
-      "answer": "carpe diem",
+      "question": "You can get your own messages put inside these dessert cookies if you order them from L.A.'s Peking Noodle Company",
+      "answer": "fortune cookies",
       "is_daily_double": false,
-      "id": "289289"
+      "id": "215925"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "IN THE BOOKSTORE",
+      "category": "MONOPOLY",
       "point_value": 200,
-      "question": "\"Ahab's Wife\" tells a whale of a tale about a character mentioned briefly in this classic novel",
-      "answer": "Moby-Dick",
+      "question": "It's the most expensive property on the board",
+      "answer": "Boardwalk",
       "is_daily_double": false,
-      "id": "289290"
+      "id": "215926"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "IN THE BOOKSTORE",
+      "category": "MONOPOLY",
       "point_value": 400,
-      "question": "\"Hope Was Here\" is a book about a teen waitress at the Welcome Stairways Diner in this \"Dairy State\"",
-      "answer": "Wisconsin",
+      "question": "Players often draw from these 2 decks of cards during game play",
+      "answer": "Community Chest & Chance",
       "is_daily_double": false,
-      "id": "289291"
+      "id": "215927"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "IN THE BOOKSTORE",
+      "category": "MONOPOLY",
       "point_value": 600,
-      "question": "Take a bite out of \"The Vampire Armand\", the sixth book in her \"Vampire Chronicles\"",
-      "answer": "Anne Rice",
+      "question": "Cash cows, the 4 railroads are Reading, B&O, Short Line & this one",
+      "answer": "Pennsylvania",
       "is_daily_double": false,
-      "id": "289292"
+      "id": "215928"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "IN THE BOOKSTORE",
+      "category": "MONOPOLY",
       "point_value": 800,
-      "question": "\"Fever 1793\" depicts a teen's struggle during the 1793 epidemic of this \"colorful\" fever in Philadelphia",
-      "answer": "yellow fever",
+      "question": "Monopoly was first produced by this company once run by siblings George & Charles",
+      "answer": "Parker Brothers",
       "is_daily_double": false,
-      "id": "289293"
+      "id": "215929"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "IN THE BOOKSTORE",
+      "category": "MONOPOLY",
       "point_value": 1000,
-      "question": "A secret code called nu shu is pivotal to the plat of \"Snow Flower and the Secret Fan\", set in this country",
-      "answer": "China",
+      "question": "Most of the street names on a standard Monopoly board come from streets in this city",
+      "answer": "Atlantic City",
       "is_daily_double": false,
-      "id": "289294"
+      "id": "215930"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "SPORTS TERMS",
+      "category": "POP STARS",
       "point_value": 200,
-      "question": "Net, ace, foot fault",
-      "answer": "tennis",
+      "question": "She leaves behind a mansion & abandons a fancy car in the video for \"Love Don't Cost a Thing\"",
+      "answer": "Jennifer Lopez",
       "is_daily_double": false,
-      "id": "289295"
+      "id": "215931"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "SPORTS TERMS",
+      "category": "POP STARS",
       "point_value": 400,
-      "question": "Goalie, throw-in, midfielder",
-      "answer": "soccer",
+      "question": "We're \"Fallin'\" for the \"Songs in A Minor\" by this soul diva",
+      "answer": "Alicia Keys",
       "is_daily_double": false,
-      "id": "289296"
+      "id": "215932"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "SPORTS TERMS",
-      "point_value": 600,
-      "question": "Bunker, wedge, caddie",
-      "answer": "golf",
-      "is_daily_double": false,
-      "id": "289297"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "1",
-      "category": "SPORTS TERMS",
+      "category": "POP STARS",
       "point_value": 800,
-      "question": "Bomb, backfield, blitz",
-      "answer": "football",
+      "question": "In 2001 this trio was \"Hanging by a Moment\"",
+      "answer": "Lifehouse",
       "is_daily_double": false,
-      "id": "289298"
+      "id": "215933"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "SPORTS TERMS",
-      "point_value": 1000,
-      "question": "Fletch, quiver, bowstring",
-      "answer": "archery",
-      "is_daily_double": false,
-      "id": "289299"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "1",
-      "category": "STATE CAPITALS",
+      "category": "TAKE ME TO THE ZOO!",
       "point_value": 200,
-      "question": "In 1821 Mississippi named its capital for this hero of the War of 1812; he didn't become president until 8 years later",
-      "answer": "(Andrew) Jackson",
+      "question": "You don't have to go to the desert to ride one of these humped mammals; you can do it at the Philadelphia Zoo",
+      "answer": "a camel",
       "is_daily_double": false,
-      "id": "289300"
+      "id": "215934"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "STATE CAPITALS",
+      "category": "TAKE ME TO THE ZOO!",
       "point_value": 400,
-      "question": "When Kansas became a state in 1861, this city became capital",
-      "answer": "Topeka",
+      "question": "At the Dublin Zoo birthday kids get a choice of handling the snakes or feeding these pachyderms",
+      "answer": "elephants",
       "is_daily_double": false,
-      "id": "289301"
+      "id": "215935"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "STATE CAPITALS",
+      "category": "TAKE ME TO THE ZOO!",
       "point_value": 600,
-      "question": "This capital lies in the Eagle Valley about 30 miles south of Reno",
-      "answer": "Carson City",
+      "question": "It's fun to ride the Cypress Bayou Railroad at the zoo in this capital of Louisiana",
+      "answer": "Baton Rouge",
       "is_daily_double": false,
-      "id": "289302"
+      "id": "215936"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "STATE CAPITALS",
+      "category": "TAKE ME TO THE ZOO!",
       "point_value": 800,
-      "question": "Tempe is a southern suburb of this state capital",
-      "answer": "Phoenix",
+      "question": "Don't worry: These mammals at the Singapore Zoo's night safari are fruit-eaters, not blood-suckers",
+      "answer": "bats",
       "is_daily_double": false,
-      "id": "289303"
+      "id": "215937"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "STATE CAPITALS",
+      "category": "TAKE ME TO THE ZOO!",
       "point_value": 1000,
-      "question": "A statue of Ethan Allen stands within the portico of the state capitol building in this city",
-      "answer": "Montpelier",
+      "question": "If you can't get to this Georgia city's zoo, check out its website to see live video of its playful pandas",
+      "answer": "Atlanta",
+      "is_daily_double": false,
+      "id": "215938"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "1",
+      "category": "THE MIDDLE EAST",
+      "point_value": 200,
+      "question": "As coined by Naval historian Alfred Thayer Mahan, the \"Middle East\" is bounded on its west by this sea",
+      "answer": "the Mediterranean Sea",
+      "is_daily_double": false,
+      "id": "215939"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "1",
+      "category": "THE MIDDLE EAST",
+      "point_value": 400,
+      "question": "The Iranian language group is mainly represented by this language",
+      "answer": "Persian (or Farsi)",
+      "is_daily_double": false,
+      "id": "215940"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "1",
+      "category": "THE MIDDLE EAST",
+      "point_value": 600,
+      "question": "President Bush stopped using this word for the War on Terrorism; it raised bad Mideastern medieval memories",
+      "answer": "crusade",
       "is_daily_double": true,
-      "id": "289304"
+      "id": "215941"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "THE WORLD ALMANAC 2007",
-      "point_value": 200,
-      "question": "Of the 4 of these that will happen in 2007, Americans will see only the lunar ones",
-      "answer": "an eclipse",
-      "is_daily_double": false,
-      "id": "289305"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "1",
-      "category": "THE WORLD ALMANAC 2007",
-      "point_value": 400,
-      "question": "\"Offbeat News Stories\" included a prize given to scientists who explained why these birds don't get headaches",
-      "answer": "woodpeckers",
-      "is_daily_double": false,
-      "id": "289306"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "1",
-      "category": "THE WORLD ALMANAC 2007",
-      "point_value": 600,
-      "question": "Born in 1984, this Brit is the youngest man on the list \"Widely Known World Personalities of the Present\"",
-      "answer": "Prince Harry",
-      "is_daily_double": false,
-      "id": "289307"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "1",
-      "category": "THE WORLD ALMANAC 2007",
+      "category": "THE MIDDLE EAST",
       "point_value": 800,
-      "question": "Alphabetically, a select list of endangered species runs from albatross to this",
-      "answer": "zebra",
+      "question": "Medina in this country is also called Medinat-En-Nabi, \"City of the Prophet\"",
+      "answer": "Saudi Arabia",
       "is_daily_double": false,
-      "id": "289308"
+      "id": "215942"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "1",
-      "category": "THE WORLD ALMANAC 2007",
+      "category": "THE MIDDLE EAST",
       "point_value": 1000,
-      "question": "The editors' picks for a 2006 time capsule include a yellow ribbon magnet with this 3-word slogan",
-      "answer": "\"Support our troops.\"",
+      "question": "In 1976 Syria began positioning thousands of troops in this smaller neighboring country",
+      "answer": "Lebanon",
       "is_daily_double": false,
-      "id": "289309"
+      "id": "215943"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "2",
-      "category": "ANNUAL EVENTS",
+      "category": "AFTER \"ALL\"",
       "point_value": 400,
-      "question": "The first one of these days was originally conceived as an environmental teach-in",
-      "answer": "Earth Day",
+      "question": "These include back & bowling",
+      "answer": "alleys",
       "is_daily_double": false,
-      "id": "289310"
+      "id": "215944"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "2",
-      "category": "ANNUAL EVENTS",
+      "category": "AFTER \"ALL\"",
       "point_value": 800,
-      "question": "In 2007 Elvis Presley Birthday Week in Memphis included cake for all visitors to this mansion on January 8th",
-      "answer": "Graceland",
+      "question": "Back when I was your age I got a quarter a week (Canadian!) as this payment & was happy to get it",
+      "answer": "allowance",
       "is_daily_double": false,
-      "id": "289311"
+      "id": "215945"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "2",
-      "category": "ANNUAL EVENTS",
+      "category": "AFTER \"ALL\"",
       "point_value": 1200,
-      "question": "This Sunday before Easter celebrates Jesus' triumphant entry into Jerusalem",
-      "answer": "Palm Sunday",
+      "question": "Until the accused is convicted newspapers use this word before the crime he's charged with",
+      "answer": "alleged",
       "is_daily_double": false,
-      "id": "289312"
+      "id": "215946"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "2",
-      "category": "ANNUAL EVENTS",
+      "category": "AFTER \"ALL\"",
       "point_value": 1600,
-      "question": "Jerry Lewis has been hosting the Muscular Dystrophy Telethon on this holiday weekend since 1966",
-      "answer": "Labor Day",
+      "question": "During WWII it was the Axis against this group",
+      "answer": "the Allies",
       "is_daily_double": false,
-      "id": "289313"
+      "id": "215947"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "2",
-      "category": "ANNUAL EVENTS",
+      "category": "AFTER \"ALL\"",
       "point_value": 2000,
-      "question": "By law, a term of the U.S. Supreme Court begins on the first Monday in this month",
-      "answer": "October",
+      "question": "It's your share of the booty",
+      "answer": "your allotment",
       "is_daily_double": false,
-      "id": "289314"
+      "id": "215948"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "2",
-      "category": "CROSSWORD CLUES \"D\"",
+      "category": "HEALTH MATTERS",
       "point_value": 400,
-      "question": "10-sport olympic event (9)",
-      "answer": "the decathlon",
+      "question": "Got milk? You probably shouldn't if you've got an intolerance to this milk sugar",
+      "answer": "lactose",
       "is_daily_double": false,
-      "id": "289315"
+      "id": "215949"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "2",
-      "category": "CROSSWORD CLUES \"D\"",
+      "category": "HEALTH MATTERS",
       "point_value": 800,
-      "question": "To consume quickly, like a good book (6)",
-      "answer": "to devour",
+      "question": "Most commonly caused by the Epstein-Barr virus, it's also called the \"kissing disease\"",
+      "answer": "mononucleosis",
       "is_daily_double": false,
-      "id": "289316"
+      "id": "215950"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "2",
-      "category": "CROSSWORD CLUES \"D\"",
+      "category": "HEALTH MATTERS",
       "point_value": 1200,
-      "question": "Pious, or ardent (6)",
-      "answer": "devout",
-      "is_daily_double": false,
-      "id": "289317"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "CROSSWORD CLUES \"D\"",
-      "point_value": 1600,
-      "question": "Strauss' Beautiful Blue body of water (6)",
-      "answer": "the Danube",
-      "is_daily_double": false,
-      "id": "289318"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "CROSSWORD CLUES \"D\"",
-      "point_value": 2000,
-      "question": "Branch of medicine for the skin (11)",
-      "answer": "dermatology",
-      "is_daily_double": false,
-      "id": "289319"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "FAMOUS CANADIANS",
-      "point_value": 400,
-      "question": "In 1917 & 1918 Ontario's Billy Bishop claimed 72 aerial victories as an Ace in this war",
-      "answer": "World War I",
-      "is_daily_double": false,
-      "id": "289320"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "FAMOUS CANADIANS",
-      "point_value": 800,
-      "question": "Toronto-born journalist Morley Safer began hosting this Sunday TV news magazine way back in 1970",
-      "answer": "60 Minutes",
-      "is_daily_double": false,
-      "id": "289321"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "FAMOUS CANADIANS",
-      "point_value": 1200,
-      "question": "Nova Scotia's Samuel Cunard founded the famous Cunard line of these in 1838",
-      "answer": "cruisers (or ships)",
-      "is_daily_double": false,
-      "id": "289322"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "FAMOUS CANADIANS",
-      "point_value": 1600,
-      "question": "James Gosling helped create this computer language that shares its name with a breakfast beverage",
-      "answer": "Java",
-      "is_daily_double": false,
-      "id": "289323"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "FAMOUS CANADIANS",
-      "point_value": 2000,
-      "question": "Co-discoverer of this pancreatic hormone, Ontario's Frederick Banting won a 1923 Nobel Prize",
-      "answer": "insulin",
-      "is_daily_double": false,
-      "id": "289324"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "NOW WE'RE IN BUSINESS!",
-      "point_value": 400,
-      "question": "Eating at this fast-food chain twice daily helped Jared Fogle lose over 200 pounds",
-      "answer": "Subway",
-      "is_daily_double": false,
-      "id": "289325"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "NOW WE'RE IN BUSINESS!",
-      "point_value": 800,
-      "question": "In July 2004 this tech company said it would give back $75 billion to its shareholders",
-      "answer": "Microsoft",
-      "is_daily_double": false,
-      "id": "289326"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "NOW WE'RE IN BUSINESS!",
-      "point_value": 1200,
-      "question": "Give us your best \"Gilbert Gottfried as a duck\" impression & name this insurance co. headquartered in Columbus, Georgia",
-      "answer": "Aflac",
-      "is_daily_double": false,
-      "id": "289327"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "NOW WE'RE IN BUSINESS!",
-      "point_value": 1600,
-      "question": "Dash off a letter to this telecom giant's Overland Park, Kansas HQ where you can hear a pin drop",
-      "answer": "Sprint",
-      "is_daily_double": false,
-      "id": "289328"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "NOW WE'RE IN BUSINESS!",
-      "point_value": 2000,
-      "question": "\"We're going to race the truck. People love the truck\", claimed this delivery company",
-      "answer": "UPS",
-      "is_daily_double": false,
-      "id": "289329"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "SCIENCE",
-      "point_value": 400,
-      "question": "The third law of thermodynamics implies that a system can never be brought to this temperature point",
-      "answer": "absolute zero",
-      "is_daily_double": false,
-      "id": "289330"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "SCIENCE",
-      "point_value": 800,
-      "question": "In 2006, Israeli scientists claimed to have created the \"ball\" type of this stormy phenomenon using a microwave oven",
-      "answer": "a lightning storm",
-      "is_daily_double": false,
-      "id": "289331"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "SCIENCE",
-      "point_value": 1200,
-      "question": "This type of \"cell\" sounds like it causes disease, but it refers to a gamete, such as an egg cell",
-      "answer": "a germ cell",
-      "is_daily_double": false,
-      "id": "289332"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "SCIENCE",
-      "point_value": 1600,
-      "question": "We went underground to learn that this unit is equal to about 6.022 x 1023 molecules of a given substance",
-      "answer": "a mole",
+      "question": "Tums not only help with heartburn, they're a recommended source of this mineral",
+      "answer": "calcium",
       "is_daily_double": true,
-      "id": "289333"
+      "id": "215951"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
       "round": "2",
-      "category": "SCIENCE",
-      "point_value": 2000,
-      "question": "In 2007 Intel announced a new faster chip design replacing silicon with this element, symbol Hf",
-      "answer": "hafnium",
-      "is_daily_double": false,
-      "id": "289334"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "WAY BACK IN THE 1990s",
-      "point_value": 400,
-      "question": "When the U.K.'s 99-year lease on this crown colony ended, China retook control on July 1, 1997",
-      "answer": "Hong Kong",
-      "is_daily_double": false,
-      "id": "289335"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "WAY BACK IN THE 1990s",
-      "point_value": 800,
-      "question": "On Aug. 10, 1993 she was sworn in as the 107th Supreme Court Justice",
-      "answer": "Ginsburg",
-      "is_daily_double": false,
-      "id": "289336"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "WAY BACK IN THE 1990s",
-      "point_value": 1200,
-      "question": "Partying like it was February of 1999, Hugo Chavez became President of this country",
-      "answer": "Venezuela",
-      "is_daily_double": false,
-      "id": "289337"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "WAY BACK IN THE 1990s",
+      "category": "HEALTH MATTERS",
       "point_value": 1600,
-      "question": "On Jan. 1, 1993 2 new European nations were formed from the split of this suddenly ex-country",
-      "answer": "Czechoslovakia",
-      "is_daily_double": true,
-      "id": "289338"
-    },
-    {
-      "air_date": "2007-07-20",
-      "round": "2",
-      "category": "WAY BACK IN THE 1990s",
-      "point_value": 2000,
-      "question": "On Oct. 26, 1994 a peace treaty was signed between Israel & this country led by King Hussein I",
-      "answer": "Jordan",
+      "question": "In the \"double\" form of this illness, both of the lungs are inflamed",
+      "answer": "pneumonia",
       "is_daily_double": false,
-      "id": "289339"
+      "id": "215952"
     },
     {
-      "air_date": "2007-07-20",
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "HEALTH MATTERS",
+      "point_value": 2000,
+      "question": "Kiss your glasses goodbye with the laser surgery, known by this 5-letter acronym, that corrects nearsightedness",
+      "answer": "LASIK",
+      "is_daily_double": false,
+      "id": "215953"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "IS SAID",
+      "point_value": 400,
+      "question": "Herman Melville has been quoted as saying, \"Life's a voyage that's homeward\" this",
+      "answer": "bound",
+      "is_daily_double": false,
+      "id": "215954"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "IS SAID",
+      "point_value": 800,
+      "question": "In 1938 Jerry Siegel & Joe Shuster said he could \"run faster than a streamline train\"",
+      "answer": "Superman",
+      "is_daily_double": false,
+      "id": "215955"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "IS SAID",
+      "point_value": 1200,
+      "question": "Andy Warhol said, \"In the future everyone will be world-famous for\" this long... you've already beaten it",
+      "answer": "15 minutes",
+      "is_daily_double": false,
+      "id": "215956"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "IS SAID",
+      "point_value": 1600,
+      "question": "Porfirio Diaz bemoaned, \"Poor Mexico! So far from God & so close to\" this country",
+      "answer": "the United States",
+      "is_daily_double": false,
+      "id": "215957"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "IS SAID",
+      "point_value": 2000,
+      "question": "Grantland Rice wrote, \"the Great Scorer... marks... not that you won or lost—but how\" you did this",
+      "answer": "played the game",
+      "is_daily_double": false,
+      "id": "215958"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LONDON",
+      "point_value": 400,
+      "question": "When the Royal Standard is flying above Buckingham Palace, it denoted this",
+      "answer": "the Queen is home",
+      "is_daily_double": false,
+      "id": "215959"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LONDON",
+      "point_value": 800,
+      "question": "The Saint Paul's Cathedral in London today was built to replace the one destroyed by this in 1666",
+      "answer": "the Great Fire of London",
+      "is_daily_double": false,
+      "id": "215960"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LONDON",
+      "point_value": 1200,
+      "question": "Hey, if you get locked in the Tower of London, ask for a tower cell with a view of this river",
+      "answer": "the Thames",
+      "is_daily_double": false,
+      "id": "215961"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LONDON",
+      "point_value": 1600,
+      "question": "The big \"T\" Square in New York is Times Square; the big one in London is this",
+      "answer": "Trafalgar Square",
+      "is_daily_double": true,
+      "id": "215962"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LONDON",
+      "point_value": 2000,
+      "question": "The Old Vic in South London is one of these, & you're allowed in",
+      "answer": "a theatre",
+      "is_daily_double": false,
+      "id": "215963"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LOUISA MAY ALCOTT",
+      "point_value": 400,
+      "question": "(Sofia of the Clue crew presents from in front of Orchard House.) Orchard House, where Louisa's family lived from 1858 to 1877, was the setting for this 1868 classic",
+      "answer": "Little Women",
+      "is_daily_double": false,
+      "id": "215964"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LOUISA MAY ALCOTT",
+      "point_value": 800,
+      "question": "Louisa sometimes brought in extra money by working as one of these, like Betsy Ross",
+      "answer": "a seamstress",
+      "is_daily_double": false,
+      "id": "215965"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LOUISA MAY ALCOTT",
+      "point_value": 1200,
+      "question": "One friend of the Alcotts was this abolitionist for whom Louisa wrote a poem after he was hanged",
+      "answer": "John Brown",
+      "is_daily_double": false,
+      "id": "215966"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LOUISA MAY ALCOTT",
+      "point_value": 1600,
+      "question": "This author of \"Walden\" was one of Louisa's mentors",
+      "answer": "Thoreau",
+      "is_daily_double": false,
+      "id": "215967"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "LOUISA MAY ALCOTT",
+      "point_value": 2000,
+      "question": "(Sofia of the Clue Crew presents.) Louisa's first book, \"Flower Fables\", was written for the daughter of this transcendental essayist & poet",
+      "answer": "Emerson",
+      "is_daily_double": false,
+      "id": "215968"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "PROFESSIONAL SPORTS",
+      "point_value": 400,
+      "question": "In 1970 this NHL trophy was replaced; the original was retired to the Hall of Fame",
+      "answer": "the Stanley Cup",
+      "is_daily_double": false,
+      "id": "215969"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "PROFESSIONAL SPORTS",
+      "point_value": 800,
+      "question": "In the names of NASCAR auto races this number follows Winston, Diehard & Daytona",
+      "answer": "500",
+      "is_daily_double": false,
+      "id": "215970"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "PROFESSIONAL SPORTS",
+      "point_value": 1200,
+      "question": "2 of this country's tennis stars are Flemish-speaking Kim Clijsters & French-speaking Justine Henin",
+      "answer": "Belgium",
+      "is_daily_double": false,
+      "id": "215971"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "PROFESSIONAL SPORTS",
+      "point_value": 1600,
+      "question": "Of the 3 races in thoroughbred horse racing's Triple Crown, this one is run first",
+      "answer": "the Kentucky Derby",
+      "is_daily_double": false,
+      "id": "215972"
+    },
+    {
+      "air_date": "2002-02-06",
+      "round": "2",
+      "category": "PROFESSIONAL SPORTS",
+      "point_value": 2000,
+      "question": "This Rams quarterback was selected MVP of Super Bowl XXXIV",
+      "answer": "Kurt Warner",
+      "is_daily_double": false,
+      "id": "215973"
+    },
+    {
+      "air_date": "2002-02-06",
       "round": "3",
-      "category": "17th CENTURY PEOPLE",
+      "category": "CITIES",
       "point_value": 0,
-      "question": "Rev. John Robinson, Minister to these people, wrote them a letter saying how upset he was not to be going with them",
-      "answer": "the Pilgrims",
+      "question": "Founded in 1565, it is the oldest continually occupied European settlement in the continental United States",
+      "answer": "St. Augustine, Florida",
       "is_daily_double": false,
-      "id": "289340"
+      "id": "215974"
     }
   ]
 }
