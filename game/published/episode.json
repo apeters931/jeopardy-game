@@ -1,596 +1,616 @@
 {
-  "id": "69025df3e7d8544c",
-  "air_date": "2002-02-06",
+  "id": "01e2f259faa70ba9",
+  "air_date": "2021-12-01",
   "questions": [
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "EXPLORERS",
+      "category": "HUNTER/GATHERER",
       "point_value": 200,
-      "question": "He was employed by the Dutch East India Co. when he sailed the Half Moon up the N.Y. river now named for him",
-      "answer": "Henry Hudson",
+      "question": "A rolling stone is said to do this, whether Spanish or peat",
+      "answer": "gather no moss",
       "is_daily_double": false,
-      "id": "215916"
+      "id": "478695"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "EXPLORERS",
+      "category": "HUNTER/GATHERER",
       "point_value": 400,
-      "question": "This Spaniard entered Tenochtitlan on November 8, 1519 & later set up his headquarters there",
-      "answer": "Hernán Cortés",
+      "question": "Later a crime novelist, Evan Hunter wrote the school-set novel titled \"The Blackboard\" this",
+      "answer": "Jungle",
       "is_daily_double": false,
-      "id": "215917"
+      "id": "478696"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "EXPLORERS",
+      "category": "HUNTER/GATHERER",
       "point_value": 600,
-      "question": "After his death in the Philippines Juan Sebastian de Elcano took over & became the first to circumnavigate the Earth in 1522",
-      "answer": "Magellan",
+      "question": "Hunter S. Thompson was the inspiration for the quirky character of Uncle Duke in this comic strip",
+      "answer": "Doonesbury",
       "is_daily_double": false,
-      "id": "215918"
+      "id": "478697"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "EXPLORERS",
+      "category": "HUNTER/GATHERER",
       "point_value": 800,
-      "question": "In 1004 his brother Thorvald fought with Indians who killed him with an arrow, possibly in Labrador",
-      "answer": "Leif Erikson",
+      "question": "The Gathering of Nations is this type of Native American assembly with a rhyming name",
+      "answer": "a powwow",
       "is_daily_double": false,
-      "id": "215919"
+      "id": "478698"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "EXPLORERS",
+      "category": "HUNTER/GATHERER",
       "point_value": 1000,
-      "question": "In 1958 this Everest conqueror became the first to reach the South Pole via gas-powered vehicles",
-      "answer": "Sir Edmund Hillary",
+      "question": "During World War I Army General Hunter Liggett & his I corps prevailed at the battles of the Meuse & of this forest",
+      "answer": "the Argonne Forest",
       "is_daily_double": false,
-      "id": "215920"
+      "id": "478699"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MMMM!",
+      "category": "PRONOUNCE IT THE WAY WE WANT",
       "point_value": 200,
-      "question": "According to legend, this holiday cookie with a \"manly\" shape was created by Queen Elizabeth I",
-      "answer": "a gingerbread man",
+      "question": "The third person singular of to do becomes this group of animals",
+      "answer": "does",
       "is_daily_double": false,
-      "id": "215921"
+      "id": "478700"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MMMM!",
+      "category": "PRONOUNCE IT THE WAY WE WANT",
       "point_value": 400,
-      "question": "(Cheryl of the Clue Crew presents from in front of a fireplace holding a roasted marshmallow.) Now that I've roasted my marshmallow, I'll combine it with other ingredients to make this treat",
-      "answer": "a s'more",
+      "question": "A way to describe a day with lots of gusty air currents becomes this adjective for a twisty road",
+      "answer": "windy",
       "is_daily_double": false,
-      "id": "215922"
+      "id": "478701"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MMMM!",
+      "category": "PRONOUNCE IT THE WAY WE WANT",
       "point_value": 600,
-      "question": "Sir Isaac could tell you there are apple, strawberry & fig varieties of these chewy cookies from Nabisco",
-      "answer": "Newtons",
+      "question": "A European nationality becomes this shoe shine augmenter",
+      "answer": "polish",
       "is_daily_double": false,
-      "id": "215923"
+      "id": "478702"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MMMM!",
+      "category": "PRONOUNCE IT THE WAY WE WANT",
       "point_value": 800,
-      "question": "It's the large American cookie company whose cookies are \"made by elves\"",
-      "answer": "Keebler",
+      "question": "A 2-syllable month becomes this majestic word",
+      "answer": "august",
       "is_daily_double": false,
-      "id": "215924"
+      "id": "478703"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MMMM!",
+      "category": "PRONOUNCE IT THE WAY WE WANT",
       "point_value": 1000,
-      "question": "You can get your own messages put inside these dessert cookies if you order them from L.A.'s Peking Noodle Company",
-      "answer": "fortune cookies",
+      "question": "A serve-yourself food place becomes this hard-hitting word",
+      "answer": "buffet",
       "is_daily_double": false,
-      "id": "215925"
+      "id": "478704"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MONOPOLY",
+      "category": "PULITZER PRIZE WINNERS",
       "point_value": 200,
-      "question": "It's the most expensive property on the board",
-      "answer": "Boardwalk",
+      "question": "Before Roger Ebert won the 1st Pulitzer for Movie Criticism, his paper-mate Ron Powers won the 1st as a critic of this medium",
+      "answer": "television",
       "is_daily_double": false,
-      "id": "215926"
+      "id": "478705"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MONOPOLY",
+      "category": "PULITZER PRIZE WINNERS",
       "point_value": 400,
-      "question": "Players often draw from these 2 decks of cards during game play",
-      "answer": "Community Chest & Chance",
+      "question": "Though these are traditionally unsigned, the Pulitzers usually name the recipient, like Buford Boone of the Tuscaloosa News",
+      "answer": "editorials",
       "is_daily_double": false,
-      "id": "215927"
+      "id": "478706"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MONOPOLY",
+      "category": "PULITZER PRIZE WINNERS",
       "point_value": 600,
-      "question": "Cash cows, the 4 railroads are Reading, B&O, Short Line & this one",
-      "answer": "Pennsylvania",
+      "question": "A 2021 prize went to the Star Tribune, based in this city, for reporting on its police force, focus of national attention",
+      "answer": "Minneapolis",
       "is_daily_double": false,
-      "id": "215928"
+      "id": "478707"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MONOPOLY",
+      "category": "PULITZER PRIZE WINNERS",
       "point_value": 800,
-      "question": "Monopoly was first produced by this company once run by siblings George & Charles",
-      "answer": "Parker Brothers",
+      "question": "Julia Keller won for her feature about the devastation of the town of Utica, Illinois in 10 seconds by one of these",
+      "answer": "a tornado",
       "is_daily_double": false,
-      "id": "215929"
+      "id": "478708"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "MONOPOLY",
+      "category": "PULITZER PRIZE WINNERS",
       "point_value": 1000,
-      "question": "Most of the street names on a standard Monopoly board come from streets in this city",
-      "answer": "Atlantic City",
+      "question": "Marjorie Kinnan Rawlings won for this beloved 1938 novel whose title refers to the age of a pet fawn",
+      "answer": "The Yearling",
       "is_daily_double": false,
-      "id": "215930"
+      "id": "478709"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "POP STARS",
+      "category": "PUTTING YOU THROUGH SOME HOOPS",
       "point_value": 200,
-      "question": "She leaves behind a mansion & abandons a fancy car in the video for \"Love Don't Cost a Thing\"",
-      "answer": "Jennifer Lopez",
+      "question": "In the 1980s \"A.D.\" was Adrian Dantley; now it's this Lakers superstar",
+      "answer": "Anthony Davis",
       "is_daily_double": false,
-      "id": "215931"
+      "id": "478710"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "POP STARS",
+      "category": "PUTTING YOU THROUGH SOME HOOPS",
       "point_value": 400,
-      "question": "We're \"Fallin'\" for the \"Songs in A Minor\" by this soul diva",
-      "answer": "Alicia Keys",
+      "question": "Before a 2008 move, this NBA team was known as the SuperSonics",
+      "answer": "the Oklahoma City Thunder",
       "is_daily_double": false,
-      "id": "215932"
+      "id": "478711"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "POP STARS",
-      "point_value": 800,
-      "question": "In 2001 this trio was \"Hanging by a Moment\"",
-      "answer": "Lifehouse",
-      "is_daily_double": false,
-      "id": "215933"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "1",
-      "category": "TAKE ME TO THE ZOO!",
-      "point_value": 200,
-      "question": "You don't have to go to the desert to ride one of these humped mammals; you can do it at the Philadelphia Zoo",
-      "answer": "a camel",
-      "is_daily_double": false,
-      "id": "215934"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "1",
-      "category": "TAKE ME TO THE ZOO!",
-      "point_value": 400,
-      "question": "At the Dublin Zoo birthday kids get a choice of handling the snakes or feeding these pachyderms",
-      "answer": "elephants",
-      "is_daily_double": false,
-      "id": "215935"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "1",
-      "category": "TAKE ME TO THE ZOO!",
+      "category": "PUTTING YOU THROUGH SOME HOOPS",
       "point_value": 600,
-      "question": "It's fun to ride the Cypress Bayou Railroad at the zoo in this capital of Louisiana",
-      "answer": "Baton Rouge",
+      "question": "In this type of defense, a player guards an area of the court, not a particular opposing player",
+      "answer": "zone",
       "is_daily_double": false,
-      "id": "215936"
+      "id": "478712"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "TAKE ME TO THE ZOO!",
+      "category": "PUTTING YOU THROUGH SOME HOOPS",
       "point_value": 800,
-      "question": "Don't worry: These mammals at the Singapore Zoo's night safari are fruit-eaters, not blood-suckers",
-      "answer": "bats",
+      "question": "From 1985 to 2003 Hall of Famers John Stockton & Karl Malone made music together on this team",
+      "answer": "the Utah Jazz",
       "is_daily_double": false,
-      "id": "215937"
+      "id": "478713"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "TAKE ME TO THE ZOO!",
+      "category": "PUTTING YOU THROUGH SOME HOOPS",
       "point_value": 1000,
-      "question": "If you can't get to this Georgia city's zoo, check out its website to see live video of its playful pandas",
-      "answer": "Atlanta",
+      "question": "He went from the Warriors to the Nets & in 2021 became the top scorer in U.S. Olympic men's basketball history",
+      "answer": "Durant",
       "is_daily_double": false,
-      "id": "215938"
+      "id": "478714"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "THE MIDDLE EAST",
+      "category": "THE COMPANY'S PRODUCT",
       "point_value": 200,
-      "question": "As coined by Naval historian Alfred Thayer Mahan, the \"Middle East\" is bounded on its west by this sea",
-      "answer": "the Mediterranean Sea",
+      "question": "Its 57 sauce will \"add zest to chicken\", if zest is your thing",
+      "answer": "Heinz",
       "is_daily_double": false,
-      "id": "215939"
+      "id": "478715"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "THE MIDDLE EAST",
+      "category": "THE COMPANY'S PRODUCT",
       "point_value": 400,
-      "question": "The Iranian language group is mainly represented by this language",
-      "answer": "Persian (or Farsi)",
+      "question": "This & this has skincare in the game with Neutrogena Bright Boost",
+      "answer": "Johnson & Johnson",
       "is_daily_double": false,
-      "id": "215940"
+      "id": "478716"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "THE MIDDLE EAST",
+      "category": "THE COMPANY'S PRODUCT",
       "point_value": 600,
-      "question": "President Bush stopped using this word for the War on Terrorism; it raised bad Mideastern medieval memories",
-      "answer": "crusade",
+      "question": "This & this gets into hair-y situations with Don't Blow It, a cream for air-dried styles",
+      "answer": "Bumble and bumble.",
+      "is_daily_double": false,
+      "id": "478717"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "1",
+      "category": "THE COMPANY'S PRODUCT",
+      "point_value": 800,
+      "question": "This brand gets its kicks with Chuck Taylor All Star shoes",
+      "answer": "Converse",
+      "is_daily_double": false,
+      "id": "478718"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "1",
+      "category": "THE COMPANY'S PRODUCT",
+      "point_value": 1000,
+      "question": "It rocks out with the Tom Morello Stratocaster",
+      "answer": "Fender",
+      "is_daily_double": false,
+      "id": "478719"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "1",
+      "category": "THE MID-ATLANTIC STATES",
+      "point_value": 200,
+      "question": "Delaware Bay once teemed with these shellfish & New Jersey's state tall ship was a schooner built to harvest them",
+      "answer": "oysters",
+      "is_daily_double": false,
+      "id": "478720"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "1",
+      "category": "THE MID-ATLANTIC STATES",
+      "point_value": 400,
+      "question": "Alphabetically, it's New York's first county, followed by Allegany & Bronx",
+      "answer": "Albany",
+      "is_daily_double": false,
+      "id": "478721"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "1",
+      "category": "THE MID-ATLANTIC STATES",
+      "point_value": 600,
+      "question": "Horse-drawn buggies are not uncommon on the roads of this county on Pennsylvania's southern border",
+      "answer": "Lancaster",
+      "is_daily_double": false,
+      "id": "478722"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "1",
+      "category": "THE MID-ATLANTIC STATES",
+      "point_value": 800,
+      "question": "Mid-Atlantic city where you'll find the crypt of John Paul Jones",
+      "answer": "Annapolis",
       "is_daily_double": true,
-      "id": "215941"
+      "id": "478723"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "1",
-      "category": "THE MIDDLE EAST",
-      "point_value": 800,
-      "question": "Medina in this country is also called Medinat-En-Nabi, \"City of the Prophet\"",
-      "answer": "Saudi Arabia",
-      "is_daily_double": false,
-      "id": "215942"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "1",
-      "category": "THE MIDDLE EAST",
+      "category": "THE MID-ATLANTIC STATES",
       "point_value": 1000,
-      "question": "In 1976 Syria began positioning thousands of troops in this smaller neighboring country",
-      "answer": "Lebanon",
+      "question": "Bordering similar communities in Ontario & Quebec, New York's St. Regis Reservation is home to this tribe",
+      "answer": "the Mohawk",
       "is_daily_double": false,
-      "id": "215943"
+      "id": "478724"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "AFTER \"ALL\"",
+      "category": "AT HOME ON TV",
       "point_value": 400,
-      "question": "These include back & bowling",
-      "answer": "alleys",
+      "question": "The Simpsons live on Evergreen Terrace in this city (state not specified)",
+      "answer": "Springfield",
       "is_daily_double": false,
-      "id": "215944"
+      "id": "478725"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "AFTER \"ALL\"",
+      "category": "AT HOME ON TV",
       "point_value": 800,
-      "question": "Back when I was your age I got a quarter a week (Canadian!) as this payment & was happy to get it",
-      "answer": "allowance",
+      "question": "He lives under the sea at 124 Conch Street",
+      "answer": "SpongeBob",
       "is_daily_double": false,
-      "id": "215945"
+      "id": "478726"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "AFTER \"ALL\"",
+      "category": "AT HOME ON TV",
       "point_value": 1200,
-      "question": "Until the accused is convicted newspapers use this word before the crime he's charged with",
-      "answer": "alleged",
+      "question": "This \"Sex & the City\" heroine gave her address as 245 E. 73rd Street",
+      "answer": "Carrie Bradshaw",
       "is_daily_double": false,
-      "id": "215946"
+      "id": "478727"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "AFTER \"ALL\"",
+      "category": "AT HOME ON TV",
       "point_value": 1600,
-      "question": "During WWII it was the Axis against this group",
-      "answer": "the Allies",
+      "question": "This family resided in the Skypad Apartments in Orbit City",
+      "answer": "the Jetsons",
       "is_daily_double": false,
-      "id": "215947"
+      "id": "478728"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "AFTER \"ALL\"",
+      "category": "AT HOME ON TV",
       "point_value": 2000,
-      "question": "It's your share of the booty",
-      "answer": "your allotment",
+      "question": "The first \"Stranger Things\" Lego set was of this family's home",
+      "answer": "the Byers family",
       "is_daily_double": false,
-      "id": "215948"
+      "id": "478729"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "HEALTH MATTERS",
+      "category": "BACKWARDS & FORWARDS",
       "point_value": 400,
-      "question": "Got milk? You probably shouldn't if you've got an intolerance to this milk sugar",
-      "answer": "lactose",
+      "question": "A spool of film & to gaze in a lascivious fashion",
+      "answer": "reel & leer",
       "is_daily_double": false,
-      "id": "215949"
+      "id": "478730"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "HEALTH MATTERS",
+      "category": "BACKWARDS & FORWARDS",
       "point_value": 800,
-      "question": "Most commonly caused by the Epstein-Barr virus, it's also called the \"kissing disease\"",
-      "answer": "mononucleosis",
+      "question": "Villainous & not lip-synched",
+      "answer": "evil & live",
       "is_daily_double": false,
-      "id": "215950"
+      "id": "478731"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "HEALTH MATTERS",
+      "category": "BACKWARDS & FORWARDS",
       "point_value": 1200,
-      "question": "Tums not only help with heartburn, they're a recommended source of this mineral",
-      "answer": "calcium",
+      "question": "A distinctive sharp taste & a tiny fly",
+      "answer": "tang & gnat",
+      "is_daily_double": false,
+      "id": "478732"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "BACKWARDS & FORWARDS",
+      "point_value": 1600,
+      "question": "A large instrument you blow into & to border or touch",
+      "answer": "tuba & abut",
+      "is_daily_double": false,
+      "id": "478733"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "BACKWARDS & FORWARDS",
+      "point_value": 2000,
+      "question": "Interlacings of strings & a slangy word for one share in a company",
+      "answer": "knots & stonk",
+      "is_daily_double": false,
+      "id": "478734"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "EUROPEAN HISTORY",
+      "point_value": 400,
+      "question": "After 36 years, this military alliance that was behind the iron curtain was officially dissolved on July 1, 1991",
+      "answer": "the Warsaw Pact",
+      "is_daily_double": false,
+      "id": "478735"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "EUROPEAN HISTORY",
+      "point_value": 800,
+      "question": "Signed in this small northwest nation in 1985, the Schengen Agreement covers the free movement of peoples through the European Union",
+      "answer": "Luxembourg",
+      "is_daily_double": false,
+      "id": "478736"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "EUROPEAN HISTORY",
+      "point_value": 1200,
+      "question": "He fought both the Spanish Christians & the Moors before conquering Muslim Valencia in 1094",
+      "answer": "El Cid",
       "is_daily_double": true,
-      "id": "215951"
+      "id": "478737"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "HEALTH MATTERS",
+      "category": "EUROPEAN HISTORY",
       "point_value": 1600,
-      "question": "In the \"double\" form of this illness, both of the lungs are inflamed",
-      "answer": "pneumonia",
+      "question": "Living comfortably in Nice in the 1840s, he could not resist joining the then-unlikely movement to make Italy one country",
+      "answer": "Garibaldi",
       "is_daily_double": false,
-      "id": "215952"
+      "id": "478738"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "HEALTH MATTERS",
+      "category": "EUROPEAN HISTORY",
       "point_value": 2000,
-      "question": "Kiss your glasses goodbye with the laser surgery, known by this 5-letter acronym, that corrects nearsightedness",
-      "answer": "LASIK",
+      "question": "This Dutch humanist wrote, \"In Praise of Folly\" in part to critique the church but stopped short of signing on to the Reformation",
+      "answer": "Erasmus",
       "is_daily_double": false,
-      "id": "215953"
+      "id": "478739"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "IS SAID",
+      "category": "SNAKES & RIVERS",
       "point_value": 400,
-      "question": "Herman Melville has been quoted as saying, \"Life's a voyage that's homeward\" this",
-      "answer": "bound",
+      "question": "In the mood for some snake charming? Visit Varanasi, along the banks of this river",
+      "answer": "the Ganges",
       "is_daily_double": false,
-      "id": "215954"
+      "id": "478740"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "IS SAID",
+      "category": "SNAKES & RIVERS",
       "point_value": 800,
-      "question": "In 1938 Jerry Siegel & Joe Shuster said he could \"run faster than a streamline train\"",
-      "answer": "Superman",
+      "question": "Residents of Memphis had to watch out for water moccasins when this river flooded in 2011",
+      "answer": "the Mississippi",
       "is_daily_double": false,
-      "id": "215955"
+      "id": "478741"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "IS SAID",
+      "category": "SNAKES & RIVERS",
       "point_value": 1200,
-      "question": "Andy Warhol said, \"In the future everyone will be world-famous for\" this long... you've already beaten it",
-      "answer": "15 minutes",
+      "question": "Ranging to 20 feet or more in length, the African rock species of this can be found on the banks of the Nile",
+      "answer": "python",
       "is_daily_double": false,
-      "id": "215956"
+      "id": "478742"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "IS SAID",
+      "category": "SNAKES & RIVERS",
       "point_value": 1600,
-      "question": "Porfirio Diaz bemoaned, \"Poor Mexico! So far from God & so close to\" this country",
-      "answer": "the United States",
+      "question": "Take a cruise down the Amazon & you might see this, the world's heaviest snake",
+      "answer": "an anaconda",
       "is_daily_double": false,
-      "id": "215957"
+      "id": "478743"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "IS SAID",
+      "category": "SNAKES & RIVERS",
       "point_value": 2000,
-      "question": "Grantland Rice wrote, \"the Great Scorer... marks... not that you won or lost—but how\" you did this",
-      "answer": "played the game",
+      "question": "If you're touring the Niger River Delta, watch out for the green species of this deadly snake",
+      "answer": "mamba",
       "is_daily_double": false,
-      "id": "215958"
+      "id": "478744"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "LONDON",
+      "category": "WEIGHTS & MEASURES",
       "point_value": 400,
-      "question": "When the Royal Standard is flying above Buckingham Palace, it denoted this",
-      "answer": "the Queen is home",
+      "question": "In cooking, one-eighth of a teaspoon is a dash & half a dash is this smaller amount",
+      "answer": "a pinch",
       "is_daily_double": false,
-      "id": "215959"
+      "id": "478745"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "LONDON",
+      "category": "WEIGHTS & MEASURES",
       "point_value": 800,
-      "question": "The Saint Paul's Cathedral in London today was built to replace the one destroyed by this in 1666",
-      "answer": "the Great Fire of London",
+      "question": "In 1931 a record 250 million bushel crop of this was reaped in Kansas; that's 15 billion pounds!",
+      "answer": "wheat",
       "is_daily_double": false,
-      "id": "215960"
+      "id": "478746"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "LONDON",
+      "category": "WEIGHTS & MEASURES",
       "point_value": 1200,
-      "question": "Hey, if you get locked in the Tower of London, ask for a tower cell with a view of this river",
-      "answer": "the Thames",
+      "question": "It's the total weight that a plane or spacecraft carries; some astronauts were \"specialists\" of it",
+      "answer": "payload",
       "is_daily_double": false,
-      "id": "215961"
+      "id": "478747"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "LONDON",
+      "category": "WEIGHTS & MEASURES",
       "point_value": 1600,
-      "question": "The big \"T\" Square in New York is Times Square; the big one in London is this",
-      "answer": "Trafalgar Square",
+      "question": "A butt, for instance of Malmsey, is equal to 2 hogsheads, which in turn is equal to 126 of these",
+      "answer": "gallons",
+      "is_daily_double": false,
+      "id": "478748"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "WEIGHTS & MEASURES",
+      "point_value": 2000,
+      "question": "In Great Britain, body weight is often reckoned in stones, with one stone equal to this many pounds",
+      "answer": "14",
+      "is_daily_double": false,
+      "id": "478749"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "WRITERS, WITH STYLE",
+      "point_value": 400,
+      "question": "& All the rooblicks & yooblicks / Ev'ry 'blick alive / Knew he wrote \"Your Job in Germany\" / Frank Capra directed! / In 1945!",
+      "answer": "(Dr.) Seuss",
+      "is_daily_double": false,
+      "id": "478750"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "WRITERS, WITH STYLE",
+      "point_value": 800,
+      "question": "Was I nervous?—true!—nervous, yes, waiting, wondering, if it was known that he wrote \"The Premature Burial\" in 1844? or was I mad?",
+      "answer": "Poe",
+      "is_daily_double": false,
+      "id": "478751"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "WRITERS, WITH STYLE",
+      "point_value": 1200,
+      "question": "& They asked if I'd say his 1901 \"Day of the Rabblement\" essay went after the Irish literary theatre & yes I said yes I will yes",
+      "answer": "James Joyce",
+      "is_daily_double": false,
+      "id": "478752"
+    },
+    {
+      "air_date": "2021-12-01",
+      "round": "2",
+      "category": "WRITERS, WITH STYLE",
+      "point_value": 1600,
+      "question": "Heere bigynneth owr joorny onn his \"Summoner's Tale\", a titl mayde moderne, as he speld it \"Somonours\"",
+      "answer": "Chaucer",
       "is_daily_double": true,
-      "id": "215962"
+      "id": "478753"
     },
     {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "2",
-      "category": "LONDON",
+      "category": "WRITERS, WITH STYLE",
       "point_value": 2000,
-      "question": "The Old Vic in South London is one of these, & you're allowed in",
-      "answer": "a theatre",
+      "question": "He didn't use sci-fi in 1961's \"Mother Night\", about an American playwright spying on the Nazis. He passed away in 2007. So it goes",
+      "answer": "Vonnegut",
       "is_daily_double": false,
-      "id": "215963"
+      "id": "478754"
     },
     {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "LOUISA MAY ALCOTT",
-      "point_value": 400,
-      "question": "(Sofia of the Clue crew presents from in front of Orchard House.) Orchard House, where Louisa's family lived from 1858 to 1877, was the setting for this 1868 classic",
-      "answer": "Little Women",
-      "is_daily_double": false,
-      "id": "215964"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "LOUISA MAY ALCOTT",
-      "point_value": 800,
-      "question": "Louisa sometimes brought in extra money by working as one of these, like Betsy Ross",
-      "answer": "a seamstress",
-      "is_daily_double": false,
-      "id": "215965"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "LOUISA MAY ALCOTT",
-      "point_value": 1200,
-      "question": "One friend of the Alcotts was this abolitionist for whom Louisa wrote a poem after he was hanged",
-      "answer": "John Brown",
-      "is_daily_double": false,
-      "id": "215966"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "LOUISA MAY ALCOTT",
-      "point_value": 1600,
-      "question": "This author of \"Walden\" was one of Louisa's mentors",
-      "answer": "Thoreau",
-      "is_daily_double": false,
-      "id": "215967"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "LOUISA MAY ALCOTT",
-      "point_value": 2000,
-      "question": "(Sofia of the Clue Crew presents.) Louisa's first book, \"Flower Fables\", was written for the daughter of this transcendental essayist & poet",
-      "answer": "Emerson",
-      "is_daily_double": false,
-      "id": "215968"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "PROFESSIONAL SPORTS",
-      "point_value": 400,
-      "question": "In 1970 this NHL trophy was replaced; the original was retired to the Hall of Fame",
-      "answer": "the Stanley Cup",
-      "is_daily_double": false,
-      "id": "215969"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "PROFESSIONAL SPORTS",
-      "point_value": 800,
-      "question": "In the names of NASCAR auto races this number follows Winston, Diehard & Daytona",
-      "answer": "500",
-      "is_daily_double": false,
-      "id": "215970"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "PROFESSIONAL SPORTS",
-      "point_value": 1200,
-      "question": "2 of this country's tennis stars are Flemish-speaking Kim Clijsters & French-speaking Justine Henin",
-      "answer": "Belgium",
-      "is_daily_double": false,
-      "id": "215971"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "PROFESSIONAL SPORTS",
-      "point_value": 1600,
-      "question": "Of the 3 races in thoroughbred horse racing's Triple Crown, this one is run first",
-      "answer": "the Kentucky Derby",
-      "is_daily_double": false,
-      "id": "215972"
-    },
-    {
-      "air_date": "2002-02-06",
-      "round": "2",
-      "category": "PROFESSIONAL SPORTS",
-      "point_value": 2000,
-      "question": "This Rams quarterback was selected MVP of Super Bowl XXXIV",
-      "answer": "Kurt Warner",
-      "is_daily_double": false,
-      "id": "215973"
-    },
-    {
-      "air_date": "2002-02-06",
+      "air_date": "2021-12-01",
       "round": "3",
-      "category": "CITIES",
+      "category": "PLANNED CITIES",
       "point_value": 0,
-      "question": "Founded in 1565, it is the oldest continually occupied European settlement in the continental United States",
-      "answer": "St. Augustine, Florida",
+      "question": "A recent immigrant, Lady Denman, wife of the governor-general, announced the name of this new national capital at a 1913 ceremony",
+      "answer": "Canberra, Australia",
       "is_daily_double": false,
-      "id": "215974"
+      "id": "478755"
     }
   ]
 }
