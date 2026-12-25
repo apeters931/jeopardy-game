@@ -1,616 +1,616 @@
 {
-  "id": "01e2f259faa70ba9",
-  "air_date": "2021-12-01",
+  "id": "00616cd80664a37f",
+  "air_date": "1994-07-13",
   "questions": [
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "HUNTER/GATHERER",
+      "category": "ART",
+      "point_value": 100,
+      "question": "Andrea del Castagno painted this biblical hero on a shield, with Goliath's severed head at his feet",
+      "answer": "David",
+      "is_daily_double": false,
+      "id": "117734"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "ART",
       "point_value": 200,
-      "question": "A rolling stone is said to do this, whether Spanish or peat",
-      "answer": "gather no moss",
+      "question": "Lion heads & ants are dominant images in this Spaniard's surrealistic \"Accommodations of Desire\"",
+      "answer": "(Salvador) Dalí",
       "is_daily_double": false,
-      "id": "478695"
+      "id": "117735"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "HUNTER/GATHERER",
+      "category": "ART",
+      "point_value": 300,
+      "question": "After 1880 this artist preferred to work in pastels, which gave his ballerinas a delicate look",
+      "answer": "(Edgar) Degas",
+      "is_daily_double": false,
+      "id": "117736"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "ART",
       "point_value": 400,
-      "question": "Later a crime novelist, Evan Hunter wrote the school-set novel titled \"The Blackboard\" this",
-      "answer": "Jungle",
+      "question": "His 1888 painting \"Vision after the Sermon\" depicts Breton women, not Tahitian ones",
+      "answer": "Gauguin",
       "is_daily_double": false,
-      "id": "478696"
+      "id": "117737"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "HUNTER/GATHERER",
-      "point_value": 600,
-      "question": "Hunter S. Thompson was the inspiration for the quirky character of Uncle Duke in this comic strip",
-      "answer": "Doonesbury",
+      "category": "ART",
+      "point_value": 500,
+      "question": "This Dutchman painted his famous \"Crows Over a Wheatfield\" in the last weeks before his 1890 suicide",
+      "answer": "van Gogh",
       "is_daily_double": false,
-      "id": "478697"
+      "id": "117738"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "HUNTER/GATHERER",
-      "point_value": 800,
-      "question": "The Gathering of Nations is this type of Native American assembly with a rhyming name",
-      "answer": "a powwow",
+      "category": "BLACK AMERICA",
+      "point_value": 100,
+      "question": "Her 1st novel, \"The Third Life of Grange Copeland\", was published 12 years before \"The Color Purple\"",
+      "answer": "(Alice) Walker",
       "is_daily_double": false,
-      "id": "478698"
+      "id": "117739"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "HUNTER/GATHERER",
-      "point_value": 1000,
-      "question": "During World War I Army General Hunter Liggett & his I corps prevailed at the battles of the Meuse & of this forest",
-      "answer": "the Argonne Forest",
-      "is_daily_double": false,
-      "id": "478699"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "PRONOUNCE IT THE WAY WE WANT",
+      "category": "BLACK AMERICA",
       "point_value": 200,
-      "question": "The third person singular of to do becomes this group of animals",
-      "answer": "does",
+      "question": "Countee Cullen's poetry made him one of the leaders of this Manhattan area's \"Renaissance\"",
+      "answer": "Harlem",
       "is_daily_double": false,
-      "id": "478700"
+      "id": "117740"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PRONOUNCE IT THE WAY WE WANT",
+      "category": "BLACK AMERICA",
+      "point_value": 300,
+      "question": "Booker T. Washington founded an institute in this city in 1881",
+      "answer": "Tuskegee (Alabama)",
+      "is_daily_double": false,
+      "id": "117741"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "BLACK AMERICA",
       "point_value": 400,
-      "question": "A way to describe a day with lots of gusty air currents becomes this adjective for a twisty road",
-      "answer": "windy",
+      "question": "He was freed in 1857, 2 months after the Supreme Court made its famous decision",
+      "answer": "Dred Scott",
       "is_daily_double": false,
-      "id": "478701"
+      "id": "117742"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PRONOUNCE IT THE WAY WE WANT",
-      "point_value": 600,
-      "question": "A European nationality becomes this shoe shine augmenter",
-      "answer": "polish",
+      "category": "BLACK AMERICA",
+      "point_value": 500,
+      "question": "In 1869 E. Bassett, the U.S.' 1st black diplomat, became minister to this country on Western Hispaniola",
+      "answer": "Haiti",
       "is_daily_double": false,
-      "id": "478702"
+      "id": "117743"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PRONOUNCE IT THE WAY WE WANT",
-      "point_value": 800,
-      "question": "A 2-syllable month becomes this majestic word",
-      "answer": "august",
+      "category": "FRUITS",
+      "point_value": 100,
+      "question": "Varieties of this fruit used in cooking are Rhode Island Greening, Stayman & Jonathan",
+      "answer": "apples",
       "is_daily_double": false,
-      "id": "478703"
+      "id": "117744"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PRONOUNCE IT THE WAY WE WANT",
-      "point_value": 1000,
-      "question": "A serve-yourself food place becomes this hard-hitting word",
-      "answer": "buffet",
-      "is_daily_double": false,
-      "id": "478704"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "PULITZER PRIZE WINNERS",
+      "category": "FRUITS",
       "point_value": 200,
-      "question": "Before Roger Ebert won the 1st Pulitzer for Movie Criticism, his paper-mate Ron Powers won the 1st as a critic of this medium",
-      "answer": "television",
+      "question": "The rind of this huge melon is sometimes pickled & used to make relish",
+      "answer": "watermelon",
       "is_daily_double": false,
-      "id": "478705"
+      "id": "117745"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PULITZER PRIZE WINNERS",
+      "category": "FRUITS",
+      "point_value": 300,
+      "question": "Varieties of this fruit, Vitis vinifera, include Early Muscat, Perlette & Emperor",
+      "answer": "grapes",
+      "is_daily_double": false,
+      "id": "117746"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "FRUITS",
       "point_value": 400,
-      "question": "Though these are traditionally unsigned, the Pulitzers usually name the recipient, like Buford Boone of the Tuscaloosa News",
-      "answer": "editorials",
+      "question": "The highest-quality orange juice comes from this variety of orange",
+      "answer": "a Valencia",
       "is_daily_double": false,
-      "id": "478706"
+      "id": "117747"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PULITZER PRIZE WINNERS",
-      "point_value": 600,
-      "question": "A 2021 prize went to the Star Tribune, based in this city, for reporting on its police force, focus of national attention",
-      "answer": "Minneapolis",
+      "category": "FRUITS",
+      "point_value": 500,
+      "question": "The Smyrna type of this fruit must be pollinated by a tiny wasp in order to mature",
+      "answer": "the fig",
       "is_daily_double": false,
-      "id": "478707"
+      "id": "117748"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PULITZER PRIZE WINNERS",
-      "point_value": 800,
-      "question": "Julia Keller won for her feature about the devastation of the town of Utica, Illinois in 10 seconds by one of these",
-      "answer": "a tornado",
+      "category": "MONTHS",
+      "point_value": 100,
+      "question": "In 1994 this month contained just 672 hours",
+      "answer": "February",
       "is_daily_double": false,
-      "id": "478708"
+      "id": "117749"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PULITZER PRIZE WINNERS",
-      "point_value": 1000,
-      "question": "Marjorie Kinnan Rawlings won for this beloved 1938 novel whose title refers to the age of a pet fawn",
-      "answer": "The Yearling",
-      "is_daily_double": false,
-      "id": "478709"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "PUTTING YOU THROUGH SOME HOOPS",
+      "category": "MONTHS",
       "point_value": 200,
-      "question": "In the 1980s \"A.D.\" was Adrian Dantley; now it's this Lakers superstar",
-      "answer": "Anthony Davis",
+      "question": "The English hawthorn blooms in this month in which you go gathering nuts",
+      "answer": "May",
       "is_daily_double": false,
-      "id": "478710"
+      "id": "117750"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PUTTING YOU THROUGH SOME HOOPS",
+      "category": "MONTHS",
+      "point_value": 300,
+      "question": "In Spanish it's Enero",
+      "answer": "January",
+      "is_daily_double": false,
+      "id": "117751"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "MONTHS",
       "point_value": 400,
-      "question": "Before a 2008 move, this NBA team was known as the SuperSonics",
-      "answer": "the Oklahoma City Thunder",
+      "question": "James Russell Lowell asked, \"And what is so rare as a day in\" this month, \"then if ever, come perfect days\"",
+      "answer": "June",
       "is_daily_double": false,
-      "id": "478711"
+      "id": "117752"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "PUTTING YOU THROUGH SOME HOOPS",
-      "point_value": 600,
-      "question": "In this type of defense, a player guards an area of the court, not a particular opposing player",
-      "answer": "zone",
-      "is_daily_double": false,
-      "id": "478712"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "PUTTING YOU THROUGH SOME HOOPS",
-      "point_value": 800,
-      "question": "From 1985 to 2003 Hall of Famers John Stockton & Karl Malone made music together on this team",
-      "answer": "the Utah Jazz",
-      "is_daily_double": false,
-      "id": "478713"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "PUTTING YOU THROUGH SOME HOOPS",
-      "point_value": 1000,
-      "question": "He went from the Warriors to the Nets & in 2021 became the top scorer in U.S. Olympic men's basketball history",
-      "answer": "Durant",
-      "is_daily_double": false,
-      "id": "478714"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "THE COMPANY'S PRODUCT",
-      "point_value": 200,
-      "question": "Its 57 sauce will \"add zest to chicken\", if zest is your thing",
-      "answer": "Heinz",
-      "is_daily_double": false,
-      "id": "478715"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "THE COMPANY'S PRODUCT",
-      "point_value": 400,
-      "question": "This & this has skincare in the game with Neutrogena Bright Boost",
-      "answer": "Johnson & Johnson",
-      "is_daily_double": false,
-      "id": "478716"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "THE COMPANY'S PRODUCT",
-      "point_value": 600,
-      "question": "This & this gets into hair-y situations with Don't Blow It, a cream for air-dried styles",
-      "answer": "Bumble and bumble.",
-      "is_daily_double": false,
-      "id": "478717"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "THE COMPANY'S PRODUCT",
-      "point_value": 800,
-      "question": "This brand gets its kicks with Chuck Taylor All Star shoes",
-      "answer": "Converse",
-      "is_daily_double": false,
-      "id": "478718"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "THE COMPANY'S PRODUCT",
-      "point_value": 1000,
-      "question": "It rocks out with the Tom Morello Stratocaster",
-      "answer": "Fender",
-      "is_daily_double": false,
-      "id": "478719"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "THE MID-ATLANTIC STATES",
-      "point_value": 200,
-      "question": "Delaware Bay once teemed with these shellfish & New Jersey's state tall ship was a schooner built to harvest them",
-      "answer": "oysters",
-      "is_daily_double": false,
-      "id": "478720"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "THE MID-ATLANTIC STATES",
-      "point_value": 400,
-      "question": "Alphabetically, it's New York's first county, followed by Allegany & Bronx",
-      "answer": "Albany",
-      "is_daily_double": false,
-      "id": "478721"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "THE MID-ATLANTIC STATES",
-      "point_value": 600,
-      "question": "Horse-drawn buggies are not uncommon on the roads of this county on Pennsylvania's southern border",
-      "answer": "Lancaster",
-      "is_daily_double": false,
-      "id": "478722"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "1",
-      "category": "THE MID-ATLANTIC STATES",
-      "point_value": 800,
-      "question": "Mid-Atlantic city where you'll find the crypt of John Paul Jones",
-      "answer": "Annapolis",
+      "category": "MONTHS",
+      "point_value": 500,
+      "question": "It's the first month of the year named for a real person",
+      "answer": "July",
       "is_daily_double": true,
-      "id": "478723"
+      "id": "117753"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "1",
-      "category": "THE MID-ATLANTIC STATES",
+      "category": "PREGNANCY & CHILD CARE",
+      "point_value": 100,
+      "question": "Natural childbirth refers to giving birth without the use of these",
+      "answer": "anesthetics",
+      "is_daily_double": false,
+      "id": "117754"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "PREGNANCY & CHILD CARE",
+      "point_value": 200,
+      "question": "This runs from the navel of the fetus to the inner surface of the placenta",
+      "answer": "the umbilical cord",
+      "is_daily_double": false,
+      "id": "117755"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "PREGNANCY & CHILD CARE",
+      "point_value": 300,
+      "question": "The point when the mother is able to feel the fetus do this is called quickening",
+      "answer": "to move",
+      "is_daily_double": false,
+      "id": "117756"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "PREGNANCY & CHILD CARE",
+      "point_value": 400,
+      "question": "Erythroblastosis fetalis can occur if a mother who is negative in this blood factor has a positive baby",
+      "answer": "the Rh factor",
+      "is_daily_double": false,
+      "id": "117757"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "PREGNANCY & CHILD CARE",
+      "point_value": 500,
+      "question": "You'll find a baby's fontanel on this body part",
+      "answer": "the (top of the) head",
+      "is_daily_double": false,
+      "id": "117758"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "THE MOVIES",
+      "point_value": 100,
+      "question": "In this film Bogart said, \"The problems of the world are not in my department. I'm a saloon keeper\"",
+      "answer": "Casablanca",
+      "is_daily_double": false,
+      "id": "117759"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "THE MOVIES",
+      "point_value": 200,
+      "question": "This actor won his first Oscar for playing the young Vito Corleone in \"The Godfather, Part II\"",
+      "answer": "Robert De Niro",
+      "is_daily_double": false,
+      "id": "117760"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "THE MOVIES",
+      "point_value": 300,
+      "question": "Part II of this Michael J. Fox film series was nominated for a 1989 Visual Effects Oscar",
+      "answer": "Back to the Future",
+      "is_daily_double": false,
+      "id": "117761"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "THE MOVIES",
+      "point_value": 400,
+      "question": "Director David Lean's last film was this epic based on an E.M. Forster novel",
+      "answer": "A Passage to India",
+      "is_daily_double": false,
+      "id": "117762"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "1",
+      "category": "THE MOVIES",
+      "point_value": 500,
+      "question": "This 1961 western starring Marlon Brando & Karl Malden is the only feature directed by Brando",
+      "answer": "One-Eyed Jacks",
+      "is_daily_double": false,
+      "id": "117763"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "AMERICAN HISTORY",
+      "point_value": 200,
+      "question": "In 1835 Osceola, a leader of this tribe, began attacks protesting forced removal from Florida",
+      "answer": "the Seminole tribe",
+      "is_daily_double": false,
+      "id": "117764"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "AMERICAN HISTORY",
+      "point_value": 400,
+      "question": "From 1781 to 1789, this document was the law of the land",
+      "answer": "the Articles of Confederation",
+      "is_daily_double": false,
+      "id": "117765"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "AMERICAN HISTORY",
+      "point_value": 600,
+      "question": "In the 1860 presidential election, this Illinois Democrat won just 12 electoral votes",
+      "answer": "(Stephen) Douglas",
+      "is_daily_double": false,
+      "id": "117766"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "AMERICAN HISTORY",
+      "point_value": 800,
+      "question": "James K. Polk won the 1844 presidential election over this \"Great Compromiser\", the Whig candidate",
+      "answer": "Henry Clay",
+      "is_daily_double": false,
+      "id": "117767"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "AMERICAN HISTORY",
       "point_value": 1000,
-      "question": "Bordering similar communities in Ontario & Quebec, New York's St. Regis Reservation is home to this tribe",
-      "answer": "the Mohawk",
-      "is_daily_double": false,
-      "id": "478724"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "AT HOME ON TV",
-      "point_value": 400,
-      "question": "The Simpsons live on Evergreen Terrace in this city (state not specified)",
-      "answer": "Springfield",
-      "is_daily_double": false,
-      "id": "478725"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "AT HOME ON TV",
-      "point_value": 800,
-      "question": "He lives under the sea at 124 Conch Street",
-      "answer": "SpongeBob",
-      "is_daily_double": false,
-      "id": "478726"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "AT HOME ON TV",
-      "point_value": 1200,
-      "question": "This \"Sex & the City\" heroine gave her address as 245 E. 73rd Street",
-      "answer": "Carrie Bradshaw",
-      "is_daily_double": false,
-      "id": "478727"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "AT HOME ON TV",
-      "point_value": 1600,
-      "question": "This family resided in the Skypad Apartments in Orbit City",
-      "answer": "the Jetsons",
-      "is_daily_double": false,
-      "id": "478728"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "AT HOME ON TV",
-      "point_value": 2000,
-      "question": "The first \"Stranger Things\" Lego set was of this family's home",
-      "answer": "the Byers family",
-      "is_daily_double": false,
-      "id": "478729"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "BACKWARDS & FORWARDS",
-      "point_value": 400,
-      "question": "A spool of film & to gaze in a lascivious fashion",
-      "answer": "reel & leer",
-      "is_daily_double": false,
-      "id": "478730"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "BACKWARDS & FORWARDS",
-      "point_value": 800,
-      "question": "Villainous & not lip-synched",
-      "answer": "evil & live",
-      "is_daily_double": false,
-      "id": "478731"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "BACKWARDS & FORWARDS",
-      "point_value": 1200,
-      "question": "A distinctive sharp taste & a tiny fly",
-      "answer": "tang & gnat",
-      "is_daily_double": false,
-      "id": "478732"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "BACKWARDS & FORWARDS",
-      "point_value": 1600,
-      "question": "A large instrument you blow into & to border or touch",
-      "answer": "tuba & abut",
-      "is_daily_double": false,
-      "id": "478733"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "BACKWARDS & FORWARDS",
-      "point_value": 2000,
-      "question": "Interlacings of strings & a slangy word for one share in a company",
-      "answer": "knots & stonk",
-      "is_daily_double": false,
-      "id": "478734"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "EUROPEAN HISTORY",
-      "point_value": 400,
-      "question": "After 36 years, this military alliance that was behind the iron curtain was officially dissolved on July 1, 1991",
-      "answer": "the Warsaw Pact",
-      "is_daily_double": false,
-      "id": "478735"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "EUROPEAN HISTORY",
-      "point_value": 800,
-      "question": "Signed in this small northwest nation in 1985, the Schengen Agreement covers the free movement of peoples through the European Union",
-      "answer": "Luxembourg",
-      "is_daily_double": false,
-      "id": "478736"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "EUROPEAN HISTORY",
-      "point_value": 1200,
-      "question": "He fought both the Spanish Christians & the Moors before conquering Muslim Valencia in 1094",
-      "answer": "El Cid",
+      "question": "In 1889 this Ohio congressman & future U.S president was selected to chair the Ways & Means Committee",
+      "answer": "President McKinley",
       "is_daily_double": true,
-      "id": "478737"
+      "id": "117768"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "EUROPEAN HISTORY",
-      "point_value": 1600,
-      "question": "Living comfortably in Nice in the 1840s, he could not resist joining the then-unlikely movement to make Italy one country",
-      "answer": "Garibaldi",
+      "category": "ETIQUETTE",
+      "point_value": 200,
+      "question": "After dining in a restaurant, you may ask for one of these containers even if you don't own a pet",
+      "answer": "a doggy bag",
       "is_daily_double": false,
-      "id": "478738"
+      "id": "117769"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "EUROPEAN HISTORY",
-      "point_value": 2000,
-      "question": "This Dutch humanist wrote, \"In Praise of Folly\" in part to critique the church but stopped short of signing on to the Reformation",
-      "answer": "Erasmus",
-      "is_daily_double": false,
-      "id": "478739"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "SNAKES & RIVERS",
+      "category": "ETIQUETTE",
       "point_value": 400,
-      "question": "In the mood for some snake charming? Visit Varanasi, along the banks of this river",
-      "answer": "the Ganges",
+      "question": "Of a skycap, a flight attendant or a pilot, the only one you're expected to tip",
+      "answer": "a skycap",
       "is_daily_double": false,
-      "id": "478740"
+      "id": "117770"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "SNAKES & RIVERS",
+      "category": "ETIQUETTE",
+      "point_value": 600,
+      "question": "At an elaborate formal dinner, the fish course precedes this course that consists of heavier fare",
+      "answer": "meat (main course, entree)",
+      "is_daily_double": false,
+      "id": "117771"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "ETIQUETTE",
       "point_value": 800,
-      "question": "Residents of Memphis had to watch out for water moccasins when this river flooded in 2011",
-      "answer": "the Mississippi",
+      "question": "The traditional gifts for a 35th wedding anniversary are coral & this green gemstone popular in Asia",
+      "answer": "jade",
       "is_daily_double": false,
-      "id": "478741"
+      "id": "117772"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "SNAKES & RIVERS",
-      "point_value": 1200,
-      "question": "Ranging to 20 feet or more in length, the African rock species of this can be found on the banks of the Nile",
-      "answer": "python",
+      "category": "ETIQUETTE",
+      "point_value": 1000,
+      "question": "This kind of Roman Catholic dignitary should be addressed as \"Your Eminence\"",
+      "answer": "a cardinal",
       "is_daily_double": false,
-      "id": "478742"
+      "id": "117773"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "SNAKES & RIVERS",
-      "point_value": 1600,
-      "question": "Take a cruise down the Amazon & you might see this, the world's heaviest snake",
-      "answer": "an anaconda",
+      "category": "MUSIC APPRECIATION",
+      "point_value": 200,
+      "question": "Pianola is a trademark name for this kind of piano",
+      "answer": "a player piano",
       "is_daily_double": false,
-      "id": "478743"
+      "id": "117774"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "SNAKES & RIVERS",
-      "point_value": 2000,
-      "question": "If you're touring the Niger River Delta, watch out for the green species of this deadly snake",
-      "answer": "mamba",
-      "is_daily_double": false,
-      "id": "478744"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "WEIGHTS & MEASURES",
+      "category": "MUSIC APPRECIATION",
       "point_value": 400,
-      "question": "In cooking, one-eighth of a teaspoon is a dash & half a dash is this smaller amount",
-      "answer": "a pinch",
+      "question": "In contrast to a serenade, an aubade is meant to be played at this time of day",
+      "answer": "the morning",
       "is_daily_double": false,
-      "id": "478745"
+      "id": "117775"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "WEIGHTS & MEASURES",
+      "category": "MUSIC APPRECIATION",
+      "point_value": 600,
+      "question": "Legend says that Haydn's Symphony No. 85 in B flat is nicknamed \"The Queen\" because this French queen liked it",
+      "answer": "Marie Antoinette",
+      "is_daily_double": false,
+      "id": "117776"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "MUSIC APPRECIATION",
       "point_value": 800,
-      "question": "In 1931 a record 250 million bushel crop of this was reaped in Kansas; that's 15 billion pounds!",
-      "answer": "wheat",
+      "question": "This composers \"Hunt Quartet\", K. 458, is so named because its opening sounds like hunting horns",
+      "answer": "Mozart",
       "is_daily_double": false,
-      "id": "478746"
+      "id": "117777"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "WEIGHTS & MEASURES",
-      "point_value": 1200,
-      "question": "It's the total weight that a plane or spacecraft carries; some astronauts were \"specialists\" of it",
-      "answer": "payload",
+      "category": "MUSIC APPRECIATION",
+      "point_value": 1000,
+      "question": "This \"Amahl and the Night Visitors\" composer wrote the opera \"Goya\" for Placido Domingo",
+      "answer": "(Gian Carlo) Menotti",
       "is_daily_double": false,
-      "id": "478747"
+      "id": "117778"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "WEIGHTS & MEASURES",
-      "point_value": 1600,
-      "question": "A butt, for instance of Malmsey, is equal to 2 hogsheads, which in turn is equal to 126 of these",
-      "answer": "gallons",
+      "category": "ORGANIZED LABOR",
+      "point_value": 200,
+      "question": "In 1993 his administration lifted President Reagan's ban on hiring members of PATCO",
+      "answer": "Clinton",
       "is_daily_double": false,
-      "id": "478748"
+      "id": "117779"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "WEIGHTS & MEASURES",
-      "point_value": 2000,
-      "question": "In Great Britain, body weight is often reckoned in stones, with one stone equal to this many pounds",
-      "answer": "14",
-      "is_daily_double": false,
-      "id": "478749"
-    },
-    {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "WRITERS, WITH STYLE",
+      "category": "ORGANIZED LABOR",
       "point_value": 400,
-      "question": "& All the rooblicks & yooblicks / Ev'ry 'blick alive / Knew he wrote \"Your Job in Germany\" / Frank Capra directed! / In 1945!",
-      "answer": "(Dr.) Seuss",
+      "question": "The National Farm Workers Association he founded in 1962 later merged to form the United Farm Workers",
+      "answer": "(César) Chávez",
       "is_daily_double": false,
-      "id": "478750"
+      "id": "117780"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "WRITERS, WITH STYLE",
+      "category": "ORGANIZED LABOR",
+      "point_value": 600,
+      "question": "The Labor-Management Relations Act of 1947 is better known by the names of these 2 legislators",
+      "answer": "the Taft-Hartley Act",
+      "is_daily_double": false,
+      "id": "117781"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "ORGANIZED LABOR",
       "point_value": 800,
-      "question": "Was I nervous?—true!—nervous, yes, waiting, wondering, if it was known that he wrote \"The Premature Burial\" in 1844? or was I mad?",
-      "answer": "Poe",
+      "question": "In 1924 William Green succeeded Samuel Gompers as president of this organization",
+      "answer": "the AFL (American Federation of Labor)",
       "is_daily_double": false,
-      "id": "478751"
+      "id": "117782"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "WRITERS, WITH STYLE",
-      "point_value": 1200,
-      "question": "& They asked if I'd say his 1901 \"Day of the Rabblement\" essay went after the Irish literary theatre & yes I said yes I will yes",
-      "answer": "James Joyce",
+      "category": "ORGANIZED LABOR",
+      "point_value": 1000,
+      "question": "Walter Reuther became president of this union in 1946",
+      "answer": "the UAW (United Auto Workers)",
       "is_daily_double": false,
-      "id": "478752"
+      "id": "117783"
     },
     {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "2",
-      "category": "WRITERS, WITH STYLE",
-      "point_value": 1600,
-      "question": "Heere bigynneth owr joorny onn his \"Summoner's Tale\", a titl mayde moderne, as he speld it \"Somonours\"",
-      "answer": "Chaucer",
+      "category": "PLAY CHARACTERS",
+      "point_value": 200,
+      "question": "In the epilogue to \"Pygmalion\", she marries Frederick Eynsford Hill",
+      "answer": "Eliza Doolittle",
+      "is_daily_double": false,
+      "id": "117784"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "PLAY CHARACTERS",
+      "point_value": 400,
+      "question": "Henry Drummond, the defense attorney in \"Inherit the Wind\", was modeled on this real-life lawyer",
+      "answer": "(Clarence) Darrow",
+      "is_daily_double": false,
+      "id": "117785"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "PLAY CHARACTERS",
+      "point_value": 600,
+      "question": "In the final of \"A Streetcar Named Desire\", a doctor from a state institution leads her away",
+      "answer": "Blanche DuBois",
+      "is_daily_double": false,
+      "id": "117786"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "PLAY CHARACTERS",
+      "point_value": 800,
+      "question": "In Wendy Wasserstein's play, it's the maiden name of sisters Sara, Gorgeous & Pfeni",
+      "answer": "Rosensweig",
+      "is_daily_double": false,
+      "id": "117787"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "PLAY CHARACTERS",
+      "point_value": 1000,
+      "question": "He's \"Harvey\"s human companion",
+      "answer": "Elwood P. Dowd",
+      "is_daily_double": false,
+      "id": "117788"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "WORLD CAPITALS",
+      "point_value": 200,
+      "question": "The people of this city are called Muscovites",
+      "answer": "Moscow",
+      "is_daily_double": false,
+      "id": "117789"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "WORLD CAPITALS",
+      "point_value": 400,
+      "question": "Tusenfryd, whose name means \"a thousand delights\", is an amusement park in this Norwegian city",
+      "answer": "Oslo",
+      "is_daily_double": false,
+      "id": "117790"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "WORLD CAPITALS",
+      "point_value": 600,
+      "question": "Rideau Hall, the official residence of Canada's governor-general, is in this city",
+      "answer": "Ottawa",
+      "is_daily_double": false,
+      "id": "117791"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "WORLD CAPITALS",
+      "point_value": 800,
+      "question": "The Dominion Museum is one of this New Zealand city's most notable attractions",
+      "answer": "Wellington",
+      "is_daily_double": false,
+      "id": "117792"
+    },
+    {
+      "air_date": "1994-07-13",
+      "round": "2",
+      "category": "WORLD CAPITALS",
+      "point_value": 1000,
+      "question": "When King Hussein was born in this city in 1935, it was the capital of Transjordan",
+      "answer": "Amman",
       "is_daily_double": true,
-      "id": "478753"
+      "id": "117793"
     },
     {
-      "air_date": "2021-12-01",
-      "round": "2",
-      "category": "WRITERS, WITH STYLE",
-      "point_value": 2000,
-      "question": "He didn't use sci-fi in 1961's \"Mother Night\", about an American playwright spying on the Nazis. He passed away in 2007. So it goes",
-      "answer": "Vonnegut",
-      "is_daily_double": false,
-      "id": "478754"
-    },
-    {
-      "air_date": "2021-12-01",
+      "air_date": "1994-07-13",
       "round": "3",
-      "category": "PLANNED CITIES",
+      "category": "SENATORS",
       "point_value": 0,
-      "question": "A recent immigrant, Lady Denman, wife of the governor-general, announced the name of this new national capital at a 1913 ceremony",
-      "answer": "Canberra, Australia",
+      "question": "As a child in 1938, this current senator cut the ribbon opening London's Children's Zoo",
+      "answer": "(Edward) Ted Kennedy",
       "is_daily_double": false,
-      "id": "478755"
+      "id": "117794"
     }
   ]
 }
