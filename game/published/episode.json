@@ -1,596 +1,576 @@
 {
-  "id": "dffc17799fe70804",
-  "air_date": "1990-10-09",
+  "id": "2b12dc61ff797cc4",
+  "air_date": "1997-10-07",
   "questions": [
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "COOKING",
+      "category": "BODIES OF WATER",
       "point_value": 100,
-      "question": "Sauce Robert is made with onions, white wine & this; you can use the Dijon type if you prefer",
-      "answer": "mustard",
+      "question": "This Canadian province's largest lake is Lake Mistassini, about 350 miles north of Montreal",
+      "answer": "Quebec",
       "is_daily_double": false,
-      "id": "67558"
+      "id": "159285"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "COOKING",
+      "category": "BODIES OF WATER",
       "point_value": 200,
-      "question": "Chicken breasts are rolled up with butter then breaded & fried to make this dish named for a Ukrainian city",
-      "answer": "chicken Kiev",
+      "question": "Namibia's coastline is provided by this body of water",
+      "answer": "Atlantic Ocean",
       "is_daily_double": false,
-      "id": "67559"
+      "id": "159286"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "COOKING",
+      "category": "BODIES OF WATER",
       "point_value": 300,
-      "question": "Gamblers might like this oyster dish made with green onions or shallots & bacon",
-      "answer": "oysters casino",
+      "question": "An agricultural area through which this Scottish river flows is the home of a breed of horse",
+      "answer": "Clyde",
       "is_daily_double": false,
-      "id": "67560"
+      "id": "159287"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "COOKING",
+      "category": "BODIES OF WATER",
       "point_value": 400,
-      "question": "Some folks don't add a potent potable to Welsh rarebit but many chefs add this one",
-      "answer": "beer",
+      "question": "This river rises in the Black Forest & flows easterly about 1,770 miles, where it empties into the Black Sea",
+      "answer": "Rhine",
       "is_daily_double": false,
-      "id": "67561"
+      "id": "159288"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "COOKING",
+      "category": "BODIES OF WATER",
       "point_value": 500,
-      "question": "This dwelling pudding is traditionally served with a sweet sauce",
-      "answer": "cottage pudding",
+      "question": "The Ucayali & Maranon rivers converge near Nauta, Peru, forming this river",
+      "answer": "Amazon",
       "is_daily_double": false,
-      "id": "67562"
+      "id": "159289"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "NEW TESTAMENT",
+      "category": "ENDS IN \"ETTE\"",
       "point_value": 100,
-      "question": "Though born in Bethlehem, Jesus was raised about 70 miles north from there in this city",
-      "answer": "Nazareth",
+      "question": "Audio player that came between reel-to-reel & CD",
+      "answer": "cassette",
       "is_daily_double": false,
-      "id": "67563"
+      "id": "159290"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "NEW TESTAMENT",
+      "category": "ENDS IN \"ETTE\"",
       "point_value": 200,
-      "question": "Mark reports the 4,000 were fed on 7 loaves of bread & a few small ones of these",
-      "answer": "fishes",
+      "question": "Don't ever play the \"Russian\" version of this casino game",
+      "answer": "Russian Roulette",
       "is_daily_double": false,
-      "id": "67564"
+      "id": "159291"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "NEW TESTAMENT",
-      "point_value": 300,
-      "question": "In Acts 2:4 the people filled with the Holy Ghost began to do this",
-      "answer": "speak in tongues",
-      "is_daily_double": false,
-      "id": "67565"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "1",
-      "category": "NEW TESTAMENT",
+      "category": "ENDS IN \"ETTE\"",
       "point_value": 400,
-      "question": "On his way to Jerusalem Jesus cursed one of these trees that had no fruit on it",
-      "answer": "a fig tree",
+      "question": "Howdy Doody was one of these, so you had to pull the right strings to get him to do something",
+      "answer": "marionette",
       "is_daily_double": false,
-      "id": "67566"
+      "id": "159292"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "NEW TESTAMENT",
+      "category": "ENDS IN \"ETTE\"",
       "point_value": 500,
-      "question": "It's to whom Jesus said \"Man shall not live by bread alone but by every word of God\"",
-      "answer": "satan",
+      "question": "Last name of acting sisters Rosanna & Patricia, & grandpa Cliff",
+      "answer": "Arquette",
       "is_daily_double": false,
-      "id": "67567"
+      "id": "159293"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "SCIENCE",
+      "category": "FAMOUS 17th CENTURY NAMES",
       "point_value": 100,
-      "question": "Term for the sound produced by the expansion of air that's been heated by lightning",
-      "answer": "thunder",
+      "question": "Jan Vermeer, who made only about 40 of these in his life, gave 2 to a baker in exchange for credit",
+      "answer": "paintings",
       "is_daily_double": false,
-      "id": "67568"
+      "id": "159294"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "SCIENCE",
-      "point_value": 300,
-      "question": "A biological process taking place in the body is called in vivo; in glass it's called this",
-      "answer": "in vitro",
-      "is_daily_double": false,
-      "id": "67569"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "1",
-      "category": "SCIENCE",
-      "point_value": 400,
-      "question": "These 1-celled fungi feed on sugar & convert it into CO",
-      "answer": "yeast",
-      "is_daily_double": false,
-      "id": "67570"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "1",
-      "category": "SPORTS",
-      "point_value": 100,
-      "question": "This sport was derived from a soccer game played at the British school for which it was named",
-      "answer": "rugby",
-      "is_daily_double": false,
-      "id": "67571"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "1",
-      "category": "SPORTS",
+      "category": "FAMOUS 17th CENTURY NAMES",
       "point_value": 200,
-      "question": "Swimming champ Dawn Fraser, Shane Gould & Tracey Wickham all hail from this country",
-      "answer": "Australia",
+      "question": "On Jaunuary 1, 1660 this Englishman began his diaries in shorthand; he stopped 9 years later",
+      "answer": "(Samuel) Pepys",
       "is_daily_double": false,
-      "id": "67572"
+      "id": "159295"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "SPORTS",
+      "category": "FAMOUS 17th CENTURY NAMES",
       "point_value": 300,
-      "question": "In 1984 Walter Payton broke this Cleveland Browns' NFL record for total yards rushing",
-      "answer": "Jim Brown",
+      "question": "Real playwright who wrote \"The Imaginary Invalid\"",
+      "answer": "Molière",
       "is_daily_double": false,
-      "id": "67573"
+      "id": "159296"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "SPORTS",
+      "category": "FAMOUS 17th CENTURY NAMES",
       "point_value": 400,
-      "question": "While with this team in 1975 Fred Lynn became the only rookie to win the MVP award",
-      "answer": "the Boston Red Sox",
+      "question": "This Dutch explorer discovered & named Van Diemen's Land, an island now named for him",
+      "answer": "Abel Tasman",
       "is_daily_double": false,
-      "id": "67574"
+      "id": "159297"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "SPORTS",
-      "point_value": 500,
-      "question": "With career earnings over $6 million Tom Kite has been this sport's all-time money winner since 1989",
-      "answer": "golf",
-      "is_daily_double": false,
-      "id": "67575"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "1",
-      "category": "STARTS WITH \"B\"",
+      "category": "JUST US CHICKENS",
       "point_value": 100,
-      "question": "Add one letter to this vehicle & you get a kiss",
-      "answer": "a bus",
+      "question": "The name of this enclosure where chickens are confined comes from a middle English word for \"basket\"",
+      "answer": "coop",
       "is_daily_double": false,
-      "id": "67576"
+      "id": "159298"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "STARTS WITH \"B\"",
+      "category": "JUST US CHICKENS",
       "point_value": 200,
-      "question": "In England it's a yeoman of the royal guard whether or not he relishes rump roast",
-      "answer": "a Beefeater",
+      "question": "New Hampshires & Rhode Island reds usually produce eggs of this color",
+      "answer": "brown",
       "is_daily_double": false,
-      "id": "67577"
+      "id": "159299"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "STARTS WITH \"B\"",
+      "category": "JUST US CHICKENS",
       "point_value": 300,
-      "question": "Leon Bismark Beiderbecke nickname",
-      "answer": "\"Bix\"",
+      "question": "Chickens are often given grit to replenish the supply of stones in this digestive organ",
+      "answer": "gizzard",
       "is_daily_double": false,
-      "id": "67578"
+      "id": "159300"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "STARTS WITH \"B\"",
+      "category": "JUST US CHICKENS",
       "point_value": 400,
-      "question": "This name for a type of food poisoning comes from a Latin word for \"sausage\"",
-      "answer": "botulism",
+      "question": "This term is used to refer to a miniature member of a standard chicken breed",
+      "answer": "bantam",
       "is_daily_double": false,
-      "id": "67579"
+      "id": "159301"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "STARTS WITH \"B\"",
+      "category": "JUST US CHICKENS",
       "point_value": 500,
-      "question": "The 2 South American countries that fit the category; they also border each other",
-      "answer": "Bolivia & Brazil",
+      "question": "Tyson Foods could tell you that this state leads the USA in broiler production",
+      "answer": "Arkansas",
       "is_daily_double": false,
-      "id": "67580"
+      "id": "159302"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "TV TRIVIA",
+      "category": "SLOGANS",
       "point_value": 100,
-      "question": "This NBC sitcom was ranked the No. 1 program of the year 4 times in the 1980s, the most of any series",
-      "answer": "The Cosby Show",
+      "question": "\"The milk chocolate melts in your mouth—not in your hand\"",
+      "answer": "M&M's",
       "is_daily_double": false,
-      "id": "67581"
+      "id": "159303"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "TV TRIVIA",
+      "category": "SLOGANS",
       "point_value": 200,
-      "question": "In TV's \"Newhart\" Dick & Joanna Loudon ran this 215-year-old inn",
-      "answer": "the Stratford Inn",
+      "question": "\"Quality is job one\"",
+      "answer": "Ford",
       "is_daily_double": false,
-      "id": "67582"
+      "id": "159304"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "TV TRIVIA",
+      "category": "SLOGANS",
       "point_value": 300,
-      "question": "It's Dr. Jason Seaver's medical specialty on \"Growing Pains\"",
-      "answer": "psychiatry",
+      "question": "\"Be all that you can be\"",
+      "answer": "The Army",
       "is_daily_double": false,
-      "id": "67583"
+      "id": "159305"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "TV TRIVIA",
+      "category": "SLOGANS",
       "point_value": 400,
-      "question": "In the 1960s TV series \"He & She\" the titles roles were played by Richard Benjamin & this woman, his wife",
-      "answer": "Paula Prentiss",
+      "question": "\"Life is not a spectator sport\"",
+      "answer": "Reebok",
       "is_daily_double": false,
-      "id": "67584"
+      "id": "159306"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "1",
-      "category": "TV TRIVIA",
+      "category": "SLOGANS",
       "point_value": 500,
-      "question": "Garry Moore & Steve Allen hosted this, second to \"What's My Line?\" as TV's longest-running primetime game show",
-      "answer": "I've Got a Secret",
+      "question": "\"A mind is a terrible thing to waste\"",
+      "answer": "United Negro College Fund",
       "is_daily_double": false,
-      "id": "67585"
+      "id": "159307"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
+      "round": "1",
+      "category": "THE FALL CLASSIC",
+      "point_value": 100,
+      "question": "In 1932 he pointed to the stands & hit the ball there—or maybe he just gestured at the Cubs' bench",
+      "answer": "Babe Ruth",
+      "is_daily_double": false,
+      "id": "159308"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "1",
+      "category": "THE FALL CLASSIC",
+      "point_value": 200,
+      "question": "The 1989 \"Bay Bridge Series\" between these 2 teams sadly became the \"Earthquake Series\"",
+      "answer": "Oakland A's & San Francisco Giants",
+      "is_daily_double": false,
+      "id": "159309"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "1",
+      "category": "THE FALL CLASSIC",
+      "point_value": 300,
+      "question": "This team's Pat Borders was the series MVP in 1992 as the championship crossed the border",
+      "answer": "Toronto Blue Jays",
+      "is_daily_double": false,
+      "id": "159310"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "1",
+      "category": "THE FALL CLASSIC",
+      "point_value": 400,
+      "question": "Career .242 hitter Ron Swoboda hit .400 & made an amazin' catch in this team's 1969 Series win",
+      "answer": "New York Mets",
+      "is_daily_double": false,
+      "id": "159311"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "1",
+      "category": "THE FALL CLASSIC",
+      "point_value": 500,
+      "question": "In Game 2 of the 1956 series, he was gone in the second inning; in game 5, he was perfect",
+      "answer": "Don Larsen",
+      "is_daily_double": false,
+      "id": "159312"
+    },
+    {
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "COLORS",
+      "category": "AMERICAN LITERATURE",
       "point_value": 200,
-      "question": "Sanguine, a tincture used in heraldry, is a shade of this color",
-      "answer": "red",
+      "question": "Novel in which Hawthorne wrote, \"On the breast of her gown, in fine red cloth,...appeared the letter A\"",
+      "answer": "The Scarlet Letter",
       "is_daily_double": false,
-      "id": "67586"
+      "id": "159313"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "COLORS",
+      "category": "AMERICAN LITERATURE",
       "point_value": 400,
-      "question": "The eyes of a great horned owl are this color",
-      "answer": "yellow",
+      "question": "This vice president is the title character of a 1973 novel by Gore Vidal",
+      "answer": "Aaron Burr",
       "is_daily_double": false,
-      "id": "67587"
+      "id": "159314"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "COLORS",
+      "category": "AMERICAN LITERATURE",
       "point_value": 600,
-      "question": "The inky secretion of a cuttlefish or a brownish pigment made from it",
-      "answer": "sepia",
+      "question": "He won a 1951 Pulitzer for his \"Complete Poems\" & one in 1940 for \"Abraham Lincoln: The War Years\"",
+      "answer": "(Carl) Sandburg",
       "is_daily_double": false,
-      "id": "67588"
+      "id": "159315"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "COLORS",
+      "category": "AMERICAN LITERATURE",
       "point_value": 800,
-      "question": "One of June's birthstones, it can describe a shade of pink or gray",
-      "answer": "pearl",
+      "question": "When featured on \"Oprah\", her 1977 novel \"Song of Solomon\" returned to the bestseller list in 1996",
+      "answer": "Toni Morrison",
       "is_daily_double": false,
-      "id": "67589"
+      "id": "159316"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "COLORS",
+      "category": "AMERICAN LITERATURE",
       "point_value": 1000,
-      "question": "This brownish-orange color is named for the Venetian artist who used it in his paintings",
-      "answer": "titian",
+      "question": "Francis Phelan an ex-baseball player, is the main character in this author's \"Ironweed\"",
+      "answer": "William Kennedy",
       "is_daily_double": false,
-      "id": "67590"
+      "id": "159317"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "FEATHERED FRIENDS",
+      "category": "BLASTS FROM THE PAST",
       "point_value": 200,
-      "question": "Among living birds only this species can weigh over 300 pounds",
-      "answer": "an ostrich",
+      "question": "Havana Harbor February 15, 1898",
+      "answer": "the blowing up of the Maine",
       "is_daily_double": false,
-      "id": "67591"
+      "id": "159318"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "FEATHERED FRIENDS",
+      "category": "BLASTS FROM THE PAST",
       "point_value": 400,
-      "question": "When the Bible speaks of the voice of the turtle, i's talking about this type of bird",
-      "answer": "a turtledove",
+      "question": "Cascade Range May 18, 1980",
+      "answer": "Mount St. Helens",
       "is_daily_double": false,
-      "id": "67592"
+      "id": "159319"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "FEATHERED FRIENDS",
+      "category": "BLASTS FROM THE PAST",
       "point_value": 600,
-      "question": "Not 1, not 2, but 3 species of kiwi are found in this country",
-      "answer": "New Zealand",
+      "question": "Trinity Site July 16, 1945",
+      "answer": "the first nuclear blast",
       "is_daily_double": false,
-      "id": "67593"
+      "id": "159320"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "FEATHERED FRIENDS",
+      "category": "BLASTS FROM THE PAST",
       "point_value": 800,
-      "question": "If you run into a ptarmigan in January its plumage will be this color",
-      "answer": "white",
-      "is_daily_double": false,
-      "id": "67594"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "FEATHERED FRIENDS",
-      "point_value": 1000,
-      "question": "The largest of all birds of prey is a species of this in the Andes",
-      "answer": "a condor",
-      "is_daily_double": false,
-      "id": "67595"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "FICTION",
-      "point_value": 200,
-      "question": "The alternate title of \"The Arabian Nights Entertainment\" include this number",
-      "answer": "1,001",
-      "is_daily_double": false,
-      "id": "67596"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "FICTION",
-      "point_value": 400,
-      "question": "Completes the title of Carson McCullers' story \"The Ballad of the Sad\"",
-      "answer": "Café",
-      "is_daily_double": false,
-      "id": "67597"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "FICTION",
-      "point_value": 600,
-      "question": "\"Fire Down Below\" is the 3rd book in this \"Lord of the Flies\" author's \"Seafaring\" trilogy",
-      "answer": "(William) Golding",
-      "is_daily_double": false,
-      "id": "67598"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "FICTION",
-      "point_value": 800,
-      "question": "Animal whose paw is in the title of William Wymark Jacobs' most famous horror story",
-      "answer": "a monkey",
-      "is_daily_double": false,
-      "id": "67599"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "FICTION",
-      "point_value": 1000,
-      "question": "In an 1894 novel King Rudolf of Ruritania is held prisoner in this castle",
-      "answer": "Zenda",
+      "question": "Indonesia August 26, 1883",
+      "answer": "explosion or eruption of Krakatoa",
       "is_daily_double": true,
-      "id": "67600"
+      "id": "159321"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "OFFICIAL LANGUAGES",
-      "point_value": 200,
-      "question": "It's the only country whose official language is Bengali",
-      "answer": "Bangladesh",
-      "is_daily_double": false,
-      "id": "67601"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "OFFICIAL LANGUAGES",
-      "point_value": 400,
-      "question": "Although Cantonese is spoken by almost everyone, this is the official language of Macao",
-      "answer": "Portuguese",
-      "is_daily_double": false,
-      "id": "67602"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "OFFICIAL LANGUAGES",
-      "point_value": 600,
-      "question": "Spoken in coastal regions of East Africa, this language is official in Tanzania",
-      "answer": "Swahili",
-      "is_daily_double": false,
-      "id": "67603"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "OFFICIAL LANGUAGES",
-      "point_value": 800,
-      "question": "Slovenian & Macedonian are 2 of the 3 languages of this country",
-      "answer": "Yugoslavia",
-      "is_daily_double": true,
-      "id": "67604"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "OFFICIAL LANGUAGES",
+      "category": "BLASTS FROM THE PAST",
       "point_value": 1000,
-      "question": "Although the Asian country is now called Myanmar, this is still its official language",
-      "answer": "Burmese",
+      "question": "Just north of Kiev April 26, 1986",
+      "answer": "Chernobyl",
       "is_daily_double": false,
-      "id": "67605"
+      "id": "159322"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "POLITICAL QUOTES",
+      "category": "DOCUMENTS",
       "point_value": 200,
-      "question": "This mentor of Plato said \"I am not an Athenian or a Greek but a citizen of the world\"",
-      "answer": "Socrates",
+      "question": "The U.S. government gets over 100,000 requests a year for these documents that protect inventors",
+      "answer": "patents",
       "is_daily_double": false,
-      "id": "67606"
+      "id": "159323"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "POLITICAL QUOTES",
-      "point_value": 400,
-      "question": "Wendell Willkie called it the \"glory of the United States\" & Coolidge said it \"was the business of America\"",
-      "answer": "business",
-      "is_daily_double": false,
-      "id": "67607"
-    },
-    {
-      "air_date": "1990-10-09",
-      "round": "2",
-      "category": "POLITICAL QUOTES",
+      "category": "DOCUMENTS",
       "point_value": 600,
-      "question": "To Will Rogers this form of government is \"what you have to keep for four years, no matter what it does\"",
-      "answer": "a democracy",
+      "question": "A \"living\" one gives family members the right to end treatment of a dying person",
+      "answer": "will",
       "is_daily_double": false,
-      "id": "67608"
+      "id": "159324"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "POLITICAL QUOTES",
+      "category": "DOCUMENTS",
       "point_value": 800,
-      "question": "He said, \"Let us never negotiate out of fear, but let us never fear to negotiate\"",
-      "answer": "JFK",
+      "question": "In countries under civil law, they can be real estate lawyers; in the U.S., they seal documents",
+      "answer": "notaries",
       "is_daily_double": false,
-      "id": "67609"
+      "id": "159325"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "POLITICAL QUOTES",
+      "category": "DOCUMENTS",
       "point_value": 1000,
-      "question": "He said, \"It is our true policy to steer clear of permanent alliance with any portion of the foreign world\"",
-      "answer": "Washington",
+      "question": "This synonym for \"arranged\" refers to documents designed as secret",
+      "answer": "classified",
       "is_daily_double": false,
-      "id": "67610"
+      "id": "159326"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "WORLD CAPITALS",
+      "category": "ENTERTAINERS",
       "point_value": 200,
-      "question": "In winter this Canadian capital's Rideau Canal becomes one huge skating rink",
-      "answer": "Ottawa",
+      "question": "He co-starred in \"True Lies\" in 1994, the year his marriage to Roseanne ended",
+      "answer": "Tom Arnold",
       "is_daily_double": false,
-      "id": "67611"
+      "id": "159327"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "WORLD CAPITALS",
+      "category": "ENTERTAINERS",
       "point_value": 400,
-      "question": "Beethoven's home in this West German capital is now a museum",
-      "answer": "Bonn",
+      "question": "This cross-dressing diva plays the title role in the music video \"Supermodel (You Better Work)\"",
+      "answer": "RuPaul",
       "is_daily_double": false,
-      "id": "67612"
+      "id": "159328"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "WORLD CAPITALS",
+      "category": "ENTERTAINERS",
       "point_value": 600,
-      "question": "This Welsh capital was once the world's largest coal exporting port",
-      "answer": "Cardiff",
+      "question": "Savion Glover put his \"stamp\" on 1996's \"Bring in 'da Noise, Bring in 'da Funk\", a chronicle of this dance form",
+      "answer": "tap",
       "is_daily_double": false,
-      "id": "67613"
+      "id": "159329"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "WORLD CAPITALS",
+      "category": "ENTERTAINERS",
       "point_value": 800,
-      "question": "International flights to this capital are serviced by Chiang Kai-shek Airport",
-      "answer": "Taipei",
+      "question": "This \"Saturday Night Live\" \"Opera Man\" has since starred on film in \"Billy Madison\" & \"Happy Gilmore\"",
+      "answer": "Adam Sandler",
       "is_daily_double": false,
-      "id": "67614"
+      "id": "159330"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
       "round": "2",
-      "category": "WORLD CAPITALS",
-      "point_value": 1000,
-      "question": "The Tigris River divides this city into two districts, Karkh on the west & Rusafa on the east",
-      "answer": "Baghdad",
+      "category": "MACHINES NEVER BUILT",
+      "point_value": 200,
+      "question": "Around 1500 he sketched not only a flying machine, but a parachute",
+      "answer": "Leonardo da Vinci",
       "is_daily_double": false,
-      "id": "67615"
+      "id": "159331"
     },
     {
-      "air_date": "1990-10-09",
+      "air_date": "1997-10-07",
+      "round": "2",
+      "category": "MACHINES NEVER BUILT",
+      "point_value": 400,
+      "question": "This Reagan administration plan included anti-missile lasers & particle beams",
+      "answer": "Star Wars",
+      "is_daily_double": false,
+      "id": "159332"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "2",
+      "category": "MACHINES NEVER BUILT",
+      "point_value": 600,
+      "question": "A machine that achieved this type of motion would violate at least one of the laws of thermodynamics",
+      "answer": "perpetual motion",
+      "is_daily_double": false,
+      "id": "159333"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "2",
+      "category": "MACHINES NEVER BUILT",
+      "point_value": 800,
+      "question": "In 1993 Congress killed this Texas project that would have shown physicists subatomic impacts",
+      "answer": "superconducting super collider",
+      "is_daily_double": false,
+      "id": "159334"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "2",
+      "category": "MACHINES NEVER BUILT",
+      "point_value": 1000,
+      "question": "Around 1900 he built a 12-million volt electric coil, but fell short with a worldwide radio transmitter",
+      "answer": "Tesla",
+      "is_daily_double": false,
+      "id": "159335"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "2",
+      "category": "ODD WORDS",
+      "point_value": 200,
+      "question": "To sibilate is to do this, like a snake or a disapproving audience",
+      "answer": "hiss",
+      "is_daily_double": false,
+      "id": "159336"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "2",
+      "category": "ODD WORDS",
+      "point_value": 400,
+      "question": "Though a lummox is a stupid person, this word with one more letter would confuse anyone",
+      "answer": "flummox",
+      "is_daily_double": false,
+      "id": "159337"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "2",
+      "category": "ODD WORDS",
+      "point_value": 600,
+      "question": "To decaudate is to do this, as a farmer's wife in rhyme did",
+      "answer": "to cut the tail off of",
+      "is_daily_double": false,
+      "id": "159338"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "2",
+      "category": "ODD WORDS",
+      "point_value": 800,
+      "question": "Now meaning \"drivel\", it used to be a trick to gain applause",
+      "answer": "claptrap",
+      "is_daily_double": false,
+      "id": "159339"
+    },
+    {
+      "air_date": "1997-10-07",
+      "round": "2",
+      "category": "ODD WORDS",
+      "point_value": 1000,
+      "question": "In an ancient Roman house the impluvium was a basin in the atrium set up to receive this",
+      "answer": "rain",
+      "is_daily_double": false,
+      "id": "159340"
+    },
+    {
+      "air_date": "1997-10-07",
       "round": "3",
-      "category": "WOMEN",
+      "category": "THE BIBLE",
       "point_value": 0,
-      "question": "Elected in 1972, she's the woman with most seniority in Congress",
-      "answer": "Pat Schroeder",
+      "question": "The Hebrew title of this 2-part Old Testament book can be translated as \"the events of the days\"",
+      "answer": "Chronicles",
       "is_daily_double": false,
-      "id": "67616"
+      "id": "159341"
     }
   ]
 }
