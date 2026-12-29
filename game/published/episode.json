@@ -1,576 +1,606 @@
 {
-  "id": "dd0c9cb4e8adec38",
-  "air_date": "2002-11-11",
+  "id": "fa50e4028699b885",
+  "air_date": "1999-07-19",
   "questions": [
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "AWARDS & HONORS",
+      "category": "BRIT READ",
+      "point_value": 100,
+      "question": "In Feb. 1999 his \"The Testament\" was London's top hardback & his \"The Street Lawyer\" was top paperback",
+      "answer": "John Grisham",
+      "is_daily_double": false,
+      "id": "183434"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "1",
+      "category": "BRIT READ",
       "point_value": 200,
-      "question": "The Palme d'Or is presented at this French film festival",
-      "answer": "Cannes Film Festival",
+      "question": "Her \"Story\" by Andrew Morton was released in March 1999",
+      "answer": "Monica Lewinsky",
       "is_daily_double": false,
-      "id": "225663"
+      "id": "183435"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "AWARDS & HONORS",
+      "category": "BRIT READ",
+      "point_value": 300,
+      "question": "In \"Glamorama\", this \"American Psycho\" author takes on the world of supermodels",
+      "answer": "Bret Easton Ellis",
+      "is_daily_double": false,
+      "id": "183436"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "1",
+      "category": "BRIT READ",
       "point_value": 400,
-      "question": "Past winners of the Pritzker Prize for this include I.M. Pei & Frank Gehry",
-      "answer": "architecture",
-      "is_daily_double": false,
-      "id": "225664"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "1",
-      "category": "AWARDS & HONORS",
-      "point_value": 600,
-      "question": "This organization awards the Spingarn Medal, its highest honor for achievement among African-Americans",
-      "answer": "NAACP",
-      "is_daily_double": false,
-      "id": "225665"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "1",
-      "category": "AWARDS & HONORS",
-      "point_value": 800,
-      "question": "The Mystery Writers of America named an award for this American, the creator of the detective story",
-      "answer": "Edgar Allan Poe",
+      "question": "He tinkered & tailored with \"Single and Single\" & made it a bestseller",
+      "answer": "John le Carre",
       "is_daily_double": true,
-      "id": "225666"
+      "id": "183437"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "AWARDS & HONORS",
-      "point_value": 1000,
-      "question": "This foundation, the AFB, gives an award for the narration of talking books",
-      "answer": "American Foundation for the Blind",
+      "category": "BRIT READ",
+      "point_value": 500,
+      "question": "This author of 1970's \"The Female Eunuch\" is back with \"The Whole Woman\"",
+      "answer": "Germaine Greer",
       "is_daily_double": false,
-      "id": "225667"
+      "id": "183438"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "CLIFFS NOTES",
+      "category": "E BEFORE I",
+      "point_value": 100,
+      "question": "You get it off a certain duck's breast",
+      "answer": "Eiderdown",
+      "is_daily_double": false,
+      "id": "183439"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "1",
+      "category": "E BEFORE I",
       "point_value": 200,
-      "question": "Depressed prince can't decide whether to kill nasty uncle until the end of Act V (should have done it sooner)",
-      "answer": "Hamlet",
+      "question": "This \"judicious\" actor fantasized about Phoebe Cates in \"Fast Times at Ridgemont High\"",
+      "answer": "Judge Reinhold",
       "is_daily_double": false,
-      "id": "225668"
+      "id": "183440"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "CLIFFS NOTES",
+      "category": "E BEFORE I",
+      "point_value": 300,
+      "question": "An unmarried lady in a German house",
+      "answer": "Fraulein",
+      "is_daily_double": false,
+      "id": "183441"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "1",
+      "category": "E BEFORE I",
       "point_value": 400,
-      "question": "Lady arrives in New Orleans for an extended visit with her sister; her brother-in-law throws a real hissy fit",
-      "answer": "A Streetcar Named Desire",
+      "question": "It can mean simply to exalt, or more often, to make a god of",
+      "answer": "Deify",
       "is_daily_double": false,
-      "id": "225669"
+      "id": "183442"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "CLIFFS NOTES",
-      "point_value": 600,
-      "question": "Spoiler warning! We're about to give away the ending! She throws herself under a train! In Russia!",
-      "answer": "Anna Karenina",
+      "category": "E BEFORE I",
+      "point_value": 500,
+      "question": "He's the Greek god of horses & earthquakes, as well as waters",
+      "answer": "Poseidon",
       "is_daily_double": false,
-      "id": "225670"
+      "id": "183443"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "CLIFFS NOTES",
-      "point_value": 800,
-      "question": "Swordsman makes guys pay through the (ahem) nose if they dare to mention his incredibly long honker",
-      "answer": "Cyrano de Bergerac",
+      "category": "OLD MEDICINE TERMS",
+      "point_value": 100,
+      "question": "Ague is an outdated term for this tropical disease spread by mosquitos",
+      "answer": "Malaria",
       "is_daily_double": false,
-      "id": "225671"
+      "id": "183444"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "CLIFFS NOTES",
-      "point_value": 1000,
-      "question": "American college professor goes to Spain & blows up a bridge",
-      "answer": "For Whom the Bell Tolls",
-      "is_daily_double": false,
-      "id": "225672"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "1",
-      "category": "FIRST LADIES",
+      "category": "OLD MEDICINE TERMS",
       "point_value": 200,
-      "question": "Born in Massachusetts, she was descended from the Quincy family on her mother's side",
-      "answer": "Abigail Adams",
+      "question": "This name for tuberculosis referred to the wasting away of the patient",
+      "answer": "Consumption",
       "is_daily_double": false,
-      "id": "225673"
+      "id": "183445"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "FIRST LADIES",
-      "point_value": 600,
-      "question": "Her uncle lived in the White House when this future first lady got married in 1905",
-      "answer": "Eleanor Roosevelt",
+      "category": "OLD MEDICINE TERMS",
+      "point_value": 300,
+      "question": "Julius Caesar probably suffered from attacks of this, which Shakespeare calls \"falling-sickness\"",
+      "answer": "Epilepsy",
       "is_daily_double": false,
-      "id": "225674"
+      "id": "183446"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "FIRST LADIES",
-      "point_value": 800,
-      "question": "Marvin Pierce, the father of this first lady, was the publisher of McCall's magazine",
-      "answer": "Barbara Bush",
+      "category": "OLD MEDICINE TERMS",
+      "point_value": 400,
+      "question": "Grippe refers to a contagious disease characterized by feverishness, especially this one",
+      "answer": "Influenza",
       "is_daily_double": false,
-      "id": "225675"
+      "id": "183447"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "FIRST LADIES",
-      "point_value": 1000,
-      "question": "She was a hostess at the White House for the widowed Thomas Jefferson before becoming first lady in 1809",
-      "answer": "Dolley Madison",
+      "category": "OLD MEDICINE TERMS",
+      "point_value": 500,
+      "question": "Visible exhalations of gas or steam, or an old term for depression or hypochondria",
+      "answer": "Vapors",
       "is_daily_double": false,
-      "id": "225676"
+      "id": "183448"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "IN THE DICTIONARY",
+      "category": "SIMPLY SIMON",
+      "point_value": 100,
+      "question": "This CBS private eye series starred Jameson Parker & Gerald McRaney",
+      "answer": "Simon & Simon",
+      "is_daily_double": false,
+      "id": "183449"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "1",
+      "category": "SIMPLY SIMON",
       "point_value": 200,
-      "question": "This word for a time of day comes from the Latin for \"ninth hour\"",
-      "answer": "noon",
+      "question": "simonsays.com is the web address of this publishing company founded in 1924",
+      "answer": "Simon and Schuster",
       "is_daily_double": false,
-      "id": "225677"
+      "id": "183450"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "IN THE DICTIONARY",
+      "category": "SIMPLY SIMON",
+      "point_value": 300,
+      "question": "Starring Ben Kingsley, \"Murderers Among Us\" was a TV biography of this Nazi hunter",
+      "answer": "Simon Wiesenthal",
+      "is_daily_double": false,
+      "id": "183451"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "1",
+      "category": "SIMPLY SIMON",
       "point_value": 400,
-      "question": "This 7-letter verb can mean to close a meeting, or to meet in another place",
-      "answer": "adjourn",
+      "question": "Her first Top Ten hit was \"That's the Way I've Always Heard It Should Be\" in 1971",
+      "answer": "Carly Simon",
       "is_daily_double": false,
-      "id": "225678"
+      "id": "183452"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "IN THE DICTIONARY",
-      "point_value": 600,
-      "question": "This \"animal\" verb's synonyms include endure, stand, abide, suffer & support",
-      "answer": "(to) bear",
+      "category": "SIMPLY SIMON",
+      "point_value": 500,
+      "question": "Roger Moore & Ian Ogilvy have both played this character, also called the Saint, on British TV",
+      "answer": "Simon Templar",
       "is_daily_double": false,
-      "id": "225679"
+      "id": "183453"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "IN THE DICTIONARY",
-      "point_value": 1000,
-      "question": "This Italian musical term tells you that you are \"obliged\" to play a particular part of a piece",
-      "answer": "obbligato",
+      "category": "THE GREEN HORNET",
+      "point_value": 100,
+      "question": "Brit Reid was related to this masked crimefighter of the Old West",
+      "answer": "Lone Ranger",
       "is_daily_double": false,
-      "id": "225680"
+      "id": "183454"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "NURSERY RHYME RAP",
+      "category": "THE GREEN HORNET",
       "point_value": 200,
-      "question": "The lady on the white horse shows her bling-bling, bros, waving rings on her fingers & these on her toes",
-      "answer": "bells",
+      "question": "The Green Hornet's car, it shares its name with an Anna Sewell horse",
+      "answer": "Black Beauty",
       "is_daily_double": false,
-      "id": "225681"
+      "id": "183455"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "NURSERY RHYME RAP",
+      "category": "THE GREEN HORNET",
+      "point_value": 300,
+      "question": "In the 1960s he played Kato on TV",
+      "answer": "Bruce Lee",
+      "is_daily_double": false,
+      "id": "183456"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "1",
+      "category": "THE GREEN HORNET",
       "point_value": 400,
-      "question": "My homeboy Humpty ain't into crack, 'cept when he falls from this right on his back",
-      "answer": "the wall",
+      "question": "Buzz in & tell us that this Rimsky-Korsakov piece was the Green Hornet's theme",
+      "answer": "\"Flight of the Bumblebee\"",
       "is_daily_double": false,
-      "id": "225682"
+      "id": "183457"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "NURSERY RHYME RAP",
-      "point_value": 600,
-      "question": "This trio I don't know from Adam can't see the lady with a knife comin' at 'em",
-      "answer": "Three Blind Mice",
+      "category": "THE GREEN HORNET",
+      "point_value": 500,
+      "question": "In the 1940 movie serial, Kato was played by Keye Luke, who alsp played this movie detective's number one son",
+      "answer": "Charlie Chan",
       "is_daily_double": false,
-      "id": "225683"
+      "id": "183458"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "NURSERY RHYME RAP",
-      "point_value": 800,
-      "question": "The best horn player you'll ever see is this hit-the-hay boy, Master LBB",
-      "answer": "Little Boy Blue",
+      "category": "THE WILD WEST",
+      "point_value": 100,
+      "question": "In the 1890s tourists took a 2-day ride from Flagstaff to its south rim",
+      "answer": "Grand Canyon",
       "is_daily_double": false,
-      "id": "225684"
+      "id": "183459"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "NURSERY RHYME RAP",
-      "point_value": 1000,
-      "question": "He's the cat who's gone to sea, silver buckles on his knee (shut your mouth) but, I'm talking about...",
-      "answer": "Bobby Shafto",
-      "is_daily_double": false,
-      "id": "225685"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "1",
-      "category": "THE OLD WEST",
+      "category": "THE WILD WEST",
       "point_value": 200,
-      "question": "Gold-plated pistols used by this female sharpshooter are at L.A.'s Autry Museum of Western Heritage",
-      "answer": "Annie Oakley",
+      "question": "As a captain in this fabled law enforcement group, Jack Hays was assigned to protect San Antonio",
+      "answer": "Texas Rangers",
       "is_daily_double": false,
-      "id": "225686"
+      "id": "183460"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "1",
-      "category": "THE OLD WEST",
+      "category": "THE WILD WEST",
+      "point_value": 300,
+      "question": "The one Kansas opened in 1867 was basically copied from the one in Joliet, Illinois",
+      "answer": "Prison",
+      "is_daily_double": false,
+      "id": "183461"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "1",
+      "category": "THE WILD WEST",
+      "point_value": 400,
+      "question": "Along with Chief Joseph, Looking Glass was a leader of this Indian tribe",
+      "answer": "Nez Perce",
+      "is_daily_double": false,
+      "id": "183462"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "1",
+      "category": "THE WILD WEST",
+      "point_value": 500,
+      "question": "This legendary marshal joined Buffalo Bill's Wild West Show in 1873, but only stayed a short time",
+      "answer": "Wild Bill Hickok",
+      "is_daily_double": false,
+      "id": "183463"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "\"F\" WORDS",
+      "point_value": 200,
+      "question": "From the French for \"promise\" or \"trust\", it's one's bride-to-be",
+      "answer": "Fiancee",
+      "is_daily_double": false,
+      "id": "183488"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "\"F\" WORDS",
+      "point_value": 400,
+      "question": "Derived from Japanese, it's a cotton-filled mattress used on the floor or on a frame; it also makes a nice sofa",
+      "answer": "Futon",
+      "is_daily_double": false,
+      "id": "183489"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "\"F\" WORDS",
       "point_value": 600,
-      "question": "Wyatt Earp's brother Morgan survived this 1881 gunfight but was murdered 5 months later",
-      "answer": "O.K. Corral",
-      "is_daily_double": false,
-      "id": "225687"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "1",
-      "category": "THE OLD WEST",
-      "point_value": 800,
-      "question": "It's the last name shared by brothers Ed, Jim & Bat, all of whom were Old West lawmen",
-      "answer": "Masterson",
-      "is_daily_double": false,
-      "id": "225688"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "1",
-      "category": "THE OLD WEST",
-      "point_value": 1000,
-      "question": "This lawman tracked down & shot dead the outlaw Billy the Kid",
-      "answer": "Pat Garrett",
-      "is_daily_double": false,
-      "id": "225689"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "COMMENCEMENT CLICHES",
-      "point_value": 400,
-      "question": "Senator Christopher Dodd told UConn grads that the only constant is this",
-      "answer": "change",
-      "is_daily_double": false,
-      "id": "225690"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "COMMENCEMENT CLICHES",
-      "point_value": 800,
-      "question": "Do this if you're hurrying through life, or if you're passing a florist's aromatic shop",
-      "answer": "stop and smell the roses",
-      "is_daily_double": false,
-      "id": "225691"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "COMMENCEMENT CLICHES",
-      "point_value": 1200,
-      "question": "Speakers compare themselves to the body at this Irish event — people need you there, but don't expect you to say much",
-      "answer": "wake",
-      "is_daily_double": false,
-      "id": "225692"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "COMMENCEMENT CLICHES",
-      "point_value": 1600,
-      "question": "This oft-quoted Robert Frost poem says the 2 paths were actually about equally worn",
-      "answer": "\"The Road Not Taken\"",
-      "is_daily_double": false,
-      "id": "225693"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "COMMENCEMENT CLICHES",
-      "point_value": 2000,
-      "question": "You'll be reminded that \"Commencement is not\" this 3-letter antonym of \"commencement\"",
-      "answer": "an end",
-      "is_daily_double": false,
-      "id": "225694"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "FESTIVALS",
-      "point_value": 400,
-      "question": "On this day of the month of Shawwal, Muslims begin the festival of breaking the fast",
-      "answer": "the first day after Ramadan",
-      "is_daily_double": false,
-      "id": "225695"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "FESTIVALS",
-      "point_value": 800,
-      "question": "Festivals this Scottish city is famous for include a jazz one, a film one & of course, a fringe one",
-      "answer": "Edinburgh",
-      "is_daily_double": false,
-      "id": "225696"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "FESTIVALS",
-      "point_value": 1200,
-      "question": "In January in Michigan people set up shanties on Houghton Lake for a festival devoted to this sport",
-      "answer": "ice fishing",
+      "question": "In 1957 Strom Thurmond engaged in one for 24 hours & 18 minutes, speaking against a civil rights bill",
+      "answer": "Filibuster",
       "is_daily_double": true,
-      "id": "225697"
+      "id": "183490"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "2",
-      "category": "FESTIVALS",
-      "point_value": 1600,
-      "question": "Each September the city of Lafayette in this southern state is home to Festivals Acadiens",
-      "answer": "Louisiana",
+      "category": "\"F\" WORDS",
+      "point_value": 800,
+      "question": "It's the body of an airplane minus the wings, the tail & the engines",
+      "answer": "Fuselage",
       "is_daily_double": false,
-      "id": "225698"
+      "id": "183491"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "2",
-      "category": "FESTIVALS",
-      "point_value": 2000,
-      "question": "This Catholic feast on December 8 honors the Virgin Mary",
-      "answer": "Immaculate Conception",
+      "category": "\"F\" WORDS",
+      "point_value": 1000,
+      "question": "It's the proper term for a tightrope walker in a circus",
+      "answer": "Funambulist",
       "is_daily_double": false,
-      "id": "225699"
+      "id": "183492"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "2",
-      "category": "GETTING KNOTTY",
+      "category": "ARTSY TYPES",
+      "point_value": 200,
+      "question": "George Cruikshank did classic illustrations of these brothers' fairy tales when they appeared in English",
+      "answer": "Grimm brothers",
+      "is_daily_double": false,
+      "id": "183464"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "ARTSY TYPES",
       "point_value": 400,
-      "question": "An incorrectly tied square knot, perhaps tied by your mom's mom",
-      "answer": "granny knot",
-      "is_daily_double": false,
-      "id": "225700"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "GETTING KNOTTY",
-      "point_value": 800,
-      "question": "Guinness reports that in one hour a man tied 833 stems of this fruit into knots with his tongue",
-      "answer": "cherries",
-      "is_daily_double": false,
-      "id": "225701"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "GETTING KNOTTY",
-      "point_value": 1200,
-      "question": "From the Latin suere, \"to sew\", it's the thread used to tie knots & stitches during surgery",
-      "answer": "suture",
-      "is_daily_double": false,
-      "id": "225702"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "GETTING KNOTTY",
-      "point_value": 1600,
-      "question": "(Cheryl of the Clue Crew reports) This non-slipping knot takes its name from the line attached to the front part of a boat",
-      "answer": "bowline",
-      "is_daily_double": false,
-      "id": "225703"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "GETTING KNOTTY",
-      "point_value": 2000,
-      "question": "According to legend, Alexander the Great was unable to untie this knot, so he cut it instead",
-      "answer": "the Gordian Knot",
-      "is_daily_double": false,
-      "id": "225704"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "HUMAN BODY OF KNOWLEDGE",
-      "point_value": 400,
-      "question": "This tendon enables muscles at the back of the lower leg to lift the heel when walking or running",
-      "answer": "Achilles tendon",
-      "is_daily_double": false,
-      "id": "225705"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "HUMAN BODY OF KNOWLEDGE",
-      "point_value": 800,
-      "question": "Also called the master gland, it's the most important of the endocrine glands",
-      "answer": "pituitary gland",
-      "is_daily_double": false,
-      "id": "225706"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "HUMAN BODY OF KNOWLEDGE",
-      "point_value": 1200,
-      "question": "If you've \"mapped\" out the body, you know it's the topmost cervical vertebra of the neck",
-      "answer": "atlas vertebra",
-      "is_daily_double": false,
-      "id": "225707"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "HUMAN BODY OF KNOWLEDGE",
-      "point_value": 1600,
-      "question": "The metatarsal bones are in the foot; these 5 bones lie between the wrist & the fingers",
-      "answer": "metacarpals",
-      "is_daily_double": false,
-      "id": "225708"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "HUMAN BODY OF KNOWLEDGE",
-      "point_value": 2000,
-      "question": "The lowest part of the brain stem, it sits above the spinal cord",
-      "answer": "medulla oblongata",
-      "is_daily_double": false,
-      "id": "225709"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "OHIO ENTERTAINERS",
-      "point_value": 800,
-      "question": "This \"Saturday Night Live\" cast member would say yes, she's one of the Shaker Heights Shannons",
-      "answer": "Molly Shannon",
-      "is_daily_double": false,
-      "id": "225710"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "OHIO ENTERTAINERS",
-      "point_value": 1200,
-      "question": "This singer of \"I Try\" & \"Why Didn't You Call Me?\" originally moved from Ohio to L.A. to learn screenwriting",
-      "answer": "Macy Gray",
-      "is_daily_double": false,
-      "id": "225711"
-    },
-    {
-      "air_date": "2002-11-11",
-      "round": "2",
-      "category": "OHIO ENTERTAINERS",
-      "point_value": 1600,
-      "question": "This Cincinnati gal's professional name comes from characters in a film based on a Bizet opera & in a Greek myth",
-      "answer": "Carmen Electra",
+      "question": "Best known for her images of the Southwest, she was born in Wisconsin in November 1887",
+      "answer": "Georgia O'Keeffe",
       "is_daily_double": true,
-      "id": "225712"
+      "id": "183465"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "2",
-      "category": "OHIO ENTERTAINERS",
-      "point_value": 2000,
-      "question": "In \"My City was Gone\", this Pretenders singer mourned the Akron of her youth",
-      "answer": "Chrissie Hynde",
+      "category": "ARTSY TYPES",
+      "point_value": 600,
+      "question": "Fragonard was an 18th C. exponent of this style whose name is related to barocco, Italian for \"Baroque\"",
+      "answer": "Rococo",
       "is_daily_double": false,
-      "id": "225713"
+      "id": "183466"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "2",
-      "category": "THERE'S A WHOLE WORLD OUT THERE",
+      "category": "ARTSY TYPES",
+      "point_value": 1000,
+      "question": "Change one letter in van Dyck to get the name of this master of 15th century Flemish art",
+      "answer": "Jan van Eyck",
+      "is_daily_double": false,
+      "id": "183467"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "EXPLORERS",
+      "point_value": 200,
+      "question": "In 1909 Roald Amundsen set his hopes on being here first, then found out Peary had beaten him to it",
+      "answer": "North Pole",
+      "is_daily_double": false,
+      "id": "183468"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "EXPLORERS",
       "point_value": 400,
-      "question": "This river is 250 miles longer than the Amazon",
-      "answer": "Nile River",
+      "question": "It was John C. Fremont who gave the entrance to San Francisco's bay this name",
+      "answer": "Golden Gate",
       "is_daily_double": false,
-      "id": "225714"
+      "id": "183469"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "2",
-      "category": "THERE'S A WHOLE WORLD OUT THERE",
+      "category": "EXPLORERS",
+      "point_value": 600,
+      "question": "After serving as governor of Puerto Rico, he was given permission to look for a certain fountain",
+      "answer": "Ponce de Leon",
+      "is_daily_double": false,
+      "id": "183470"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "EXPLORERS",
       "point_value": 800,
-      "question": "Cape Farewell on this country's South Island is north of Wellington on its North Island",
-      "answer": "New Zealand",
+      "question": "When Ferdinand Magellan set out to circle the globe for Spain, he had renounced his citizenship of this country",
+      "answer": "Portugal",
       "is_daily_double": false,
-      "id": "225715"
+      "id": "183471"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "2",
-      "category": "THERE'S A WHOLE WORLD OUT THERE",
-      "point_value": 1200,
-      "question": "www.unibo.it is the web address of Europe's oldest university, in this northern Italian city",
-      "answer": "Bologna",
+      "category": "EXPLORERS",
+      "point_value": 1000,
+      "question": "The first Japanese possession the U.S. took in WWII was Kwajalein, an island in the group named for this explorer",
+      "answer": "John Marshall",
       "is_daily_double": false,
-      "id": "225716"
+      "id": "183472"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "2",
-      "category": "THERE'S A WHOLE WORLD OUT THERE",
-      "point_value": 1600,
-      "question": "In a deli, \"Hold\" this Irish county that features wild coastline & the country's largest bog",
-      "answer": "Mayo",
+      "category": "SPORTS NICKNAMES",
+      "point_value": 200,
+      "question": "A nightmare for opposing teams, the Rockets' Hakeem Olajuwon sports this nickname",
+      "answer": "\"The Dream\"",
       "is_daily_double": false,
-      "id": "225717"
+      "id": "183473"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
       "round": "2",
-      "category": "THERE'S A WHOLE WORLD OUT THERE",
-      "point_value": 2000,
-      "question": "This Asian country with a nomadic tradition has the highest number of horses per capita in the world",
-      "answer": "Mongolia",
+      "category": "SPORTS NICKNAMES",
+      "point_value": 400,
+      "question": "Better-known name of mammoth billiards master Rudolf Wanderone",
+      "answer": "Minnesota Fats",
       "is_daily_double": false,
-      "id": "225718"
+      "id": "183474"
     },
     {
-      "air_date": "2002-11-11",
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "SPORTS NICKNAMES",
+      "point_value": 600,
+      "question": "One of the rhyming nicknames of the 2-sport Mr. Sanders",
+      "answer": "\"Prime Time\" or \"Neon Deion\"",
+      "is_daily_double": false,
+      "id": "183475"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "SPORTS NICKNAMES",
+      "point_value": 800,
+      "question": "Houston Oiler Billy Johnson's colorful nickname",
+      "answer": "\"White Shoes\"",
+      "is_daily_double": false,
+      "id": "183476"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "SPORTS NICKNAMES",
+      "point_value": 1000,
+      "question": "Golf's Craig Stadler has been tagged with this marine mammal nickname",
+      "answer": "\"The Walrus\"",
+      "is_daily_double": false,
+      "id": "183477"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD LEADERS",
+      "point_value": 200,
+      "question": "Yugoslavia: 1945-1980",
+      "answer": "Marshal Tito",
+      "is_daily_double": false,
+      "id": "183478"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD LEADERS",
+      "point_value": 400,
+      "question": "India: 1947-1964",
+      "answer": "Jawaharlal Nehru",
+      "is_daily_double": false,
+      "id": "183479"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD LEADERS",
+      "point_value": 600,
+      "question": "Egypt: 1970-1981",
+      "answer": "Anwar Sadat",
+      "is_daily_double": false,
+      "id": "183480"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD LEADERS",
+      "point_value": 800,
+      "question": "West Germany: 1949-1963",
+      "answer": "Konrad Adenauer",
+      "is_daily_double": false,
+      "id": "183481"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD LEADERS",
+      "point_value": 1000,
+      "question": "Zaire: 1965-1997",
+      "answer": "Mobutu Sese Seko",
+      "is_daily_double": false,
+      "id": "183482"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD OF RELIGION",
+      "point_value": 200,
+      "question": "In February 1988, after confessing on live TV to be a sinner, this preacher stepped down from the pulpit",
+      "answer": "Jimmy Swaggart",
+      "is_daily_double": false,
+      "id": "183483"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD OF RELIGION",
+      "point_value": 400,
+      "question": "Asgard was home to the Norse gods & this most famous palace",
+      "answer": "Valhalla",
+      "is_daily_double": false,
+      "id": "183484"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD OF RELIGION",
+      "point_value": 600,
+      "question": "After riots by his opponents, St. Paul was arrested & taken to this city where he's believed to have been executed",
+      "answer": "Rome",
+      "is_daily_double": false,
+      "id": "183485"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD OF RELIGION",
+      "point_value": 800,
+      "question": "In voodoo ritual, a houngan is a male one of these; a mambo, female",
+      "answer": "Priest/priestess",
+      "is_daily_double": false,
+      "id": "183486"
+    },
+    {
+      "air_date": "1999-07-19",
+      "round": "2",
+      "category": "WORLD OF RELIGION",
+      "point_value": 1000,
+      "question": "This man who began his gospel with Jesus & John the Baptist in the wilderness is symbolized by a lion",
+      "answer": "Mark",
+      "is_daily_double": false,
+      "id": "183487"
+    },
+    {
+      "air_date": "1999-07-19",
       "round": "3",
-      "category": "THEORIES OF SCIENCE",
+      "category": "PLACE NAMES",
       "point_value": 0,
-      "question": "Physicist John Wheeler compared possible passages through space & time to the work of this creature",
-      "answer": "a worm",
+      "question": "Its original name, Wai Momi, & its current name both come from the valuable mollusks once found there",
+      "answer": "Pearl Harbor",
       "is_daily_double": false,
-      "id": "225719"
+      "id": "183493"
     }
   ]
 }
