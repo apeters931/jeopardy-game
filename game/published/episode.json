@@ -1,606 +1,566 @@
 {
-  "id": "fa50e4028699b885",
-  "air_date": "1999-07-19",
+  "id": "fcdf03b18710d44d",
+  "air_date": "1987-02-10",
   "questions": [
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "BRIT READ",
+      "category": "ASTROLOGY",
       "point_value": 100,
-      "question": "In Feb. 1999 his \"The Testament\" was London's top hardback & his \"The Street Lawyer\" was top paperback",
-      "answer": "John Grisham",
+      "question": "From Greek for \"hour watcher\", it's a diagram of the stars & planets at a given moment, such as birth",
+      "answer": "a horoscope",
       "is_daily_double": false,
-      "id": "183434"
+      "id": "24018"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "BRIT READ",
+      "category": "ASTROLOGY",
       "point_value": 200,
-      "question": "Her \"Story\" by Andrew Morton was released in March 1999",
-      "answer": "Monica Lewinsky",
+      "question": "In astrology, the Sun & Moon are classed as these",
+      "answer": "planets",
       "is_daily_double": false,
-      "id": "183435"
+      "id": "24019"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "BRIT READ",
+      "category": "ASTROLOGY",
       "point_value": 300,
-      "question": "In \"Glamorama\", this \"American Psycho\" author takes on the world of supermodels",
-      "answer": "Bret Easton Ellis",
+      "question": "Like M. Douglas & B. Bardot, persons born under this \"balanced\" sign bear the Venus dimple",
+      "answer": "Libra",
       "is_daily_double": false,
-      "id": "183436"
+      "id": "24020"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "BRIT READ",
+      "category": "ASTROLOGY",
       "point_value": 400,
-      "question": "He tinkered & tailored with \"Single and Single\" & made it a bestseller",
-      "answer": "John le Carre",
+      "question": "According to the following Kris Kristofferson song, it's Jesus' sun sign: \"He ate organic food / He believed in love and peace / And never wore no shoes / Long hair, beard and sandals / And a funky bunch of friends...\"",
+      "answer": "Capricorn",
       "is_daily_double": true,
-      "id": "183437"
+      "id": "24021"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "BRIT READ",
+      "category": "ASTROLOGY",
       "point_value": 500,
-      "question": "This author of 1970's \"The Female Eunuch\" is back with \"The Whole Woman\"",
-      "answer": "Germaine Greer",
+      "question": "Name given to the sign appearing on the eastern horizon at the time of one's birth",
+      "answer": "the ascendant sign (the rising sign)",
       "is_daily_double": false,
-      "id": "183438"
+      "id": "24022"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "E BEFORE I",
+      "category": "GLADIATORS",
       "point_value": 100,
-      "question": "You get it off a certain duck's breast",
-      "answer": "Eiderdown",
+      "question": "A \"retiarius\" entangled his opponent in this, like a fish",
+      "answer": "a net",
       "is_daily_double": false,
-      "id": "183439"
+      "id": "24023"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "E BEFORE I",
+      "category": "GLADIATORS",
       "point_value": 200,
-      "question": "This \"judicious\" actor fantasized about Phoebe Cates in \"Fast Times at Ridgemont High\"",
-      "answer": "Judge Reinhold",
+      "question": "Highest office held by Commodus, who thought he was Hercules & fought as a gladiator",
+      "answer": "a Roman emperor",
       "is_daily_double": false,
-      "id": "183440"
+      "id": "24024"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "E BEFORE I",
+      "category": "GLADIATORS",
       "point_value": 300,
-      "question": "An unmarried lady in a German house",
-      "answer": "Fraulein",
+      "question": "To spare a gladiator's life, merciful spectators waved these",
+      "answer": "handkerchiefs",
       "is_daily_double": false,
-      "id": "183441"
+      "id": "24025"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "E BEFORE I",
+      "category": "GLADIATORS",
       "point_value": 400,
-      "question": "It can mean simply to exalt, or more often, to make a god of",
-      "answer": "Deify",
+      "question": "The \"andabatae\" reportedly fought wearing helmets that deprived them of this sense",
+      "answer": "sight",
       "is_daily_double": false,
-      "id": "183442"
+      "id": "24026"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "E BEFORE I",
-      "point_value": 500,
-      "question": "He's the Greek god of horses & earthquakes, as well as waters",
-      "answer": "Poseidon",
-      "is_daily_double": false,
-      "id": "183443"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "1",
-      "category": "OLD MEDICINE TERMS",
+      "category": "MEDICINE",
       "point_value": 100,
-      "question": "Ague is an outdated term for this tropical disease spread by mosquitos",
-      "answer": "Malaria",
+      "question": "There's evidence that 20,000 volts of electricity can cure victims bitten by these venomous creatures",
+      "answer": "snakes",
       "is_daily_double": false,
-      "id": "183444"
+      "id": "24027"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "OLD MEDICINE TERMS",
+      "category": "MEDICINE",
       "point_value": 200,
-      "question": "This name for tuberculosis referred to the wasting away of the patient",
-      "answer": "Consumption",
+      "question": "At 45% of the U.S. population, it's \"O\"",
+      "answer": "the most common blood type",
       "is_daily_double": false,
-      "id": "183445"
+      "id": "24028"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "OLD MEDICINE TERMS",
+      "category": "MEDICINE",
       "point_value": 300,
-      "question": "Julius Caesar probably suffered from attacks of this, which Shakespeare calls \"falling-sickness\"",
-      "answer": "Epilepsy",
+      "question": "Kidney stone patients who've had their stones removed using this hi-tech tool were reportedly de\"light\"ed",
+      "answer": "a laser",
       "is_daily_double": false,
-      "id": "183446"
+      "id": "24029"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "OLD MEDICINE TERMS",
+      "category": "MEDICINE",
       "point_value": 400,
-      "question": "Grippe refers to a contagious disease characterized by feverishness, especially this one",
-      "answer": "Influenza",
+      "question": "It's a doctor who deals in the study of diseases, not trailblazing",
+      "answer": "a pathologist",
       "is_daily_double": false,
-      "id": "183447"
+      "id": "24030"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "OLD MEDICINE TERMS",
+      "category": "MEDICINE",
       "point_value": 500,
-      "question": "Visible exhalations of gas or steam, or an old term for depression or hypochondria",
-      "answer": "Vapors",
+      "question": "From Greek words & Latin suffix meaning \"low sugar in the blood\", it's just that",
+      "answer": "hypoglycemia",
       "is_daily_double": false,
-      "id": "183448"
+      "id": "24031"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "SIMPLY SIMON",
+      "category": "PEOPLE",
       "point_value": 100,
-      "question": "This CBS private eye series starred Jameson Parker & Gerald McRaney",
-      "answer": "Simon & Simon",
+      "question": "While visiting Japan in 1986, this princess was dubbed by the media \"Madam Butterdi\"",
+      "answer": "Princess Diana",
       "is_daily_double": false,
-      "id": "183449"
+      "id": "24032"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "SIMPLY SIMON",
+      "category": "PEOPLE",
       "point_value": 200,
-      "question": "simonsays.com is the web address of this publishing company founded in 1924",
-      "answer": "Simon and Schuster",
+      "question": "\"Baby Jane\" star who told Bette Davis' daughter not to \"corrupt\" her children by talking to them",
+      "answer": "Joan Crawford",
       "is_daily_double": false,
-      "id": "183450"
+      "id": "24033"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "SIMPLY SIMON",
+      "category": "PEOPLE",
       "point_value": 300,
-      "question": "Starring Ben Kingsley, \"Murderers Among Us\" was a TV biography of this Nazi hunter",
-      "answer": "Simon Wiesenthal",
+      "question": "This weight-conscious Dodger has t-shirts reading \"Do not feed the manager\" in 5 languages",
+      "answer": "Tommy Lasorda",
       "is_daily_double": false,
-      "id": "183451"
+      "id": "24034"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "SIMPLY SIMON",
+      "category": "PEOPLE",
       "point_value": 400,
-      "question": "Her first Top Ten hit was \"That's the Way I've Always Heard It Should Be\" in 1971",
-      "answer": "Carly Simon",
+      "question": "He painted limp watches & shot a blunderbuss to create an art form he called \"bulletism\"",
+      "answer": "Salvador Dalí",
       "is_daily_double": false,
-      "id": "183452"
+      "id": "24035"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "SIMPLY SIMON",
-      "point_value": 500,
-      "question": "Roger Moore & Ian Ogilvy have both played this character, also called the Saint, on British TV",
-      "answer": "Simon Templar",
-      "is_daily_double": false,
-      "id": "183453"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "1",
-      "category": "THE GREEN HORNET",
+      "category": "TAKE A GUESS",
       "point_value": 100,
-      "question": "Brit Reid was related to this masked crimefighter of the Old West",
-      "answer": "Lone Ranger",
+      "question": "With her new look, this Disney star now resembles \"a rodent version of Madonna\"",
+      "answer": "Minnie Mouse",
       "is_daily_double": false,
-      "id": "183454"
+      "id": "24036"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "THE GREEN HORNET",
+      "category": "TAKE A GUESS",
       "point_value": 200,
-      "question": "The Green Hornet's car, it shares its name with an Anna Sewell horse",
-      "answer": "Black Beauty",
+      "question": "\"The Dictionary of the Old West\" defines \"skimmies\" as calves raised on this",
+      "answer": "skim milk",
       "is_daily_double": false,
-      "id": "183455"
+      "id": "24037"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "THE GREEN HORNET",
+      "category": "TAKE A GUESS",
       "point_value": 300,
-      "question": "In the 1960s he played Kato on TV",
-      "answer": "Bruce Lee",
+      "question": "Oscar-winning son of vaudeville's Lester Crawford & actress Helen Broderick",
+      "answer": "Broderick Crawford",
       "is_daily_double": false,
-      "id": "183456"
+      "id": "24038"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "THE GREEN HORNET",
+      "category": "TAKE A GUESS",
       "point_value": 400,
-      "question": "Buzz in & tell us that this Rimsky-Korsakov piece was the Green Hornet's theme",
-      "answer": "\"Flight of the Bumblebee\"",
+      "question": "While Comanches called September the \"Mexican Moon\", Mexicans used to call it this",
+      "answer": "the Comanche Moon",
       "is_daily_double": false,
-      "id": "183457"
+      "id": "24039"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "THE GREEN HORNET",
+      "category": "TAKE A GUESS",
       "point_value": 500,
-      "question": "In the 1940 movie serial, Kato was played by Keye Luke, who alsp played this movie detective's number one son",
-      "answer": "Charlie Chan",
+      "question": "1986 was the 1st year a chorus, not just a band, performed this traditional song at the Kentucky Derby",
+      "answer": "\"My Old Kentucky Home\"",
       "is_daily_double": false,
-      "id": "183458"
+      "id": "24040"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "THE WILD WEST",
+      "category": "TOYS & GAMES",
       "point_value": 100,
-      "question": "In the 1890s tourists took a 2-day ride from Flagstaff to its south rim",
-      "answer": "Grand Canyon",
+      "question": "In addition to a TV series, this \"Master of the Universe\" doll now has his own comic strip",
+      "answer": "He-Man",
       "is_daily_double": false,
-      "id": "183459"
+      "id": "24041"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "THE WILD WEST",
+      "category": "TOYS & GAMES",
       "point_value": 200,
-      "question": "As a captain in this fabled law enforcement group, Jack Hays was assigned to protect San Antonio",
-      "answer": "Texas Rangers",
+      "question": "Reportedly, President Hayes got in trouble when he spent $6 of public funds for a set of this lawn game",
+      "answer": "croquet",
       "is_daily_double": false,
-      "id": "183460"
+      "id": "24042"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "THE WILD WEST",
+      "category": "TOYS & GAMES",
       "point_value": 300,
-      "question": "The one Kansas opened in 1867 was basically copied from the one in Joliet, Illinois",
-      "answer": "Prison",
+      "question": "Of \"Sorry\", \"Yahtzee\", or \"Shogi\", the game which takes an \"!\" with its name",
+      "answer": "Sorry!",
       "is_daily_double": false,
-      "id": "183461"
+      "id": "24043"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "THE WILD WEST",
+      "category": "TOYS & GAMES",
       "point_value": 400,
-      "question": "Along with Chief Joseph, Looking Glass was a leader of this Indian tribe",
-      "answer": "Nez Perce",
+      "question": "Number of questions that are included in a set of \"Trivial Pursuit\" cards",
+      "answer": "6000",
       "is_daily_double": false,
-      "id": "183462"
+      "id": "24044"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "1",
-      "category": "THE WILD WEST",
+      "category": "TOYS & GAMES",
       "point_value": 500,
-      "question": "This legendary marshal joined Buffalo Bill's Wild West Show in 1873, but only stayed a short time",
-      "answer": "Wild Bill Hickok",
+      "question": "Mattel has taken a group of these directed by Joe Sedelmaier & turned them into a new video board game",
+      "answer": "commercials",
       "is_daily_double": false,
-      "id": "183463"
+      "id": "24045"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "2",
-      "category": "\"F\" WORDS",
+      "category": "\"SAND\"",
       "point_value": 200,
-      "question": "From the French for \"promise\" or \"trust\", it's one's bride-to-be",
-      "answer": "Fiancee",
+      "question": "Where children play or cats do their business",
+      "answer": "a sandbox",
       "is_daily_double": false,
-      "id": "183488"
+      "id": "24068"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "2",
-      "category": "\"F\" WORDS",
+      "category": "\"SAND\"",
       "point_value": 400,
-      "question": "Derived from Japanese, it's a cotton-filled mattress used on the floor or on a frame; it also makes a nice sofa",
-      "answer": "Futon",
+      "question": "A man might find this in his toolbox or, around 5 p.m., on his face",
+      "answer": "sandpaper",
       "is_daily_double": false,
-      "id": "183489"
+      "id": "24069"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "2",
-      "category": "\"F\" WORDS",
+      "category": "\"SAND\"",
       "point_value": 600,
-      "question": "In 1957 Strom Thurmond engaged in one for 24 hours & 18 minutes, speaking against a civil rights bill",
-      "answer": "Filibuster",
+      "question": "103",
+      "answer": "a thousand",
+      "is_daily_double": false,
+      "id": "24070"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "\"SAND\"",
+      "point_value": 800,
+      "question": "Any of various thin circular echinoderms of the order Clypeasteroidea",
+      "answer": "sand dollars",
+      "is_daily_double": false,
+      "id": "24071"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "\"SAND\"",
+      "point_value": 1000,
+      "question": "Winston Churchill attended the Royal Military Academy here",
+      "answer": "Sandhurst",
+      "is_daily_double": false,
+      "id": "24072"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "AUTOMOBILES",
+      "point_value": 200,
+      "question": "The Chrysler corporation maintains that these \"boys have more fun\"",
+      "answer": "Dodge boys",
+      "is_daily_double": false,
+      "id": "24046"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "AUTOMOBILES",
+      "point_value": 400,
+      "question": "Suggesting they got 40 mpw (miles per wind), some owners of these affixed wind-up keys to rear engine \"hood\"",
+      "answer": "Volkswagen Bugs",
+      "is_daily_double": false,
+      "id": "24047"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "AUTOMOBILES",
+      "point_value": 600,
+      "question": "In 1953, the 1st year they were manufactured, all corvettes were painted this color",
+      "answer": "white",
+      "is_daily_double": false,
+      "id": "24048"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "AUTOMOBILES",
+      "point_value": 800,
+      "question": "Legend says that in the U.S. the 1st of these engine parts was Charles Duryea's wife's perfume atomizer",
+      "answer": "the carburetor",
       "is_daily_double": true,
-      "id": "183490"
+      "id": "24049"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "2",
-      "category": "\"F\" WORDS",
-      "point_value": 800,
-      "question": "It's the body of an airplane minus the wings, the tail & the engines",
-      "answer": "Fuselage",
-      "is_daily_double": false,
-      "id": "183491"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "\"F\" WORDS",
-      "point_value": 1000,
-      "question": "It's the proper term for a tightrope walker in a circus",
-      "answer": "Funambulist",
-      "is_daily_double": false,
-      "id": "183492"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "ARTSY TYPES",
+      "category": "MAMMALS",
       "point_value": 200,
-      "question": "George Cruikshank did classic illustrations of these brothers' fairy tales when they appeared in English",
-      "answer": "Grimm brothers",
+      "question": "The echidnas and the platypus are the only mammals left who bear young this way",
+      "answer": "by laying eggs",
       "is_daily_double": false,
-      "id": "183464"
+      "id": "24050"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "2",
-      "category": "ARTSY TYPES",
+      "category": "MAMMALS",
       "point_value": 400,
-      "question": "Best known for her images of the Southwest, she was born in Wisconsin in November 1887",
-      "answer": "Georgia O'Keeffe",
+      "question": "Among ungulates, it stands head & neck above the rest",
+      "answer": "a giraffe",
+      "is_daily_double": false,
+      "id": "24051"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "MAMMALS",
+      "point_value": 600,
+      "question": "Type of mammals that live in an area called a \"warren\"",
+      "answer": "rabbits",
+      "is_daily_double": false,
+      "id": "24052"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "MAMMALS",
+      "point_value": 800,
+      "question": "This order runs from tiny creatures weighing 1/3 oz. to the capybara who tips the scales at over 100 lbs.",
+      "answer": "rodents",
+      "is_daily_double": false,
+      "id": "24053"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "MAMMALS",
+      "point_value": 1000,
+      "question": "Prized for its fur, this seal was named for the dark crescent shape on its back & sides",
+      "answer": "the harp seal",
+      "is_daily_double": false,
+      "id": "24054"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "PATRON SAINTS",
+      "point_value": 200,
+      "question": "Yes, he really is the patron saint of sweethearts",
+      "answer": "St. Valentine",
+      "is_daily_double": false,
+      "id": "24055"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "PATRON SAINTS",
+      "point_value": 400,
+      "question": "After her teeth were knocked out in religious riot, St. Apollonia became patron saint of this profession",
+      "answer": "dentistry",
+      "is_daily_double": false,
+      "id": "24056"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "PATRON SAINTS",
+      "point_value": 600,
+      "question": "Though the IRS doesn't allow him as a deduction, St. Matthew is the patron saint of these",
+      "answer": "accountants (tax collectors)",
+      "is_daily_double": false,
+      "id": "24057"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "ROCKIN' ROLES",
+      "point_value": 200,
+      "question": "Dick Gautier was this army-bound rock 'n' roller \"Bye-Bye\"d on Broadway in 1960",
+      "answer": "Conrad Birdie",
+      "is_daily_double": false,
+      "id": "24058"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "ROCKIN' ROLES",
+      "point_value": 400,
+      "question": "In 1979 TV biopic he was played by Kurt Russell & referred to as \"a walking drugstore\"",
+      "answer": "Elvis Presley",
+      "is_daily_double": false,
+      "id": "24059"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "ROCKIN' ROLES",
+      "point_value": 600,
+      "question": "In 1984, M. McKean, C. Guest, H. Shearer, D. Kaff, and 1 drummer after another made up this rock group",
+      "answer": "Spinal Tap",
+      "is_daily_double": false,
+      "id": "24060"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "ROCKIN' ROLES",
+      "point_value": 800,
+      "question": "Pioneering rock 'n' roll DJ, played by Tim McIntire in \"American Hot Wax\"",
+      "answer": "Alan Freed",
+      "is_daily_double": false,
+      "id": "24061"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "ROCKIN' ROLES",
+      "point_value": 1000,
+      "question": "Mick Jagger played a retired rock star in this 1970 psychological thriller",
+      "answer": "Performance",
+      "is_daily_double": false,
+      "id": "24062"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "THE SENSES",
+      "point_value": 200,
+      "question": "1 photon is not only the minimum amount of this a person can see, but the minimum that can exist",
+      "answer": "light",
+      "is_daily_double": false,
+      "id": "24063"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "THE SENSES",
+      "point_value": 400,
+      "question": "External senses include basic 5 & this 1 felt by special skin receptors, especially in summer",
+      "answer": "heat or temperature",
+      "is_daily_double": false,
+      "id": "24064"
+    },
+    {
+      "air_date": "1987-02-10",
+      "round": "2",
+      "category": "THE SENSES",
+      "point_value": 600,
+      "question": "In both 1970 & '73, Diana Ross had a hit with this sense in the title",
+      "answer": "touch",
       "is_daily_double": true,
-      "id": "183465"
+      "id": "24065"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "2",
-      "category": "ARTSY TYPES",
-      "point_value": 600,
-      "question": "Fragonard was an 18th C. exponent of this style whose name is related to barocco, Italian for \"Baroque\"",
-      "answer": "Rococo",
-      "is_daily_double": false,
-      "id": "183466"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "ARTSY TYPES",
-      "point_value": 1000,
-      "question": "Change one letter in van Dyck to get the name of this master of 15th century Flemish art",
-      "answer": "Jan van Eyck",
-      "is_daily_double": false,
-      "id": "183467"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "EXPLORERS",
-      "point_value": 200,
-      "question": "In 1909 Roald Amundsen set his hopes on being here first, then found out Peary had beaten him to it",
-      "answer": "North Pole",
-      "is_daily_double": false,
-      "id": "183468"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "EXPLORERS",
-      "point_value": 400,
-      "question": "It was John C. Fremont who gave the entrance to San Francisco's bay this name",
-      "answer": "Golden Gate",
-      "is_daily_double": false,
-      "id": "183469"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "EXPLORERS",
-      "point_value": 600,
-      "question": "After serving as governor of Puerto Rico, he was given permission to look for a certain fountain",
-      "answer": "Ponce de Leon",
-      "is_daily_double": false,
-      "id": "183470"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "EXPLORERS",
+      "category": "THE SENSES",
       "point_value": 800,
-      "question": "When Ferdinand Magellan set out to circle the globe for Spain, he had renounced his citizenship of this country",
-      "answer": "Portugal",
+      "question": "The ion of this simplest element is probably the stimulus for sour taste sensation",
+      "answer": "hydrogen",
       "is_daily_double": false,
-      "id": "183471"
+      "id": "24066"
     },
     {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "2",
-      "category": "EXPLORERS",
+      "category": "THE SENSES",
       "point_value": 1000,
-      "question": "The first Japanese possession the U.S. took in WWII was Kwajalein, an island in the group named for this explorer",
-      "answer": "John Marshall",
+      "question": "When you get a whiff of a hamburger on the BBQ or a dead fish on the pier, this nerve is responsible",
+      "answer": "the olfactory nerve",
       "is_daily_double": false,
-      "id": "183472"
+      "id": "24067"
     },
     {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "SPORTS NICKNAMES",
-      "point_value": 200,
-      "question": "A nightmare for opposing teams, the Rockets' Hakeem Olajuwon sports this nickname",
-      "answer": "\"The Dream\"",
-      "is_daily_double": false,
-      "id": "183473"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "SPORTS NICKNAMES",
-      "point_value": 400,
-      "question": "Better-known name of mammoth billiards master Rudolf Wanderone",
-      "answer": "Minnesota Fats",
-      "is_daily_double": false,
-      "id": "183474"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "SPORTS NICKNAMES",
-      "point_value": 600,
-      "question": "One of the rhyming nicknames of the 2-sport Mr. Sanders",
-      "answer": "\"Prime Time\" or \"Neon Deion\"",
-      "is_daily_double": false,
-      "id": "183475"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "SPORTS NICKNAMES",
-      "point_value": 800,
-      "question": "Houston Oiler Billy Johnson's colorful nickname",
-      "answer": "\"White Shoes\"",
-      "is_daily_double": false,
-      "id": "183476"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "SPORTS NICKNAMES",
-      "point_value": 1000,
-      "question": "Golf's Craig Stadler has been tagged with this marine mammal nickname",
-      "answer": "\"The Walrus\"",
-      "is_daily_double": false,
-      "id": "183477"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD LEADERS",
-      "point_value": 200,
-      "question": "Yugoslavia: 1945-1980",
-      "answer": "Marshal Tito",
-      "is_daily_double": false,
-      "id": "183478"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD LEADERS",
-      "point_value": 400,
-      "question": "India: 1947-1964",
-      "answer": "Jawaharlal Nehru",
-      "is_daily_double": false,
-      "id": "183479"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD LEADERS",
-      "point_value": 600,
-      "question": "Egypt: 1970-1981",
-      "answer": "Anwar Sadat",
-      "is_daily_double": false,
-      "id": "183480"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD LEADERS",
-      "point_value": 800,
-      "question": "West Germany: 1949-1963",
-      "answer": "Konrad Adenauer",
-      "is_daily_double": false,
-      "id": "183481"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD LEADERS",
-      "point_value": 1000,
-      "question": "Zaire: 1965-1997",
-      "answer": "Mobutu Sese Seko",
-      "is_daily_double": false,
-      "id": "183482"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD OF RELIGION",
-      "point_value": 200,
-      "question": "In February 1988, after confessing on live TV to be a sinner, this preacher stepped down from the pulpit",
-      "answer": "Jimmy Swaggart",
-      "is_daily_double": false,
-      "id": "183483"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD OF RELIGION",
-      "point_value": 400,
-      "question": "Asgard was home to the Norse gods & this most famous palace",
-      "answer": "Valhalla",
-      "is_daily_double": false,
-      "id": "183484"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD OF RELIGION",
-      "point_value": 600,
-      "question": "After riots by his opponents, St. Paul was arrested & taken to this city where he's believed to have been executed",
-      "answer": "Rome",
-      "is_daily_double": false,
-      "id": "183485"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD OF RELIGION",
-      "point_value": 800,
-      "question": "In voodoo ritual, a houngan is a male one of these; a mambo, female",
-      "answer": "Priest/priestess",
-      "is_daily_double": false,
-      "id": "183486"
-    },
-    {
-      "air_date": "1999-07-19",
-      "round": "2",
-      "category": "WORLD OF RELIGION",
-      "point_value": 1000,
-      "question": "This man who began his gospel with Jesus & John the Baptist in the wilderness is symbolized by a lion",
-      "answer": "Mark",
-      "is_daily_double": false,
-      "id": "183487"
-    },
-    {
-      "air_date": "1999-07-19",
+      "air_date": "1987-02-10",
       "round": "3",
-      "category": "PLACE NAMES",
+      "category": "WORD ORIGINS",
       "point_value": 0,
-      "question": "Its original name, Wai Momi, & its current name both come from the valuable mollusks once found there",
-      "answer": "Pearl Harbor",
+      "question": "In the 1860s, sailors aboard this British ship were ordered to wear identical brass-buttoned blue jackets",
+      "answer": "the HMS Blazer",
       "is_daily_double": false,
-      "id": "183493"
+      "id": "24073"
     }
   ]
 }
